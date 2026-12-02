@@ -2,24 +2,24 @@
 
 [← Startsidan](../README.md)
 
-Efter varje del bygger du vidare på ett **eget projekt**, fritt och med hjälp av en AI-agent. Projektet växer genom kursen: från ett litet terminalprogram till en webbapp som körs på din egen server.
+Efter var och en av kursens tre delar bygger du vidare på ett **eget projekt**, fritt och med hjälp av en AI-agent. Projektet växer genom kursen: från ett litet terminalprogram till en webbapp som körs på din egen server.
 
 Läs först [Att programmera med en AI-agent](ai-agenter.md). Där står reglerna.
 
 ## Var projektet ligger
 
-I mappen `projekt/` i ditt repo `prog1`, bredvid uppgifterna. Arbeta i samma gren som delen (`del1`, `del2` …), så kommer projektet med i din pull request och läraren ser vad du gjort.
+I mappen `projekt/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `projekt1`, `projekt2` och `projekt3`. Lämna in steget som en pull request med titeln `Projekt N`, precis som en föreläsning.
 
 ```
 prog1/
 ├── hej/
 ├── summera/
 └── projekt/
-    ├── README.md      ← vad projektet är, och din reflektion efter varje del
+    ├── README.md      ← vad projektet är, och din reflektion efter varje projektsteg
     └── ...
 ```
 
-Öppna mappen `prog1` i **Antigravity** (**File → Open Folder**). Projektet kommer med till nästa del när din pull request har mergats och du gör nästa gren från `main`.
+Öppna mappen `prog1` i **Antigravity** (**File → Open Folder**). Projektet kommer med till nästa steg när din pull request har mergats och du gör nästa gren från `main`.
 
 ## Välj ett ämne
 
@@ -33,18 +33,14 @@ Något du tycker är kul eller vet mycket om: din sport, ett spel, musik, mat, e
 
 ## Trappan
 
-Varje steg bygger på förra. Saknar ditt ämne något steg? Prata med läraren.
+Ett steg efter varje del. Varje steg bygger på förra. Saknar ditt ämne något steg? Prata med läraren.
 
-| Efter | Bygg | Du lär dig också |
+| Efter | Bygg | Läs också |
 |---|---|---|
-| **Del 1** | Ett terminalprogram om ditt ämne som frågar något och svarar. Skriv `projekt/README.md`: vad ska projektet bli? | [Datorn och Python](datorn-och-python.md) |
-| **Del 2** | Låt programmet göra olika saker beroende på vad användaren svarar. **Rita ett flödesschema** över koden (agenten fick skriva koden, men schemat gör du). | [Problemlösning](problemlosning.md) |
-| **Del 3** | Lägg till listor och loopar: flera frågor, poäng, en meny som visas tills man väljer Avsluta. | |
-| **Del 4** | **Försök knäcka ditt eget program.** Skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista allt som kraschar i README och laga det. | [Felsökning](felsokning.md) |
-| **Del 5** | Använd ett bibliotek: slump, datum eller ett öppet API från nätet. Kör projektet i **WSL** med en virtuell miljö. | [Terminalen och Linux](terminal-och-linux.md) |
-| **Del 6** | Gör om programmet till ett **webb-API med FastAPI**, med några tester. Starta det i WSL och prova det på `/docs`. | [Webben och API:er](webb-och-api.md) |
-| **Del 7** | Bygg en **webbsida** med Tailwind som använder ditt API. Spara data i en fil så den finns kvar. **Kör det på din server** (nedan). Testa tillgängligheten med Lighthouse. | [Programmering och samhället](samhalle-och-etik.md) |
-| **Del 8–10** | Överkurs: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget du vill lära dig. | |
+| **Del 1: Grunderna** | Ett terminalprogram om ditt ämne. Det ska fråga användaren saker, göra olika saker beroende på svaren och upprepa något, till exempel en meny som visas tills man väljer Avsluta eller ett quiz med poäng. Skriv `projekt/README.md`: vad ska projektet bli? **Rita ett flödesschema** över en del av koden. Agenten får skriva koden, men schemat gör du. | [Datorn och Python](datorn-och-python.md), [Problemlösning](problemlosning.md) |
+| **Del 2: Felhantering och bibliotek** | **Försök knäcka ditt eget program.** Skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista allt som kraschar i README och laga det. Använd sedan ett bibliotek: slump, datum eller ett öppet API från nätet. Kör projektet i **WSL** med en virtuell miljö. | [Felsökning](felsokning.md), [Terminalen och Linux](terminal-och-linux.md) |
+| **Del 3: Testning, filer och webbappen** | Gör om programmet till ett **webb-API med FastAPI**, med några tester. Bygg en **webbsida** med Tailwind som använder API:et. Spara data i en fil så att den finns kvar. **Kör appen på din server** (nedan) och testa tillgängligheten med Lighthouse. | [Webben och API:er](webb-och-api.md), [Programmering och samhället](samhalle-och-etik.md) |
+| *Överkurs* | Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget du vill lära dig. | |
 
 ## Din server: WSL
 
@@ -93,7 +89,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 
 Öppna http://localhost:8000 i webbläsaren i Windows. Din app körs nu på din server.
 
-Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch del7` före `git pull`.
+Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch projekt3` före `git pull`.
 
 **Tänk på:** servern kör koden som finns på GitHub, inte den du har på datorn. Ser du inte din ändring? Har du pushat? Har du kört `git pull`?
 
@@ -102,6 +98,6 @@ Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch del7` 
 Projekten bedöms tillsammans med uppgifterna och proven. Det läraren tittar efter:
 
 - Kan du **förklara och ändra** koden?
-- Har projektet **växt** i varje del, med commits efter hand?
+- Har projektet **växt** i varje steg, med commits efter hand?
 - Är det **anpassat till användaren**: tydliga frågor och felmeddelanden, och tillgängligt?
 - Visar din **reflektion** vad du gjorde, vad agenten gjorde och vad du lärde dig?

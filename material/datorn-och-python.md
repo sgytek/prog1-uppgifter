@@ -59,7 +59,7 @@ Kör programmet på din dator. Kör det sedan i WSL (se [Terminalen och Linux](t
 
 ## Minne och variabler
 
-En variabel är ett namn på en plats i minnet. När programmet slutar försvinner allt i minnet. Vill du spara något till nästa gång måste det skrivas till en **fil** på disken (Del 7).
+En variabel är ett namn på en plats i minnet. När programmet slutar försvinner allt i minnet. Vill du spara något till nästa gång måste det skrivas till en **fil** på disken (föreläsning 6).
 
 ## Ettor och nollor
 

@@ -60,8 +60,8 @@ Prova på en loop. Se hur variablerna ändras varje varv.
 
 - **Små steg:** skriv lite kod, kör, skriv lite till. Då vet du att felet finns i det du nyss skrev.
 - **Tydliga namn:** `antal_elever` är svårare att blanda ihop än `x`.
-- **Kontrollera indata:** användare skriver fel. Hantera det med `try`/`except` (Del 4).
-- **Testa automatiskt:** tester som körs varje gång hittar fel som smyger sig in senare (Del 6).
+- **Kontrollera indata:** användare skriver fel. Hantera det med `try`/`except` (föreläsning 3).
+- **Testa automatiskt:** tester som körs varje gång hittar fel som smyger sig in senare (föreläsning 5).
 - **Commit ofta:** blir det helt fel kan du gå tillbaka till en version som fungerade.
 
 ## Gummiankan

@@ -35,7 +35,7 @@ tal = int(tal)            # 5, ett heltal
 print(tal + 1)            # 6
 ```
 
-`int("fem")` går inte, och ger ett `ValueError`. Det lär du dig hantera i Del 4.
+`int("fem")` går inte, och ger ett `ValueError`. Det lär du dig hantera i föreläsning 3.
 
 ## Flyttal är inte exakta
 
@@ -65,4 +65,4 @@ print(alder >= 18)            # False
 print(alder > 12 and alder < 20)  # True
 ```
 
-Det är det som styr `if` och `while` (Del 2 och 3).
+Det är det som styr `if` och `while` (föreläsning 1 och 2).

@@ -16,7 +16,7 @@ sgytek/prog1-mall (publikt mallrepo, "template")
   .github/workflows/check50.yml.
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
-  Elevens kod. En gren per del (del1, del2 …) och en pull request per del.
+  Elevens kod. En gren och en pull request per föreläsning (f0, f1 …) och per projektsteg (projekt1, projekt2, projekt3).
 ```
 
 **Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift i `tester/` här testas med check50. Resultatet syns som ✓ eller ✗ på commiten och i pull requesten, med en sammanfattning per uppgift.
@@ -49,7 +49,7 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
 - [ ] [Kom igång](../README.md#kom-igång): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
-- [ ] [Del 1](../README.md#del-1-variabler-och-funktioner) enligt [Så gör du en del](../README.md#så-gör-du-en-del): skapa och publicera grenen, lös `hej`, commit och push i Desktop.
+- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `f0`, lös `hej`, commit och push i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.
@@ -58,12 +58,26 @@ Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat 
 ### 3. Google Classroom
 
 - **Välkomstinlägg "Kom igång":** klistra in texten nedan.
-- **En uppgift per del,** till exempel "Del 1". Skriv: "Gör Del 1: https://github.com/sgytek/prog1-uppgifter#del-1-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till delen i README. (Del 2: `#del-2-villkor`, Del 3: `#del-3-loopar`, Del 4: `#del-4-felhantering`, Del 5: `#del-5-bibliotek`, Del 6: `#del-6-testa-din-kod`, Del 7: `#del-7-filer`, Del 8: `#del-8-reguljära-uttryck`, Del 9: `#del-9-objektorienterad-programmering`, Del 10: `#del-10-mer-python`.)
+- **En uppgift per föreläsning och en per projektsteg,** till exempel "Föreläsning 0" och "Projekt 1". Skriv: "Gör föreläsning 0: https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till rätt ställe i README. Gruppera gärna uppgifterna i Classroom under ett ämne per del (Del 1, Del 2, Del 3, Överkurs).
+
+  | Classroom-uppgift | Länk (efter `https://github.com/sgytek/prog1-uppgifter`) |
+  |---|---|
+  | Föreläsning 0 | `#föreläsning-0-variabler-och-funktioner` |
+  | Föreläsning 1 | `#föreläsning-1-villkor` |
+  | Föreläsning 2 | `#föreläsning-2-loopar` |
+  | Projekt 1 | `#projekt-1` |
+  | Föreläsning 3 | `#föreläsning-3-felhantering` |
+  | Föreläsning 4 | `#föreläsning-4-bibliotek` |
+  | Projekt 2 | `#projekt-2` |
+  | Föreläsning 5 | `#föreläsning-5-testa-din-kod` |
+  | Föreläsning 6 | `#föreläsning-6-filer` |
+  | Projekt 3 | `#projekt-3` |
+  | Föreläsning 7–9 (överkurs) | `#föreläsning-7-reguljära-uttryck`, `#föreläsning-8-objektorienterad-programmering`, `#föreläsning-9-mer-python` |
 
 Text till välkomstinlägget (Classroom visar inte markdown, så den är skriven som vanlig text):
 
 ```
-Kom igång med GitHub (gör en gång, före Del 1)
+Kom igång med GitHub (gör en gång, före föreläsning 0)
 
 1. Skapa ditt repo: gå till https://github.com/sgytek/prog1-mall och klicka
    "Use this template" → "Create a new repository". Namn: prog1. Välj Private.
@@ -87,10 +101,10 @@ Spara den sidan som bokmärke.
 För varje pull request:
 
 1. **Testerna:** längst ner står **All checks have passed** ✓ eller ett rött ✗. Klicka **Details** för att se exakt vilka tester som gick igenom.
-2. **Koden:** fliken **Files changed** visar allt eleven har gjort i delen, även övningskoden från föreläsningen (mappen `forelasningN`).
+2. **Koden:** fliken **Files changed** visar allt eleven har gjort i grenen, även övningskoden från föreläsningen (mappen `forelasningN`).
 3. **Kommentera en rad:** håll muspekaren över raden och klicka på det blå **+**. Skriv kommentaren och klicka **Start a review**. Fortsätt med fler rader.
 4. **Avsluta granskningen:** klicka **Review changes** (eller **Finish your review**) uppe till höger och välj:
-   - **Approve:** delen är godkänd. Eleven mergar själv.
+   - **Approve:** godkänt. Eleven mergar själv.
    - **Request changes:** eleven ska rätta. Du får ett mejl när eleven pushar igen, och kan granska en gång till.
    - **Comment:** feedback utan beslut.
 5. **Classroom:** sätt betyg eller markera som klar och lämna tillbaka.
@@ -114,11 +128,11 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
-5. Skriv uppgiftstexten under delens rubrik i [README](../README.md), som en `###`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
+5. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
-## Lägga till en ny del
+## Lägga till en föreläsning
 
-Lägg till ett nytt avsnitt sist i [README](../README.md), till exempel `## Del 4: Felhantering`, med raden för gren, föreläsning och Notes, och uppgifterna under. Lägg till delen i snabblänkarna högst upp.
+README är uppdelad i tre delar (`## Del 1: Grunderna` …) och Överkurs. Varje föreläsning är en `###`-rubrik med gren, video och anteckningar, följd av `#### Begrepp` och `#### Uppgifter`. Kopiera en befintlig föreläsning som mall. Varje del slutar med `### Projekt N` och `### Prov`. Uppdatera tabellen under **Så jobbar du i kursen** om du lägger till eller flyttar en föreläsning.
 
 ## Felsökning
 

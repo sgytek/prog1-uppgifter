@@ -23,7 +23,7 @@
 | Fel gren | Byt under **Current branch**. Ändringar du inte har committat kan Desktop flytta med eller spara undan. Välj det som verkar rimligt, eller fråga. |
 | Ingen knapp **Create Pull Request** | Gå till ditt repo på GitHub → **Pull requests → New pull request**, välj din gren i rutan **compare**. |
 | Kan inte välja läraren som reviewer | Läraren har inte accepterat inbjudan än. Påminn läraren. |
-| Fel i en del som redan är inlämnad | Välj delens gren under **Current branch**, rätta, commit och push. Din pull request uppdateras av sig själv. |
+| Fel i något du redan lämnat in | Välj samma gren under **Current branch**, rätta, commit och push. Din pull request uppdateras av sig själv. |
 
 ## Terminalen, pytest och WSL
 
