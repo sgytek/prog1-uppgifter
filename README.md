@@ -11,8 +11,11 @@ Spara den här sidan som bokmärke. Här finns allt du behöver i kursen.
 Görs en gång, före Del 1.
 
 1. **Skapa ditt repo:** gå till [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-mall) → **Use this template → Create a new repository**. Namn: `prog1`. Välj **Private**.
+   - Ett *repo* (repository) är en projektmapp på GitHub som sparar hela historiken över alla ändringar. Mallen (*template*) ger dig ett färdigt repo att börja från.
 2. **Bjud in läraren:** i ditt repo, **Settings → Collaborators → Add people** → `mg-edu`.
+   - Ditt repo är privat. En *collaborator* får se och kommentera koden, så läraren kan läsa och ge feedback.
 3. **Hämta repot:** i GitHub Desktop, **File → Clone repository** → `prog1` → **Clone**.
+   - Att *klona* är att hämta en kopia av repot till din dator. Du arbetar i kopian och skickar sedan upp ändringarna till GitHub.
 4. **Öppna i VS Code:** i GitHub Desktop, **Repository → Open in Visual Studio Code**.
 
 ---
@@ -24,6 +27,7 @@ Alla delar görs på samma sätt. Byt `N` mot delens nummer.
 **1. Skapa en gren** i GitHub Desktop
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
 - **Current branch → New branch** → `delN` → **Create branch** → **Publish branch**.
+- En *gren* (branch) är en egen version av koden. Där kan du arbeta utan att ändra i `main`, huvudgrenen. *Fetch* och *Pull* hämtar det senaste från GitHub. *Publish* lägger upp den nya grenen där.
 
 **2. Titta på föreläsningen och koda med.** Länken finns under varje del nedan.
 - **Pausa videon** varje gång föreläsaren skriver kod.
@@ -43,17 +47,20 @@ Namnen måste stämma exakt, med små bokstäver, annars hittar testerna inte di
 
 **4. Spara och testa**, varje gång något fungerar
 - GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to delN** → **Push origin**.
+  - En *commit* sparar en ögonblicksbild av koden med en kort beskrivning. Du kan alltid gå tillbaka till den. *Push* skickar dina commits till GitHub.
 - **Repository → View on GitHub** → fliken **Actions**. Efter ungefär en minut: ✅ eller ❌.
+  - *GitHub Actions* låter GitHub köra program åt dig när något händer i repot. Här kör det testerna varje gång du pushar. Programmerare använder samma teknik för att testa all ny kod automatiskt (*continuous integration*, CI). Tekniken används också för att lägga ut ny kod på en server eller webbplats så fort den är klar (*continuous deployment*, CD).
 - ❌? Klicka på körningen och läs vad som är fel. Rätta och gör om.
 
 **5. Lämna in** när allt är ✅ (eller när du har kört fast)
 - GitHub Desktop: **Create Pull Request**. Titel: `Del N` → **Create pull request**.
+  - En *pull request* är en begäran om att föra in din grens ändringar i `main`. Där kan läraren läsa koden, kommentera enskilda rader och godkänna. Programmerare granskar varandras kod på samma sätt i arbetslivet.
 - **Reviewers** → `mg-edu`.
 - Lämna in länken till din pull request i Classroom.
 
 **6. Feedback.** Du får ett mejl när läraren har svarat.
 - **Changes requested:** rätta i samma gren, commit och push igen.
-- **Approved:** **Merge pull request → Confirm merge**. Klart!
+- **Approved:** **Merge pull request → Confirm merge**. Klart! *Merge* för in grenens ändringar i `main`.
 
 ---
 
