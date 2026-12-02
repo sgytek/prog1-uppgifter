@@ -4,7 +4,7 @@ Välkommen! Här finns kursens Python-uppgifter. **Spara den här sidan som bokm
 
 ## Första gången?
 
-👉 **Börja med [Kom igång](kom-igang.md).** Där skapar du ditt konto, startar din arbetsyta och lär dig hur en uppgift går till. Det görs en gång.
+👉 **Börja med [Kom igång](kom-igang.md).** Där skapar du ditt eget repo, startar din arbetsyta och lär dig hur en uppgift går till. Det görs en gång.
 
 ## Kursens delar
 
@@ -22,9 +22,11 @@ Gör delarna i ordning. Varje del har en egen sida med allt du behöver, och en 
 
 Varje del går till på samma sätt:
 
-1. **Titta på föreläsningen och koda med.**
-2. **Gör uppgifterna** i ordning, tills alla är gröna i check50.
-3. **Lämna in** delen i Google Classroom.
+1. **Skapa en gren** för delen i ditt repo.
+2. **Titta på föreläsningen och koda med.**
+3. **Gör uppgifterna** i ordning, tills alla är gröna i check50. Spara till GitHub efter varje uppgift.
+4. **Lämna in** genom att öppna en pull request, och lämna in länken i Google Classroom.
+5. **Läs lärarens feedback** i din pull request.
 
 ## Behöver du hjälp?
 
@@ -34,30 +36,7 @@ Varje del går till på samma sätt:
 
 ## För lärare
 
-<details>
-<summary>Classroom och nya uppgifter</summary>
-
-**Google Classroom:** skapa en uppgift per del ("Del 1", "Del 2" …) och länka till delens sida, t.ex. `https://github.com/sgytek/prog1-uppgifter/blob/main/delar/del1.md`. Länka startsidan och [Kom igång](kom-igang.md) i ett inlägg i början av kursen.
-
-**Lägga till en uppgift:**
-
-1. Skapa en mapp, t.ex. `medelvarde/`.
-2. Lägg till `.cs50.yml` med innehållet:
-   ```yaml
-   check50:
-     checks: __init__.py
-   ```
-3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser.
-4. Skriv `README.md` för uppgiften med samma upplägg som de andra: vad programmet ska göra, exempelkörningar och avsnitten "Kom igång" och "Testa".
-5. Testa lokalt mot en egen lösning innan du pushar:
-   ```
-   check50 --dev /sökväg/till/prog1-uppgifter/medelvarde
-   ```
-6. Lägg till uppgiften på delens sida i `delar/` (i uppgiftslistan och i zip-kommandot), commit + push.
-
-Tips: använd `.stdin("...", prompt=False)` så att elever inte underkänns för att de saknar eller har en inmatningsprompt.
-
-</details>
+👉 [Lärarinstruktioner](larare.md): kom igång, rättning och nya uppgifter.
 
 ---
 

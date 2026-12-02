@@ -1,0 +1,36 @@
+# Kör check50 på dina uppgifter varje gång du pushar.
+# Ändra inte den här filen. Testerna hämtas från lärarens repo.
+name: check50
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hämta din kod
+        uses: actions/checkout@v7
+        with:
+          path: elev
+
+      - name: Hämta uppgifter och tester
+        uses: actions/checkout@v7
+        with:
+          repository: sgytek/prog1-uppgifter
+          path: uppgifter
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Installera check50
+        run: pip install --quiet check50
+
+      - name: Kör testerna
+        run: python uppgifter/ci/kor_tester.py uppgifter elev

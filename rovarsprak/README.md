@@ -29,14 +29,17 @@ Tips: gå igenom texten tecken för tecken med en `for`-loop och bygg upp en ny 
 
 ## Kom igång
 
-Läs uppgiften här och skriv koden i cs50.dev (i en annan flik). Skapa mappen och filen i terminalen på cs50.dev:
+Står du i grenen `del3`? Se [Del 3](../delar/del3.md), steg 1. Skapa sedan uppgiftens mapp och fil i ditt repo i cs50.dev:
 
 ```
 cd
+cd prog1
 mkdir rovarsprak
 cd rovarsprak
 code rovarsprak.py
 ```
+
+Mappen och filen måste heta exakt så, annars hittar testerna dem inte.
 
 Kör ditt program och prova själv:
 
@@ -52,4 +55,16 @@ När programmet fungerar, stå kvar i mappen `rovarsprak` och kör:
 check50 --local sgytek/prog1-uppgifter/main/rovarsprak
 ```
 
-Allt grönt? Gå tillbaka till [Del 3](../delar/del3.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).
+## Spara till GitHub
+
+När allt är grönt:
+
+```
+cd
+cd prog1
+git add .
+git commit -m "rovarsprak klar"
+git push -u origin del3
+```
+
+Gå sedan tillbaka till [Del 3](../delar/del3.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).
