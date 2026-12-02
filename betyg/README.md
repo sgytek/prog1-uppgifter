@@ -1,5 +1,7 @@
 # betyg
 
+[← Del 2](../delar/del2.md)
+
 Skriv `betyg.py` som läser in en poäng (0–100) och skriver ut betyget.
 
 | Poäng | Betyg |
@@ -52,4 +54,4 @@ När programmet fungerar, stå kvar i mappen `betyg` och kör:
 check50 --local sgytek/prog1-uppgifter/main/betyg
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 2](../delar/del2.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).

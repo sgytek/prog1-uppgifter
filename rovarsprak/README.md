@@ -1,5 +1,7 @@
 # rövarspråket
 
+[← Del 3](../delar/del3.md)
+
 Skriv `rovarsprak.py` med en **funktion** `rovarsprak(text)` som returnerar texten på rövarspråket:
 varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokalerna (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
 
@@ -50,4 +52,4 @@ När programmet fungerar, stå kvar i mappen `rovarsprak` och kör:
 check50 --local sgytek/prog1-uppgifter/main/rovarsprak
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 3](../delar/del3.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).

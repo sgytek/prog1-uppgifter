@@ -1,5 +1,7 @@
 # ja_nej
 
+[← Del 2](../delar/del2.md)
+
 Skriv `ja_nej.py` som frågar `Gillar du Python?` och svarar så här:
 
 | Svar | Utskrift |
@@ -51,4 +53,4 @@ När programmet fungerar, stå kvar i mappen `ja_nej` och kör:
 check50 --local sgytek/prog1-uppgifter/main/ja_nej
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 2](../delar/del2.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).

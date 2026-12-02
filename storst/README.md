@@ -1,5 +1,7 @@
 # storst
 
+[← Del 2](../delar/del2.md)
+
 Skriv `storst.py` som läser in två heltal (ett per rad) och skriver ut det största av dem. Är talen lika stora ska programmet skriva `Lika`.
 
 ```
@@ -45,4 +47,4 @@ När programmet fungerar, stå kvar i mappen `storst` och kör:
 check50 --local sgytek/prog1-uppgifter/main/storst
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 2](../delar/del2.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).

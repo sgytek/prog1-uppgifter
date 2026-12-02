@@ -1,5 +1,7 @@
 # jamnt
 
+[← Del 2](../delar/del2.md)
+
 Skriv `jamnt.py` som läser in ett heltal och skriver ut `jämnt` om talet är jämnt och `udda` om det är udda.
 
 ```
@@ -43,4 +45,4 @@ När programmet fungerar, stå kvar i mappen `jamnt` och kör:
 check50 --local sgytek/prog1-uppgifter/main/jamnt
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 2](../delar/del2.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).

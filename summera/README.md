@@ -1,5 +1,7 @@
 # summera
 
+[← Del 1](../delar/del1.md)
+
 Skriv `summera.py` som läser in två heltal (ett per rad) och skriver ut summan.
 
 ```
@@ -36,4 +38,4 @@ När programmet fungerar, stå kvar i mappen `summera` och kör:
 check50 --local sgytek/prog1-uppgifter/main/summera
 ```
 
-Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
+Allt grönt? Gå tillbaka till [Del 1](../delar/del1.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).
