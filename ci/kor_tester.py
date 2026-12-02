@@ -12,12 +12,32 @@ körningens sammanfattning. Avslutar med kod 1 om något test inte går igenom.
 
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
 GRON, ROD, GUL, NOLL = "\033[32m", "\033[31m", "\033[33m", "\033[0m"
+
+
+OVERSATTNINGAR = [
+    (r"(.+) not found", r"hittade inte filen \1"),
+    (r"expected program to reject input, but it did not",
+     "programmet godtog svaret, men det skulle ha frågat igen"),
+    (r"expected exit code (\d+), not (\d+)", r"programmet skulle avslutas med kod \1, men avslutades med kod \2"),
+    (r"timed out while waiting for program to exit",
+     "programmet avslutades inte. Väntar det kanske på mer inmatning?"),
+    (r"expected prompt for input, found none", "programmet frågade inte efter inmatning"),
+]
+
+
+def oversatt(text):
+    """Översätter check50:s vanligaste engelska felmeddelanden till svenska."""
+    for monster, svenska in OVERSATTNINGAR:
+        if re.fullmatch(monster, text):
+            return re.sub(monster, svenska, text)
+    return text
 
 
 def visa(varde):
@@ -42,6 +62,22 @@ def kor_uppgift(uppgift_dir, elev_dir):
             return None
 
 
+def installera_beroenden(uppgiftsmappar):
+    """Installerar paket som uppgifterna listar under dependencies i .cs50.yml, t.ex. pytest.
+
+    check50 --dev hoppar över det steget, så skriptet gör det i stället.
+    """
+    import yaml
+
+    paket = set()
+    for mapp in uppgiftsmappar:
+        installningar = yaml.safe_load((mapp / ".cs50.yml").read_text(encoding="utf-8")) or {}
+        paket.update((installningar.get("check50") or {}).get("dependencies") or [])
+    if paket:
+        print("Installerar " + ", ".join(sorted(paket)))
+        subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *sorted(paket)])
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)
@@ -58,6 +94,8 @@ def main():
         print("Hittade inga uppgiftsmappar att testa.")
         print("Mapparna måste heta exakt som uppgifterna: " + ", ".join(uppgifter))
         sammanfattning.append("Inga uppgiftsmappar hittades. Mapparna måste heta exakt som uppgifterna.")
+
+    installera_beroenden(uppgiftsrepo / "tester" / u for u in hittade)
 
     for uppgift in hittade:
         print(f"\n===== {uppgift} =====")
@@ -79,7 +117,7 @@ def main():
                 sammanfattning.append(f"- ✅ {r['description']}")
             elif r["passed"] is False:
                 orsak_data = r.get("cause") or {}
-                orsak = orsak_data.get("rationale") or ""
+                orsak = oversatt(orsak_data.get("rationale") or "")
                 print(f"{ROD}:( {r['description']}{NOLL}")
                 sammanfattning.append(f"- ❌ {r['description']}")
                 if orsak_data.get("expected") is not None and orsak_data.get("actual") is not None:

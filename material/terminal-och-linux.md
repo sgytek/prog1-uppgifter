@@ -1,0 +1,79 @@
+# Terminalen och Linux
+
+[← Startsidan](../README.md)
+
+## Terminalen
+
+I **terminalen** styr du datorn med textkommandon i stället för att klicka. Det låter gammaldags, men nästan all programmering och alla servrar sköts så. Det går snabbare, och kommandon kan sparas och upprepas.
+
+| Kommando | Gör | Exempel |
+|---|---|---|
+| `pwd` | visar vilken mapp du står i | `pwd` |
+| `ls` | listar filerna i mappen | `ls` |
+| `cd` | byter mapp | `cd prog1`, `cd ..` (upp en nivå), `cd ~` (hem) |
+| `mkdir` | skapar en mapp | `mkdir hej` |
+| `python3` | kör ett Python-program | `python3 hej.py` |
+| `code` | öppnar en fil i VS Code | `code hej.py` |
+| **Ctrl + C** | avbryter programmet som körs | |
+| **↑** | visar förra kommandot | |
+| **Tab** | fyller i fil- och mappnamn | |
+
+## Sökvägar
+
+En **sökväg** (path) säger var en fil ligger.
+
+- Windows: `C:\Users\ada\prog1\hej\hej.py`
+- Linux: `/home/ada/prog1/hej/hej.py`
+
+Linux har inga enhetsbokstäver som `C:`. Allt börjar i `/`, och din hemmapp är `~`. Linux skiljer också på stora och små bokstäver: `Hej.py` och `hej.py` är två olika filer.
+
+## WSL: Linux i Windows
+
+**WSL** (Windows Subsystem for Linux) kör ett riktigt Linux (Ubuntu) inuti Windows. Nästan alla servrar på internet kör Linux, så i kursen använder vi WSL som vår **server**.
+
+Starta WSL: Start-menyn → **Ubuntu** (eller skriv `wsl` i en vanlig terminal).
+
+Windows-filerna finns i WSL under `/mnt/c/`. Din Windows-hemmapp är alltså ungefär `/mnt/c/Users/DITTNAMN/`.
+
+## Paket och pakethanterare
+
+Program installeras i Linux med en **pakethanterare**:
+
+```bash
+sudo apt update
+sudo apt install python3-venv python3-pip
+```
+
+`sudo` betyder "kör som administratör". Linux frågar efter ditt WSL-lösenord.
+
+Python har en egen pakethanterare, **pip**, för Python-bibliotek:
+
+```bash
+pip install requests
+```
+
+## Virtuell miljö
+
+Olika projekt behöver olika bibliotek och versioner. En **virtuell miljö** (venv) är en egen mapp med bibliotek för ett enda projekt, så att projekten inte krockar.
+
+```bash
+cd ~/prog1/projekt
+python3 -m venv .venv            # skapa miljön (en gång)
+source .venv/bin/activate        # aktivera den (varje gång du öppnar terminalen)
+pip install fastapi uvicorn      # installeras bara i den här miljön
+```
+
+När miljön är aktiv står `(.venv)` först på raden. Skriv `deactivate` för att lämna den.
+
+Lista bibliotek i en fil, `requirements.txt`, så kan vem som helst installera samma sak med `pip install -r requirements.txt`. Mappen `.venv` ska inte committas. Lägg `.venv/` i `.gitignore`.
+
+## Processer
+
+Ett program som körs är en **process**. Operativsystemet håller reda på alla processer och delar ut processortid mellan dem.
+
+```bash
+ps aux        # lista alla processer
+top           # live-lista, avsluta med q
+```
+
+En server är bara en process som körs hela tiden och väntar på förfrågningar. Se [Webben och API:er](webb-och-api.md).

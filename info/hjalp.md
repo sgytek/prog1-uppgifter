@@ -24,3 +24,14 @@
 | Ingen knapp **Create Pull Request** | Gå till ditt repo på GitHub → **Pull requests → New pull request**, välj din gren i rutan **compare**. |
 | Kan inte välja läraren som reviewer | Läraren har inte accepterat inbjudan än. Påminn läraren. |
 | Fel i en del som redan är inlämnad | Välj delens gren under **Current branch**, rätta, commit och push. Din pull request uppdateras av sig själv. |
+
+## Terminalen, pytest och WSL
+
+| Problem | Lösning |
+|---|---|
+| `No such file or directory` när du kör `python halsa.py` | Du står i fel mapp. `cd halsa` först. Se var du står med `pwd`. |
+| `No module named pytest` | Installera: `python -m pip install pytest`. |
+| pytest hittar inga tester | Filen ska heta `test_något.py`, och funktionerna ska börja med `test_`. |
+| `git pull` i WSL ber om lösenord | Kör `gh auth login` och sedan `gh auth setup-git`. Se [Projektet](../material/projekt.md#din-server-wsl). |
+| Sidan på `localhost:8000` laddar inte | Körs `uvicorn` fortfarande i WSL-terminalen? Startade du med `--host 0.0.0.0`? |
+| Ändringen syns inte på servern | Har du pushat från Windows och kört `git pull` i WSL? Startade du om `uvicorn`? |

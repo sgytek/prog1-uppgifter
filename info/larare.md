@@ -1,6 +1,6 @@
 # Lärarinstruktioner
 
-[← Startsidan](../README.md)
+[← Startsidan](../README.md) · [Kursplan och vidareutveckling](kursplan.md)
 
 ## Översikt
 
@@ -58,7 +58,7 @@ Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat 
 ### 3. Google Classroom
 
 - **Välkomstinlägg "Kom igång":** klistra in texten nedan.
-- **En uppgift per del,** till exempel "Del 1". Skriv: "Gör Del 1: https://github.com/sgytek/prog1-uppgifter#del-1-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till delen i README. (Del 2: `#del-2-villkor`, Del 3: `#del-3-loopar`.)
+- **En uppgift per del,** till exempel "Del 1". Skriv: "Gör Del 1: https://github.com/sgytek/prog1-uppgifter#del-1-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till delen i README. (Del 2: `#del-2-villkor`, Del 3: `#del-3-loopar`, Del 4: `#del-4-felhantering`, Del 5: `#del-5-bibliotek`, Del 6: `#del-6-testa-din-kod`, Del 7: `#del-7-filer`, Del 8: `#del-8-reguljära-uttryck`, Del 9: `#del-9-objektorienterad-programmering`, Del 10: `#del-10-mer-python`.)
 
 Text till välkomstinlägget (Classroom visar inte markdown, så den är skriven som vanlig text):
 
