@@ -13,4 +13,43 @@ Skriv `betyg.py` som läser in en poäng (0–100) och skriver ut betyget.
 
 Är poängen mindre än 0 eller större än 100 ska programmet skriva `Ogiltig poäng`.
 
+```
+$ python3 betyg.py
+Poäng: 83
+B
+```
+
+```
+$ python3 betyg.py
+Poäng: 105
+Ogiltig poäng
+```
+
 Tänk extra på gränserna: vad ska exakt 50 ge?
+
+## Kom igång
+
+Läs uppgiften här och skriv koden i cs50.dev (i en annan flik). Skapa mappen och filen i terminalen på cs50.dev:
+
+```
+cd
+mkdir betyg
+cd betyg
+code betyg.py
+```
+
+Kör ditt program och prova själv:
+
+```
+python3 betyg.py
+```
+
+## Testa
+
+När programmet fungerar, stå kvar i mappen `betyg` och kör:
+
+```
+check50 --local sgytek/prog1-uppgifter/main/betyg
+```
+
+Allt grönt? Ta en skärmdump och lämna in i Google Classroom. Mer hjälp finns i [instruktionerna](../README.md#för-elever).
