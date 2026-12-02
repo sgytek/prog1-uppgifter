@@ -4,7 +4,7 @@
 
 UPPGIFTSREPO är en klon av det här repot (prog1-uppgifter). ELEVREPO är
 elevens repo. Varje mapp i elevens repo som har samma namn som en uppgift
-här (en mapp med .cs50.yml) testas mot den uppgiftens tester.
+i tester/ här (en mapp med .cs50.yml) testas mot den uppgiftens tester.
 
 Skriver resultatet i loggen och, i GitHub Actions, som en tabell i
 körningens sammanfattning. Avslutar med kod 1 om något test inte går igenom.
@@ -41,7 +41,7 @@ def main():
         sys.exit(__doc__)
     uppgiftsrepo, elevrepo = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
 
-    uppgifter = sorted(p.parent.name for p in uppgiftsrepo.glob("*/.cs50.yml"))
+    uppgifter = sorted(p.parent.name for p in uppgiftsrepo.glob("tester/*/.cs50.yml"))
     hittade = [u for u in uppgifter if (elevrepo / u).is_dir()]
 
     sammanfattning = ["## Testresultat", ""]
@@ -54,7 +54,7 @@ def main():
 
     for uppgift in hittade:
         print(f"\n===== {uppgift} =====")
-        resultat = kor_uppgift(uppgiftsrepo / uppgift, elevrepo / uppgift)
+        resultat = kor_uppgift(uppgiftsrepo / "tester" / uppgift, elevrepo / uppgift)
         if resultat is None:
             alla_ok = False
             print(f"{ROD}:( Testerna kunde inte köras.{NOLL}")

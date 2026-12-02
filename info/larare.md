@@ -1,12 +1,13 @@
 # Lärarinstruktioner
 
-[← Startsidan](README.md)
+[← Startsidan](../README.md)
 
 ## Översikt
 
 ```
 sgytek/prog1-uppgifter (det här repot, publikt)
   Uppgiftstexter, tester (check50) och instruktioner. Här utvecklar du.
+  tester/: en mapp per uppgift med check50-testerna. Uppgiftstexterna står i README.
   ci/kor_tester.py: skriptet som kör testerna på elevernas kod.
   mall/: innehållet i mallrepot nedan.
 
@@ -18,7 +19,7 @@ ELEV/prog1 (ett privat repo per elev, du är collaborator)
   Elevens kod. En gren per del (del1, del2 …) och en pull request per del.
 ```
 
-**Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift här testas med check50. Resultatet syns som ✓ eller ✗ på commiten och i pull requesten, med en sammanfattning per uppgift.
+**Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift i `tester/` här testas med check50. Resultatet syns som ✓ eller ✗ på commiten och i pull requesten, med en sammanfattning per uppgift.
 
 Du kan alltså lägga till och ändra uppgifter och tester här när som helst. Eleverna behöver aldrig ändra något i sina repon. Byt bara inte namn på uppgifter som eleverna redan har börjat på.
 
@@ -47,8 +48,8 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
-- [ ] [Kom igång](kom-igang.md): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
-- [ ] [Del 1](delar/del1.md): skapa och publicera grenen, lös `hej`, commit och push i Desktop.
+- [ ] [Kom igång](../README.md#kom-igång): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
+- [ ] [Del 1](../README.md#del-1-variabler-och-funktioner) enligt [Så gör du en del](../README.md#så-gör-du-en-del): skapa och publicera grenen, lös `hej`, commit och push i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.
@@ -56,8 +57,23 @@ Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat 
 
 ### 3. Google Classroom
 
-- **Välkomstinlägg:** länka till startsidan, `https://github.com/sgytek/prog1-uppgifter`, och be eleverna göra [Kom igång](kom-igang.md).
-- **En uppgift per del,** till exempel "Del 1". Länka till delens sida, `https://github.com/sgytek/prog1-uppgifter/blob/main/delar/del1.md`. Skriv: "Lämna in länken till din pull request."
+- **Välkomstinlägg "Kom igång":** klistra in texten nedan.
+- **En uppgift per del,** till exempel "Del 1". Skriv: "Gör Del 1: https://github.com/sgytek/prog1-uppgifter#del-1-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till delen i README. (Del 2: `#del-2-villkor`, Del 3: `#del-3-loopar`.)
+
+Text till välkomstinlägget (Classroom visar inte markdown, så den är skriven som vanlig text):
+
+```
+Kom igång med GitHub (gör en gång, före Del 1)
+
+1. Skapa ditt repo: gå till https://github.com/sgytek/prog1-mall och klicka
+   "Use this template" → "Create a new repository". Namn: prog1. Välj Private.
+2. Bjud in läraren: i ditt repo, Settings → Collaborators → Add people → mg-edu.
+3. Hämta repot: i GitHub Desktop, File → Clone repository → prog1 → Clone.
+4. Öppna i VS Code: i GitHub Desktop, Repository → Open in Visual Studio Code.
+
+Allt om kursen, delarna och uppgifterna: https://github.com/sgytek/prog1-uppgifter
+Spara den sidan som bokmärke.
+```
 
 ## Vid kursstart
 
@@ -83,27 +99,26 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
 
 ## Lägga till en uppgift
 
-1. Skapa en mapp, t.ex. `medelvarde/`. Namnet blir det mappnamn eleverna måste använda.
+1. Skapa en mapp i `tester/`, t.ex. `tester/medelvarde/`. Namnet blir det mappnamn eleverna måste använda.
 2. Lägg till `.cs50.yml`:
    ```yaml
    check50:
      checks: __init__.py
    ```
 3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser. Använd `.stdin("...", prompt=False)` så att elever inte underkänns för sin inmatningsprompt.
-4. Skriv `README.md` för uppgiften. Kopiera en befintlig och behåll avsnittet "Gör så här". Byt uppgiftens namn och delens nummer överallt.
-5. Testa mot en egen lösning innan du pushar:
+4. Testa mot en egen lösning innan du pushar:
    ```bash
-   cd /sökväg/till/min-losning/medelvarde && check50 --dev ~/prog1-uppgifter/medelvarde
+   cd /sökväg/till/min-losning/medelvarde && check50 --dev ~/prog1-uppgifter/tester/medelvarde
    ```
    Du kan också köra hela testskriptet som GitHub gör, mot en mapp med lösningar:
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
-6. Lägg till uppgiften på delens sida i `delar/` och pusha. Den testas automatiskt i elevernas repon från nästa push.
+5. Skriv uppgiftstexten under delens rubrik i [README](../README.md), som en `###`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
 ## Lägga till en ny del
 
-Kopiera `delar/del3.md` till `delar/del4.md` och ändra delens nummer, föreläsningen (`weeks/N` och `notes/N`), uppgifterna, grenen (`del4`) och checklistan. Länka den sedan från startsidan och från föregående dels sista rad.
+Lägg till ett nytt avsnitt sist i [README](../README.md), till exempel `## Del 4: Felhantering`, med raden för gren, föreläsning och Notes, och uppgifterna under. Lägg till delen i snabblänkarna högst upp.
 
 ## Felsökning
 

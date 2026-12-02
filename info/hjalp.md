@@ -1,6 +1,6 @@
 # Hjälp
 
-[← Startsidan](README.md)
+[← Startsidan](../README.md)
 
 **Kört fast?** Läs felmeddelandet. Kolla listan nedan. Fråga [CS50 Duck](https://cs50.ai) (AI-handledare, ger ledtrådar men inte lösningen). Fråga en kompis eller läraren.
 
