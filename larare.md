@@ -47,9 +47,8 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
-- [ ] [Kom igång](kom-igang.md): skapa repo från mallen, bjud in `mg-edu`, installera Python, Git och VS Code, `git clone`. Gör det gärna på en dator av samma sort som eleverna har.
-- [ ] **Inloggningen vid `git clone`/`git push`.** Git ska öppna webbläsaren och logga in mot GitHub. Har datorn redan en annan GitHub-inloggning sparad (till exempel din egen), se Felsökning nedan.
-- [ ] [Del 1](delar/del1.md): skapa grenen, lös `hej`, `git add`/`commit`/`push`.
+- [ ] [Kom igång](kom-igang.md): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
+- [ ] [Del 1](delar/del1.md): skapa och publicera grenen, lös `hej`, commit och push i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.
@@ -63,7 +62,7 @@ Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat 
 ## Vid kursstart
 
 - **Acceptera inbjudningar:** varje elev bjuder in dig som collaborator. Du får ett mejl från GitHub per elev. Klicka **View invitation → Accept invitation**. Inbjudningar gäller i 7 dagar. Har en gått ut får eleven bjuda in igen.
-- **Vanliga problem första lektionen:** fel kontonamn i `git clone`, kod skriven utanför mappen `prog1`, och git som frågar efter namn och e-post. Lösningarna finns i [Hjälp](hjalp.md).
+- **Vanliga problem första lektionen:** fel GitHub-konto i GitHub Desktop, kod skriven utanför mappen `prog1`, och fel mappnamn. Lösningarna finns i [Hjälp](hjalp.md).
 
 ## Rättning och feedback
 
@@ -91,7 +90,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
      checks: __init__.py
    ```
 3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser. Använd `.stdin("...", prompt=False)` så att elever inte underkänns för sin inmatningsprompt.
-4. Skriv `README.md` för uppgiften. Kopiera en befintlig och behåll avsnitten "Kom igång" och "Testa på GitHub". Byt uppgiftens namn överallt och ange rätt del i `git push -u origin delN`.
+4. Skriv `README.md` för uppgiften. Kopiera en befintlig och behåll avsnittet "Gör så här". Byt uppgiftens namn och delens nummer överallt.
 5. Testa mot en egen lösning innan du pushar:
    ```bash
    cd /sökväg/till/min-losning/medelvarde && check50 --dev ~/prog1-uppgifter/medelvarde
@@ -110,8 +109,7 @@ Kopiera `delar/del3.md` till `delar/del4.md` och ändra delens nummer, föreläs
 
 | Problem | Lösning |
 |---|---|
-| `git push` ger `403`, `Permission denied` eller `Repository not found` | Oftast är datorn inloggad med ett annat GitHub-konto än det som äger repot, t.ex. på en delad dator. Windows: öppna **Autentiseringshanteraren → Windows-autentiseringsuppgifter**, ta bort `git:https://github.com` och pusha igen, då öppnas inloggningen på nytt. Mac: ta bort `github.com` i **Nyckelhanterare**. Kontrollera också att adressen i `git remote -v` har elevens användarnamn. |
-| `python` öppnar Microsoft Store | Python installerades utan **Add python.exe to PATH**. Installera om med krysset, eller stäng av **Inställningar → Appar → Avancerade appinställningar → Alias för appkörning → python.exe**. |
+| Eleven hittar inte `prog1` i GitHub Desktop, eller push nekas | Desktop är inloggat med fel GitHub-konto. **File → Options → Accounts**: logga ut och in med kontot som äger repot. |
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
 | Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna i en undermapp. Mapparna ska ligga direkt i repot och heta exakt som uppgifterna. |
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |

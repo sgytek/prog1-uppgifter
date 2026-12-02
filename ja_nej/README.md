@@ -28,44 +28,10 @@ Tips: kolla in `.lower()`, `.strip()` och `or`.
 
 Fundera: vad ska `jaha` ge?
 
-## Kom igång
+## Gör så här
 
-Står du i grenen `del2`? Se [Del 2](../delar/del2.md), steg 1. Skapa sedan uppgiftens mapp och fil i terminalen i VS Code:
+1. I VS Code: skapa mappen `ja_nej` i `prog1`, och filen `ja_nej.py` i den mappen. Namnen måste stämma exakt.
+2. Kör programmet med ▶ uppe till höger och prova själv.
+3. Spara och testa: commit och push i GitHub Desktop, se [Del 2, steg 3](../delar/del2.md#3-gör-uppgifterna).
 
-```
-cd ~/prog1
-mkdir ja_nej
-cd ja_nej
-code ja_nej.py
-```
-
-Mappen och filen måste heta exakt så, annars hittar testerna dem inte.
-
-Kör ditt program och prova själv, med flera olika inmatningar:
-
-```
-python ja_nej.py
-```
-
-(Mac: `python3` i stället för `python`.)
-
-Spara en commit när något fungerar, och gärna ofta:
-
-```
-git add -A
-git commit -m "ja_nej: beskriv vad du har gjort"
-```
-
-## Testa på GitHub
-
-När du tycker att uppgiften är klar, pusha:
-
-```
-git push -u origin del2
-```
-
-Gå till ditt repo på GitHub och klicka på fliken **Actions**. Efter ungefär en minut får din push en grön bock ✓ eller ett rött kryss ✗. Klicka på den för att se resultatet för `ja_nej`.
-
-**Rött?** Läs vad testet väntade sig och vad ditt program skrev ut. Rätta, kör programmet själv igen, och gör `git add`, `git commit` och `git push` igen. Uppgiften är klar när `ja_nej` är grön.
-
-Gå sedan tillbaka till [Del 2](../delar/del2.md) och ta nästa uppgift. Har du kört fast? Se [Hjälp](../hjalp.md).
+Klar när `ja_nej` är grön under **Actions**. [← Tillbaka till Del 2](../delar/del2.md)
