@@ -20,6 +20,12 @@ from pathlib import Path
 GRON, ROD, GUL, NOLL = "\033[32m", "\033[31m", "\033[33m", "\033[0m"
 
 
+def visa(varde):
+    """Gör ett förväntat eller faktiskt värde läsbart: utan avslutande radbrytning, fler rader indragna."""
+    text = str(varde).rstrip("\n")
+    return text.replace("\n", "\n             ") if text else "(ingenting)"
+
+
 def kor_uppgift(uppgift_dir, elev_dir):
     """Kör check50 för en uppgift. Returnerar en lista med resultat, eller None vid krasch."""
     with tempfile.TemporaryDirectory() as tmp:
@@ -46,6 +52,7 @@ def main():
 
     sammanfattning = ["## Testresultat", ""]
     alla_ok = True
+    visade_jamforelse = False
 
     if not hittade:
         print("Hittade inga uppgiftsmappar att testa.")
@@ -74,19 +81,35 @@ def main():
                 orsak_data = r.get("cause") or {}
                 orsak = orsak_data.get("rationale") or ""
                 print(f"{ROD}:( {r['description']}{NOLL}")
-                if "expected" in orsak_data and "actual" in orsak_data:
-                    print(f"    väntade sig: {orsak_data['expected']!r}")
-                    print(f"    fick:        {orsak_data['actual']!r}")
+                sammanfattning.append(f"- ❌ {r['description']}")
+                if orsak_data.get("expected") is not None and orsak_data.get("actual") is not None:
+                    jamforelse = [
+                        "väntade sig: " + visa(orsak_data["expected"]),
+                        "fick:        " + visa(orsak_data["actual"]),
+                    ]
+                    visade_jamforelse = True
                 elif orsak:
-                    print(f"    {orsak}")
+                    jamforelse = [orsak]
+                else:
+                    jamforelse = []
                 if orsak_data.get("help"):
-                    print(f"    {orsak_data['help']}")
-                sammanfattning.append(f"- ❌ {r['description']}" + (f": `{orsak}`" if orsak else ""))
+                    jamforelse.append(orsak_data["help"])
+                rader = [r for rad in jamforelse for r in rad.splitlines()]
+                for rad in rader:
+                    print(f"    {rad}")
+                if rader:
+                    sammanfattning += ["  ```"] + [f"  {r}" for r in rader] + ["  ```"]
             else:
                 print(f"{GUL}:| {r['description']}{NOLL}")
                 print("    kördes inte, eftersom ett tidigare test misslyckades")
                 sammanfattning.append(f"- ⏸️ {r['description']} (kördes inte)")
         sammanfattning.append("")
+
+    if visade_jamforelse:
+        tips = ("Det testet skrev in när ditt program frågade syns inte under \"fick\". "
+                "Därför kan frågan och svaret hamna på samma rad.")
+        print(f"\n{tips}")
+        sammanfattning += [f"*{tips}*", ""]
 
     print()
     print(f"{GRON}Alla tester gick igenom!{NOLL}" if alla_ok else f"{ROD}Något test gick inte igenom. Se ovan.{NOLL}")

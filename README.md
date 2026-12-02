@@ -25,9 +25,21 @@ Alla delar görs på samma sätt. Byt `N` mot delens nummer.
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
 - **Current branch → New branch** → `delN` → **Create branch** → **Publish branch**.
 
-**2. Titta på föreläsningen och koda med.** Pausa och skriv samma kod själv i VS Code. Spara övningskoden i mappen `forelasningN`.
+**2. Titta på föreläsningen och koda med.** Länken finns under varje del nedan.
+- **Pausa videon** varje gång föreläsaren skriver kod.
+- **Skriv samma kod själv** i VS Code, i en mapp för föreläsningen (namnet står under varje del, t.ex. `forelasning0`). Skriv koden, kopiera den inte.
+- **Kör koden** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
+- **Ändra något** och kör igen. Vad händer?
 
-**3. Gör uppgifterna.** Varje uppgift får en egen mapp med samma namn, till exempel `hej/hej.py`. Namnen måste stämma exakt, annars hittar testerna inte din kod. Kör programmet med ▶ i VS Code.
+Du lär dig programmera med händerna, inte genom att titta på någon annan. Anteckningarna (Notes) har all kod i text, bra för att repetera.
+
+**3. Gör uppgifterna.** Varje uppgift är en **mapp** med en **Python-fil** i. `hej/hej.py` betyder: mappen `hej`, och i den filen `hej.py`.
+- **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hej`. Högerklicka sedan på mappen `hej` → **New File…** → `hej.py`.
+- **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hej`, sedan `code hej/hej.py`.
+
+Namnen måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code.
+
+`<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
 - GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to delN** → **Push origin**.
@@ -47,9 +59,18 @@ Alla delar görs på samma sätt. Byt `N` mot delens nummer.
 
 ## Del 1: Variabler och funktioner
 
-Gren: `del1` · 🎬 [Föreläsning 0](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Notes 0](https://cs50.harvard.edu/python/notes/0/)
+Gren: `del1`
 
-### hej
+### 🎬 [Föreläsning 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/)
+
+### 📄 [Anteckningar till föreläsning 0](https://cs50.harvard.edu/python/notes/0/)
+
+> [!IMPORTANT]
+> **Koda med!** Pausa varje gång föreläsaren skriver kod. Skriv samma kod själv i mappen `forelasning0`, kör den och se att den fungerar.
+
+### Uppgifter
+
+#### hej
 
 Skriv `hej/hej.py` som frågar efter ett namn och hälsar.
 
@@ -58,9 +79,9 @@ Vad heter du? Ada
 Hej, Ada!
 ```
 
-Exakt format: `Hej, NAMN!` (kommatecken och utropstecken). Frågan får se ut hur du vill.
+Programmet ska skriva ut exakt `Hej, <namn>!`, med mellanslag efter kommatecknet och utropstecken sist. Frågan får se ut hur du vill.
 
-### summera
+#### summera
 
 Skriv `summera/summera.py` som läser in två heltal (ett per rad) och skriver ut summan.
 
@@ -76,9 +97,18 @@ Fundera: vad händer om du glömmer `int()`? Prova!
 
 ## Del 2: Villkor
 
-Gren: `del2` · 🎬 [Föreläsning 1](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Notes 1](https://cs50.harvard.edu/python/notes/1/)
+Gren: `del2`
 
-### jamnt
+### 🎬 [Föreläsning 1: Conditionals](https://cs50.harvard.edu/python/weeks/1/)
+
+### 📄 [Anteckningar till föreläsning 1](https://cs50.harvard.edu/python/notes/1/)
+
+> [!IMPORTANT]
+> **Koda med!** Pausa varje gång föreläsaren skriver kod. Skriv samma kod själv i mappen `forelasning1`, kör den och se att den fungerar.
+
+### Uppgifter
+
+#### jamnt
 
 Skriv `jamnt/jamnt.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
 
@@ -89,7 +119,7 @@ udda
 
 Tips: `%` ger resten vid division. Vad blir `12 % 2`? Och `7 % 2`? Fundera: är 0 jämnt?
 
-### storst
+#### storst
 
 Skriv `storst/storst.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
 
@@ -101,7 +131,7 @@ Andra talet: 8
 
 Använd `if`, `elif` och `else`. Funktionen `max()` är inte tillåten den här gången!
 
-### ja_nej
+#### ja_nej
 
 Skriv `ja_nej/ja_nej.py` som frågar `Gillar du Python?` och svarar:
 
@@ -115,7 +145,7 @@ Stora/små bokstäver och mellanslag runt svaret ska inte spela roll: `JA` och `
 
 Tips: `.lower()`, `.strip()` och `or`.
 
-### betyg
+#### betyg
 
 Skriv `betyg/betyg.py` som läser in en poäng (0–100) och skriver ut betyget:
 
@@ -136,9 +166,18 @@ Tänk extra på gränserna: vad ska exakt 50 ge?
 
 ## Del 3: Loopar
 
-Gren: `del3` · 🎬 [Föreläsning 2](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Notes 2](https://cs50.harvard.edu/python/notes/2/)
+Gren: `del3`
 
-### rovarsprak
+### 🎬 [Föreläsning 2: Loops](https://cs50.harvard.edu/python/weeks/2/)
+
+### 📄 [Anteckningar till föreläsning 2](https://cs50.harvard.edu/python/notes/2/)
+
+> [!IMPORTANT]
+> **Koda med!** Pausa varje gång föreläsaren skriver kod. Skriv samma kod själv i mappen `forelasning2`, kör den och se att den fungerar.
+
+### Uppgifter
+
+#### rovarsprak
 
 Skriv `rovarsprak/rovarsprak.py` med en **funktion** `rovarsprak(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
 
