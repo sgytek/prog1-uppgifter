@@ -6,31 +6,56 @@ Välkommen! Här finns allt du behöver för kursens Python-uppgifter. Läs den 
 
 ## Så fungerar det
 
-Kursen är uppdelad i tre delar. Varje del går till så här:
+Kursen är uppdelad i **delar**. Varje del hör till en föreläsning och går till så här:
 
-1. **Titta på delens föreläsning** (en video från Harvards kurs CS50P). Gör det först, innan uppgifterna.
+1. **Titta på delens föreläsning och koda med** (se nedan). Gör det först, innan uppgifterna.
 2. **Gör delens uppgifter** i ordning. Du skriver koden på webbsidan **cs50.dev** och testar den med programmet **check50**, som direkt visar om din lösning är rätt.
-3. **Lämna in** varje uppgift i Google Classroom när alla tester är gröna.
+3. **Lämna in** när alla uppgifter i delen är gröna.
 
 Du jobbar med **två flikar** i webbläsaren:
 
 - **Den här sidan på GitHub.** Här läser du instruktioner och uppgifter. Uppgifterna finns bara här, inte i cs50.dev.
 - **cs50.dev.** Här skriver, kör och testar du din kod.
 
+## ⚠️ VIKTIGT: koda med föreläsaren
+
+**Att bara titta på föreläsningen räcker inte.** Du lär dig programmera genom att skriva kod själv, inte genom att se någon annan göra det.
+
+Så här gör du:
+
+1. Ha föreläsningen i en flik och **cs50.dev i en annan**.
+2. Varje gång föreläsaren skriver kod: **pausa videon och skriv samma kod själv** i cs50.dev. Skriv den, kopiera den inte.
+3. **Kör koden och kontrollera att den fungerar** och ger samma resultat som för föreläsaren. Gör den inte det? Leta efter skillnaden. Det är så du lär dig hitta fel.
+4. **Ändra lite och prova igen.** Vad händer om du byter ett värde eller tar bort en rad? Att experimentera är det bästa sättet att förstå.
+
+Skapa en mapp per föreläsning för din övningskod, till exempel:
+
+```
+cd
+mkdir forelasning0
+cd forelasning0
+```
+
+Det tar längre tid än att bara titta, men det är just det som bygger kunskapen. Uppgifterna blir mycket lättare efteråt.
+
 ## Kursens delar
 
-| Del | Titta först | Uppgifter, i ordning |
-|---|---|---|
-| 1. Variabler och inmatning | [Föreläsning 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [hej](hej/README.md), [summera](summera/README.md) |
-| 2. Villkor | [Föreläsning 1: Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [jamnt](jamnt/README.md), [storst](storst/README.md), [ja_nej](ja_nej/README.md), [betyg](betyg/README.md) |
-| 3. Loopar | [Föreläsning 2: Loops](https://cs50.harvard.edu/python/weeks/2/) | [rovarsprak](rovarsprak/README.md) |
+| Del | Titta och koda med | Läs (sammanfattning) | Uppgifter, i ordning |
+|---|---|---|---|
+| 1. Variabler och funktioner | [Föreläsning 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) | [Notes 0](https://cs50.harvard.edu/python/notes/0/) | [hej](hej/README.md), [summera](summera/README.md) |
+| 2. Villkor | [Föreläsning 1: Conditionals](https://cs50.harvard.edu/python/weeks/1/) | [Notes 1](https://cs50.harvard.edu/python/notes/1/) | [jamnt](jamnt/README.md), [storst](storst/README.md), [ja_nej](ja_nej/README.md), [betyg](betyg/README.md) |
+| 3. Loopar och listor | [Föreläsning 2: Loops](https://cs50.harvard.edu/python/weeks/2/) | [Notes 2](https://cs50.harvard.edu/python/notes/2/) | [rovarsprak](rovarsprak/README.md) |
+| 4. Felhantering | [Föreläsning 3: Exceptions](https://cs50.harvard.edu/python/weeks/3/) | [Notes 3](https://cs50.harvard.edu/python/notes/3/) | *Kommer snart* |
+| 5. Bibliotek | [Föreläsning 4: Libraries](https://cs50.harvard.edu/python/weeks/4/) | [Notes 4](https://cs50.harvard.edu/python/notes/4/) | *Kommer snart* |
+| 6. Testa din kod | [Föreläsning 5: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) | [Notes 5](https://cs50.harvard.edu/python/notes/5/) | *Kommer snart* |
+| 7. Filer | [Föreläsning 6: File I/O](https://cs50.harvard.edu/python/weeks/6/) | [Notes 6](https://cs50.harvard.edu/python/notes/6/) | *Kommer snart* |
 
 **Om föreläsningarna:**
 
-- De är på engelska och ganska långa. Du får gärna pausa, spola tillbaka och titta i flera omgångar.
+- De är på engelska och ganska långa. Dela gärna upp dem på flera tillfällen, och pausa och spola tillbaka så mycket du behöver.
 - Slå på undertexter. På YouTube kan du välja **Inställningar → Undertexter → Översätt automatiskt → Svenska**.
-- Föreläsaren skriver kod medan han pratar. Det lär du dig mest av om du skriver samma kod själv i cs50.dev samtidigt.
-- På föreläsningens sida finns också **Notes**, en skriven sammanfattning. Bra att läsa i efterhand.
+- **Notes** är en skriven sammanfattning av föreläsningen med all kod från den. Använd den för att repetera, slå upp något du missade eller hitta tillbaka till ett exempel. I Chrome och Edge kan du högerklicka på sidan och välja **Översätt till svenska**.
+- På föreläsningens sida finns också bilderna (Slides) och all källkod (Source Code).
 
 ## Innan du börjar (görs en gång)
 
@@ -96,18 +121,28 @@ Vi använder uppgiften **hej** som exempel. Gör likadant för de andra, men byt
 
    Tryck **pil upp** i terminalen för att få tillbaka ett kommando du redan har skrivit. Då slipper du skriva det igen.
 
-6. **Lämna in.** Se nästa avsnitt.
+6. **Nästa uppgift.** När uppgiften är grön går du vidare till nästa uppgift i delen. När **alla** uppgifter i delen är gröna lämnar du in, se nästa avsnitt.
 
 ## Lämna in
 
-Lämna in varje uppgift för sig, i uppgiftens inlämning i Google Classroom. Lämna in så snart allt är grönt.
+Du lämnar in **en gång per del**, när alla uppgifter i delen är gröna. I Google Classroom finns en inlämning för varje del: "Del 1", "Del 2" och så vidare.
 
-1. **Ta en skärmdump** av check50-resultatet där alla rader syns. På Windows trycker du **Windows + Shift + S**, på Mac **Cmd + Shift + 4** och på Chromebook **Ctrl + Shift + Visa fönster**.
-2. **Ladda ner din kodfil.** I cs50.dev: högerklicka på filen (t.ex. `hej.py`) i fillistan till vänster och välj **Download**.
-3. **Öppna uppgiften i Google Classroom.** Klicka på **Lägg till eller skapa → Fil** och bifoga **både** skärmdumpen och `.py`-filen.
+1. **Packa ihop delens mappar till en zip-fil.** Skriv i terminalen i cs50.dev:
+
+   ```
+   cd
+   zip -r del1.zip hej summera
+   ```
+
+   Byt `del1` mot delens nummer, och skriv namnen på delens uppgifter efter. För del 2 blir det `zip -r del2.zip jamnt storst ja_nej betyg`.
+
+2. **Ladda ner zip-filen.** Högerklicka på `del1.zip` i fillistan till vänster och välj **Download**.
+3. **Öppna inlämningen för delen i Google Classroom.** Klicka på **Lägg till eller skapa → Fil** och bifoga zip-filen.
 4. **Klicka på Lämna in.**
 
-Allt är inte grönt, men du har kört fast? Lämna in det du har ändå, och skriv en kommentar om var du fastnade.
+Läraren kör check50 på det du lämnar in, så du behöver inte ta skärmdumpar.
+
+Har du kört fast på någon uppgift? Lämna in det du har ändå, och skriv en kommentar om var du fastnade.
 
 ## Få hjälp
 
@@ -159,3 +194,7 @@ Testa i den här ordningen:
 Tips: använd `.stdin("...", prompt=False)` så att elever inte underkänns för att de saknar eller har en inmatningsprompt.
 
 </details>
+
+---
+
+Föreläsningar och Notes kommer från [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard University), licensierat under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Uppgifterna i det här repot är egna.

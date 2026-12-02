@@ -51,4 +51,4 @@ När programmet fungerar, stå kvar i mappen `ja_nej` och kör:
 check50 --local sgytek/prog1-uppgifter/main/ja_nej
 ```
 
-Allt grönt? Ta en skärmdump och lämna in i Google Classroom. Mer hjälp finns i [instruktionerna](../README.md#för-elever).
+Allt grönt? Gå vidare till nästa uppgift. När hela delen är klar lämnar du in, se [Lämna in](../README.md#lämna-in). Mer hjälp finns i [instruktionerna](../README.md).
