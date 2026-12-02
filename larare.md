@@ -47,10 +47,10 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
-- [ ] [Kom igång](kom-igang.md): skapa repo från mallen, bjud in `mg-edu`, starta cs50.dev, `git clone`.
-- [ ] [Del 1](delar/del1.md): skapa grenen, lös `hej`, kör check50, `git add`/`commit`/`push`.
-- [ ] **`git push` fungerar från cs50.dev.** Det här är det viktigaste att kontrollera. Får du `403`, `Permission denied` eller en fråga om lösenord, se Felsökning nedan.
-- [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen.
+- [ ] [Kom igång](kom-igang.md): skapa repo från mallen, bjud in `mg-edu`, installera Python, Git och VS Code, `git clone`. Gör det gärna på en dator av samma sort som eleverna har.
+- [ ] **Inloggningen vid `git clone`/`git push`.** Git ska öppna webbläsaren och logga in mot GitHub. Har datorn redan en annan GitHub-inloggning sparad (till exempel din egen), se Felsökning nedan.
+- [ ] [Del 1](delar/del1.md): skapa grenen, lös `hej`, `git add`/`commit`/`push`.
+- [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.
 - [ ] Som `mg-edu`: granska, kommentera och godkänn (se Rättning nedan). Merga som testkontot.
@@ -91,7 +91,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
      checks: __init__.py
    ```
 3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser. Använd `.stdin("...", prompt=False)` så att elever inte underkänns för sin inmatningsprompt.
-4. Skriv `README.md` för uppgiften. Kopiera en befintlig och behåll avsnitten "Kom igång", "Testa" och "Spara till GitHub", med rätt del i `git push -u origin delN`.
+4. Skriv `README.md` för uppgiften. Kopiera en befintlig och behåll avsnitten "Kom igång" och "Testa på GitHub". Byt uppgiftens namn överallt och ange rätt del i `git push -u origin delN`.
 5. Testa mot en egen lösning innan du pushar:
    ```bash
    cd /sökväg/till/min-losning/medelvarde && check50 --dev ~/prog1-uppgifter/medelvarde
@@ -110,7 +110,8 @@ Kopiera `delar/del3.md` till `delar/del4.md` och ändra delens nummer, föreläs
 
 | Problem | Lösning |
 |---|---|
-| `git push` från cs50.dev ger `403` eller `Permission denied` | cs50.dev har inte behörighet att pusha till elevens repo. Prova i terminalen: `gh auth login` (välj GitHub.com, HTTPS och logga in med webbläsaren), sedan `gh auth setup-git`, och pusha igen. Säger `gh` att `GITHUB_TOKEN` redan används: kör `unset GITHUB_TOKEN` först. |
+| `git push` ger `403`, `Permission denied` eller `Repository not found` | Oftast är datorn inloggad med ett annat GitHub-konto än det som äger repot, t.ex. på en delad dator. Windows: öppna **Autentiseringshanteraren → Windows-autentiseringsuppgifter**, ta bort `git:https://github.com` och pusha igen, då öppnas inloggningen på nytt. Mac: ta bort `github.com` i **Nyckelhanterare**. Kontrollera också att adressen i `git remote -v` har elevens användarnamn. |
+| `python` öppnar Microsoft Store | Python installerades utan **Add python.exe to PATH**. Installera om med krysset, eller stäng av **Inställningar → Appar → Avancerade appinställningar → Alias för appkörning → python.exe**. |
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
 | Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna i en undermapp. Mapparna ska ligga direkt i repot och heta exakt som uppgifterna. |
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |

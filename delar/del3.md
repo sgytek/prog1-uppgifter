@@ -8,11 +8,10 @@ Har du inte gjort [Kom igång](../kom-igang.md) än? Gör det först.
 
 ## Steg 1: Skapa en gren för delen
 
-Du gör varje del i en egen gren. Skriv i terminalen i cs50.dev, en rad i taget:
+Du gör varje del i en egen gren. Öppna mappen `prog1` i VS Code och skriv i terminalen, en rad i taget:
 
 ```
-cd
-cd prog1
+cd ~/prog1
 git switch main
 git pull
 git switch -c del3
@@ -28,36 +27,38 @@ Nu står du i grenen `del3`. Allt du gör i den här delen hamnar där.
 
 📄 **[Notes 2](https://cs50.harvard.edu/python/notes/2/)**: skriven sammanfattning med all kod från föreläsningen.
 
-> ⚠️ **VIKTIGT:** Pausa videon varje gång föreläsaren skriver kod. **Skriv samma kod själv** i cs50.dev, kör den och kontrollera att den fungerar. Det är så du lär dig. Se [Kom igång](../kom-igang.md#6-viktigt-koda-med-föreläsaren) om du är osäker på hur.
+> ⚠️ **VIKTIGT:** Pausa videon varje gång föreläsaren skriver kod. **Skriv samma kod själv** i VS Code, kör den och kontrollera att den fungerar. Det är så du lär dig. Se [Kom igång](../kom-igang.md#7-viktigt-koda-med-föreläsaren) om du är osäker på hur.
 
 Spara din övningskod i en egen mapp i ditt repo:
 
 ```
-cd
-cd prog1
+cd ~/prog1
 mkdir forelasning2
 cd forelasning2
 ```
 
 ## Steg 3: Gör uppgifterna
 
-Gör dem i ordning. Klicka på uppgiften för att läsa den. Varje uppgift är klar när allt är grönt i check50.
+Gör dem i ordning. Klicka på uppgiften för att läsa den. Varje uppgift är klar när den är grön i testerna på GitHub.
 
 1. **[rovarsprak](../rovarsprak/README.md)**: Översätt text till rövarspråket
 
-**Spara till GitHub efter varje uppgift**, och gärna oftare:
+**Gör en commit** varje gång något fungerar:
 
 ```
-cd
-cd prog1
-git add .
+git add -A
 git commit -m "Beskriv vad du har gjort"
-git push -u origin del3
 ```
 
 Skriv ett kort meddelande om vad du har gjort, till exempel `git commit -m "hej klar"`.
 
-Varje gång du pushar kör GitHub testerna automatiskt. Resultatet ser du på fliken **Actions** i ditt repo: grön bock ✓ eller rött kryss ✗.
+**Pusha för att testa.** När en uppgift känns klar skickar du dina commits till GitHub:
+
+```
+git push -u origin del3
+```
+
+Varje gång du pushar kör GitHub testerna automatiskt. Resultatet ser du på fliken **Actions** i ditt repo efter ungefär en minut: grön bock ✓ eller rött kryss ✗. Klicka på det för att se vilka tester som gick igenom. Rött? Rätta, committa och pusha igen.
 
 ## Steg 4: Lämna in
 
