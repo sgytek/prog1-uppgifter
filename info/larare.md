@@ -14,7 +14,9 @@ sgytek/prog1-uppgifter (det här repot, publikt)
 sgytek/prog1-mall (publikt mallrepo, "template")
   Det eleverna kopierar en gång. Innehåller en README,
   .github/workflows/check50.yml (testerna) och
-  .github/instructions/uppgifter.instructions.md (Copilot som handledare i uppgiftsmapparna).
+  .github/instructions/uppgifter.instructions.md (Copilot som handledare i uppgiftsmapparna) och
+  anteckningar/ (CS50P:s anteckningar som Markdown, så att Copilot kan söka i dem).
+  Anteckningarna hämtas med verktyg/hamta_anteckningar.py.
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
   Elevens kod. En gren och en pull request per föreläsning (f0, f1 …) och per projektsteg (projekt1, projekt2, projekt3).
@@ -129,7 +131,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
-5. Lägg till uppgiftsmappen i `applyTo` i [`mall/.github/instructions/uppgifter.instructions.md`](../mall/.github/instructions/uppgifter.instructions.md) och pusha mallen, så att Copilot är handledare även i den nya mappen. Det gäller bara repon som skapas efteråt. Befintliga elever kan lägga till mappnamnet själva.
+5. Lägg till uppgiftsmappen i `applyTo` och i tabellen över föreläsningar i [`mall/.github/instructions/uppgifter.instructions.md`](../mall/.github/instructions/uppgifter.instructions.md) och pusha mallen, så att Copilot är handledare även i den nya mappen. Det gäller bara repon som skapas efteråt. Befintliga elever kan lägga till mappnamnet själva.
 6. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
 ## Lägga till en föreläsning
