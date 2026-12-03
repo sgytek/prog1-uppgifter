@@ -72,6 +72,6 @@ Lägg märke till hur mycket mer man måste tänka på i C: hur mycket minne nam
 
 **Trender just nu:**
 
-- **AI-stödd utveckling:** agenter som skriver kod efter instruktioner. Programmerarens roll flyttas mot att specificera, granska och testa.
+- **AI-stödd utveckling:** AI som GitHub Copilot skriver kod efter instruktioner. Programmerarens roll flyttas mot att bestämma vad som ska byggas, och att läsa, granska och testa koden.
 - **Säkrare språk:** Rust ersätter C på allt fler ställen, eftersom det förhindrar många minnesfel.
 - **Automatisering, devops:** test och driftsättning sker automatiskt vid varje push, som i den här kursen.

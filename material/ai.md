@@ -1,0 +1,59 @@
+# Att programmera med AI
+
+[← Startsidan](../README.md)
+
+I kursen använder vi **GitHub Copilot**, en AI som finns inbyggd i VS Code. Som elev får du den gratis genom **GitHub Copilot Student**. Läraren visar hur du aktiverar den.
+
+Copilot kan två saker:
+
+- **Svara på frågor** i chatten (**Copilot Chat**): förklara ett felmeddelande, ett begrepp eller vad en rad kod gör.
+- **Skriva kod:** föreslå kod medan du skriver, eller, i agentläget, skapa och ändra filer själv utifrån det du ber om.
+
+Allt fler programmerare arbetar med AI. Den skriver mycket av koden, men människan bestämmer vad som ska byggas, läser och förstår koden och tar ansvar för att den fungerar. Därför tränar kursen både att skriva kod själv och att läsa och förstå kod som någon annan har skrivit.
+
+## När får du använda vad?
+
+| | Fråga Copilot | Låta Copilot skriva kod |
+|---|---|---|
+| **Föreläsningar och uppgifter** | ✅ | ❌ Du skriver all kod själv |
+| **Projekten** | ✅ | ✅ Men du ska förstå allt |
+| **Proven** | ❌ | ❌ |
+
+**Uppgifterna** är där du lär dig programmera. Det lär du dig bara genom att skriva koden själv, med egna fingrar, och göra egna fel. Använd chatten som en handledare: fråga om det du inte förstår, men be inte om lösningen.
+
+**Copilot är handledare i uppgiftsmapparna.** Ditt repo har en fil, `.github/instructions/uppgifter.instructions.md`, som säger åt Copilot att ge förklaringar, frågor och ledtrådar i stället för färdig kod när du arbetar i en uppgiftsmapp eller en `forelasning`-mapp. Ha uppgiftens fil öppen när du frågar, så vet Copilot att det gäller. I `projekt/` gäller inte instruktionen, där hjälper Copilot fullt ut. Ändra inte filen.
+
+**Stäng av kodförslagen** när du gör uppgifter. Annars föreslår Copilot färdig kod medan du skriver, och då är det inte din kod längre. Klicka på Copilot-ikonen längst ner i VS Code och stäng av kodkompletteringen (*completions*). Slå på den igen när du arbetar med projektet.
+
+## Bra frågor till Copilot
+
+Be om förklaringar och ledtrådar, inte lösningar:
+
+- "Vad betyder det här felmeddelandet?" (klistra in det)
+- "Förklara vad `range(1, 10, 2)` gör."
+- "Mitt program skriver 3.5 men jag vill ha 3.50. Ge mig en ledtråd, inte koden."
+- "Vad är skillnaden mellan `return` och `print`?"
+- "Varför blir `0.1 + 0.2` inte `0.3`?"
+
+Ge sammanhang: "Jag går en nybörjarkurs i Python och har bara lärt mig variabler och villkor."
+
+## Copilot i projekten
+
+I projekten får Copilot skriva kod åt dig, till exempel i agentläget i chatten. Det gör att du kan bygga mer än du själv kunde skriva från grunden. Men det är inte hur avancerat programmet blir som bedöms, utan **att du förstår koden och kan förklara dina val**. Se [Redovisning](projekt.md#redovisning).
+
+Så arbetar du:
+
+1. **Bestäm själv vad du vill bygga** innan du ber om kod. Skriv det kort i `projekt/README.md`.
+2. **Be om små steg.** "Lägg till att man kan välja svårighetsgrad" fungerar bättre än "gör hela spelet".
+3. **Läs koden Copilot skrev.** Förstår du inte en rad: fråga vad den gör, eller slå upp den. Kod du inte förstår kan du inte redovisa.
+4. **Kör och testa** efter varje steg. Copilot har ofta fel, med full säkerhet.
+5. **Välj.** Fråga efter flera sätt att lösa något, och välj ett. Säg nej till förslag du inte vill ha. Det är dina val som visar att du förstår.
+6. **Ändra själv.** Gör egna ändringar i koden. Det är bästa sättet att se om du förstått den.
+7. **Commit efter varje steg som fungerar.** Blir nästa steg fel kan du gå tillbaka.
+
+## Bra att veta
+
+- **AI kan hitta på saker:** funktioner som inte finns, bibliotek med fel namn, fakta som inte stämmer.
+- **Det är din kod.** Du ansvarar för allt du pushar, oavsett vem som skrev det.
+- **Lämna aldrig ut hemligheter** som lösenord eller API-nycklar i chatten eller i koden du pushar.
+- Mer om ansvar och upphovsrätt: [Programmering och samhället](samhalle-och-etik.md).

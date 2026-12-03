@@ -12,8 +12,9 @@ sgytek/prog1-uppgifter (det här repot, publikt)
   mall/: innehållet i mallrepot nedan.
 
 sgytek/prog1-mall (publikt mallrepo, "template")
-  Det eleverna kopierar en gång. Innehåller bara en README och
-  .github/workflows/check50.yml.
+  Det eleverna kopierar en gång. Innehåller en README,
+  .github/workflows/check50.yml (testerna) och
+  .github/instructions/uppgifter.instructions.md (Copilot som handledare i uppgiftsmapparna).
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
   Elevens kod. En gren och en pull request per föreläsning (f0, f1 …) och per projektsteg (projekt1, projekt2, projekt3).
@@ -128,7 +129,8 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
-5. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
+5. Lägg till uppgiftsmappen i `applyTo` i [`mall/.github/instructions/uppgifter.instructions.md`](../mall/.github/instructions/uppgifter.instructions.md) och pusha mallen, så att Copilot är handledare även i den nya mappen. Det gäller bara repon som skapas efteråt. Befintliga elever kan lägga till mappnamnet själva.
+6. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
 ## Lägga till en föreläsning
 
@@ -142,5 +144,6 @@ README är uppdelad i tre delar (`## Del 1: Grunderna` …) och Överkurs. Varje
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
 | Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna i en undermapp. Mapparna ska ligga direkt i repot och heta exakt som uppgifterna. |
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |
+| Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
 | Eleven har ändrat eller tagit bort `check50.yml` | Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
 | Du vill ändra själva workflow-filen | Ändra hellre `ci/kor_tester.py`, eftersom den hämtas från det här repot vid varje körning. Ändringar i `mall/` gäller bara repon som skapas efteråt. |

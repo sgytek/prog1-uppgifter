@@ -32,7 +32,7 @@ Läs **nerifrån och upp**:
 2. **Raden ovanför** visar koden som kraschade.
 3. **`line 3`** säger var. Gå dit.
 
-Klistra gärna in felmeddelandet i [CS50 Duck](https://cs50.ai) och fråga vad det betyder.
+Klistra gärna in felmeddelandet i Copilot Chat och fråga vad det betyder.
 
 ## Skriv ut för att se vad som händer
 
@@ -66,4 +66,4 @@ Prova på en loop. Se hur variablerna ändras varje varv.
 
 ## Gummiankan
 
-Förklara koden, rad för rad, högt för en gummianka (eller en kompis). Ofta hör du själv var det blir fel. Därför heter CS50:s AI-handledare *Duck*.
+Förklara koden, rad för rad, högt för en gummianka (eller en kompis). Ofta hör du själv var det blir fel. Det fungerar också att förklara för Copilot Chat och be den ställa frågor tillbaka.

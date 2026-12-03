@@ -21,7 +21,7 @@ Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar*
 - **Välj hur du lär dig bäst.** Varje föreläsning finns som video och som text (anteckningarna). Gillar du att läsa går anteckningarna ofta snabbare. Lär du dig bäst av att se och höra, ta videon. Det viktiga är att du **följer med aktivt**: skriv koden själv, kör den och ändra i den.
 - **Del 1–3 är kursen.** Sikta på att hinna dem i lugn och jämn takt.
 - **Överkursen** är för dig som vill och hinner. Den är meriterande för de högre betygen, men först när grunden sitter.
-- **AI:** till uppgifterna använder du ingen AI-agent, men gärna [CS50 Duck](https://cs50.ai) som handledare. I [projektet](material/projekt.md) får du bygga fritt med en AI-agent.
+- **AI:** vi använder GitHub Copilot. Till föreläsningar och uppgifter får du **fråga** Copilot om allt, men du **skriver all kod själv**. I [projektet](material/projekt.md) får Copilot skriva kod, och där redovisar du genom att förklara koden och dina val. [Mer om AI i kursen](material/ai.md)
 
 ### Material
 
@@ -33,7 +33,7 @@ Förklaringar med kodexempel, utöver föreläsningarna. Länkarna finns också 
 - [Felsökning](material/felsokning.md): tre sorters fel, läsa en traceback, debuggern
 - [Terminalen och Linux](material/terminal-och-linux.md): kommandon, WSL, paket, virtuell miljö, processer
 - [Webben och API:er](material/webb-och-api.md): klient och server, HTTP, portar, JSON, FastAPI, Tailwind, tillgänglighet
-- [Att programmera med en AI-agent](material/ai-agenter.md)
+- [Att programmera med AI](material/ai.md): GitHub Copilot, vad som är tillåtet när, bra frågor
 - [Programmering och samhället](material/samhalle-och-etik.md): vem bygger tekniken, etik, licenser, programspråk och trender
 - [Projektet](material/projekt.md): ditt eget projekt genom kursen, och din server i WSL
 
@@ -99,7 +99,7 @@ Du behöver inte vänta på feedback. Börja på nästa föreläsning med en ny 
 
 ## När en del är klar
 
-**Projekt.** Bygg vidare på ditt eget projekt med en AI-agent, enligt **Projekt** sist i delen. Gör det i grenen `projektN` (N = delens nummer) och lämna in det som en pull request med titeln `Projekt N`, på samma sätt som en föreläsning. Se [Projektet](material/projekt.md).
+**Projekt.** Arbeta med ditt eget projekt, med hjälp av Copilot, enligt **Projekt** sist i delen. Du redovisar genom att förklara koden och dina val. Gör det i grenen `projektN` (N = delens nummer) och lämna in det som en pull request med titeln `Projekt N`, på samma sätt som en föreläsning. Se [Projektet](material/projekt.md).
 
 **Prov.** Varje del avslutas med ett skriftligt prov i en låst miljö. Läraren berättar när.
 
@@ -264,9 +264,11 @@ Tips: gå igenom texten tecken för tecken med en `for`-loop och bygg upp en ny 
 
 ### Projekt 1
 
-Gren: `projekt1` · Med AI-agent · [Så gör du](material/projekt.md)
+Gren: `projekt1` · Med Copilot · [Så gör du](material/projekt.md)
 
-Välj ett ämne du tycker om och bygg ett terminalprogram om det. Det ska fråga användaren saker, göra olika saker beroende på svaren (villkor) och upprepa något (loopar), till exempel en meny eller ett quiz med poäng. Skriv i `projekt/README.md` vad projektet är. **Rita ett flödesschema** över en del av koden själv.
+**Helt fritt:** bygg vad du vill i Python, gärna något du är nyfiken på. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. Behöver du idéer: spel, generativ konst, diagram över din egen data, simuleringar och mycket mer finns i [Projekt 1: helt fritt](material/projekt.md#projekt-1-helt-fritt).
+
+Du redovisar genom att förklara en del av koden och dina val. [Så går redovisningen till](material/projekt.md#redovisning)
 
 ### Prov
 
@@ -390,9 +392,9 @@ Använd modulen `statistics`. Vad är skillnaden mellan medel och median? Varfö
 
 ### Projekt 2
 
-Gren: `projekt2` · Med AI-agent · [Så gör du](material/projekt.md)
+Gren: `projekt2` · Med Copilot · [Så gör du](material/projekt.md)
 
-**Försök knäcka ditt program.** Skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `projekt/README.md` och laga det. Använd sedan ett bibliotek: slump, datum eller ett öppet API från nätet. Kör projektet i **WSL** med en virtuell miljö.
+Bygg vidare på ditt projekt, eller börja på ett nytt. **Försök knäcka ditt program:** skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `projekt/README.md` och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö.
 
 ### Prov
 
@@ -506,9 +508,9 @@ Tips: `csv.DictReader`, och `sorted` med `key=` och `reverse=True`.
 
 ### Projekt 3
 
-Gren: `projekt3` · Med AI-agent · [Så gör du](material/projekt.md)
+Gren: `projekt3` · Med Copilot · [Så gör du](material/projekt.md)
 
-Gör om programmet till ett **webb-API med FastAPI**, med några tester. Bygg en **webbsida** med Tailwind som använder API:et, och spara data i en fil så att den finns kvar. **Kör appen på din server** i WSL och testa tillgängligheten med Lighthouse.
+Gör projektet till en **webbapp**: ett API med FastAPI, med några tester, och en **webbsida** med Tailwind som använder API:et. Spara data i en fil så att den finns kvar. **Kör appen på din server** i WSL och testa tillgängligheten med Lighthouse.
 
 ### Prov
 
@@ -636,7 +638,7 @@ Tips: en dictionary för att räkna, `string.punctuation`, och `sorted` med en `
 
 ### Projekt
 
-Med AI-agent · [Så gör du](material/projekt.md)
+Med Copilot · [Så gör du](material/projekt.md)
 
 Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget som du vill lära dig. Fortsätt i grenen för ditt senaste projektsteg, eller gör en ny.
 

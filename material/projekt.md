@@ -2,9 +2,9 @@
 
 [← Startsidan](../README.md)
 
-Efter var och en av kursens tre delar bygger du vidare på ett **eget projekt**, fritt och med hjälp av en AI-agent. Projektet växer genom kursen: från ett litet terminalprogram till en webbapp som körs på din egen server.
+Efter var och en av kursens tre delar arbetar du med ett **eget projekt**, med hjälp av GitHub Copilot. Här får Copilot skriva kod, så du kan bygga mer än du skulle hinna själv.
 
-Läs först [Att programmera med en AI-agent](ai-agenter.md). Där står reglerna.
+Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa och förstå koden och förklara dina val**. Se [Redovisning](#redovisning). Läs också [Att programmera med AI](ai.md).
 
 ## Var projektet ligger
 
@@ -15,31 +15,53 @@ prog1/
 ├── hej/
 ├── summera/
 └── projekt/
-    ├── README.md      ← vad projektet är, och din reflektion efter varje projektsteg
+    ├── README.md      ← vad projektet är, dina val och din reflektion
     └── ...
 ```
 
-Öppna mappen `prog1` i **Antigravity** (**File → Open Folder**). Projektet kommer med till nästa steg när din pull request har mergats och du gör nästa gren från `main`.
+Projektet kommer med till nästa steg när din pull request har mergats och du gör nästa gren från `main`.
 
-## Välj ett ämne
+## Projekt 1: helt fritt
 
-Något du tycker är kul eller vet mycket om: din sport, ett spel, musik, mat, ett skolämne, din hobby. Exempel:
+Bygg vad du vill, i Python. Välj något du är nyfiken på. Det får gärna vara mer avancerat än det du har lärt dig hittills, så länge du kan förklara koden. Börja litet och bygg ut.
 
-- en träningsdagbok
-- ett quiz om en film- eller spelserie
-- en receptsamling som räknar om portioner
-- ett textäventyr
-- en budgetkalkylator
+Några idéer för att visa vad som är möjligt:
 
-## Trappan
+**Spel**
+- Ett textäventyr där valen leder till olika slut.
+- Ett enkelt arkadspel med grafik och tangentbordsstyrning, med biblioteket `pygame`.
+- Ett quiz om något du kan mycket om, med poäng och topplista.
 
-Ett steg efter varje del. Varje steg bygger på förra. Saknar ditt ämne något steg? Prata med läraren.
+**Grafik och konst**
+- Generativ konst med `turtle`: mönster, spiraler, fraktaler som ser olika ut varje gång.
+- En ritad klocka eller ett solsystem som rör sig.
+
+**Data och diagram**
+- Mät något i din vardag, till exempel träning, sömn eller skärmtid, och rita diagram med `matplotlib`.
+- Hämta väder från SMHI:s öppna data och visa prognosen.
+- Analysera en bok från Project Gutenberg: vanligaste orden, längsta meningen, vem som nämns mest.
+
+**Simulering**
+- Kasta tärning en miljon gånger: stämmer sannolikheterna?
+- Hur sprids en smitta i en klass? En enkel modell med slump.
+- Ett kast med en boll: rita banan med fysikens formler och olika vinklar.
+
+**Verktyg**
+- En lösenordsgenerator som också bedömer hur starkt ett lösenord är.
+- Glosförhör som frågar om orden du svarat fel på oftare.
+- En budget- eller sparkalkylator.
+- En chattbot med egna regler som svarar på frågor om något ämne.
+
+Inget av det här passar? Prata med läraren om din egen idé.
+
+## Projekt 2 och 3
+
+Bygg vidare på ditt projekt, eller börja på ett nytt om det passar bättre.
 
 | Efter | Bygg | Läs också |
 |---|---|---|
-| **Del 1: Grunderna** | Ett terminalprogram om ditt ämne. Det ska fråga användaren saker, göra olika saker beroende på svaren och upprepa något, till exempel en meny som visas tills man väljer Avsluta eller ett quiz med poäng. Skriv `projekt/README.md`: vad ska projektet bli? **Rita ett flödesschema** över en del av koden. Agenten får skriva koden, men schemat gör du. | [Datorn och Python](datorn-och-python.md), [Problemlösning](problemlosning.md) |
-| **Del 2: Felhantering och bibliotek** | **Försök knäcka ditt eget program.** Skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista allt som kraschar i README och laga det. Använd sedan ett bibliotek: slump, datum eller ett öppet API från nätet. Kör projektet i **WSL** med en virtuell miljö. | [Felsökning](felsokning.md), [Terminalen och Linux](terminal-och-linux.md) |
-| **Del 3: Testning, filer och webbappen** | Gör om programmet till ett **webb-API med FastAPI**, med några tester. Bygg en **webbsida** med Tailwind som använder API:et. Spara data i en fil så att den finns kvar. **Kör appen på din server** (nedan) och testa tillgängligheten med Lighthouse. | [Webben och API:er](webb-och-api.md), [Programmering och samhället](samhalle-och-etik.md) |
+| **Del 2: Felhantering och bibliotek** | **Försök knäcka ditt program.** Skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista allt som kraschar i README och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö. | [Felsökning](felsokning.md), [Terminalen och Linux](terminal-och-linux.md) |
+| **Del 3: Testning, filer och webbappen** | Gör projektet till en **webbapp**: ett API med FastAPI, med några tester, och en webbsida med Tailwind. Spara data i en fil så att den finns kvar. **Kör appen på din server** (nedan) och testa tillgängligheten med Lighthouse. | [Webben och API:er](webb-och-api.md), [Programmering och samhället](samhalle-och-etik.md) |
 | *Överkurs* | Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget du vill lära dig. | |
 
 ## Din server: WSL
@@ -47,7 +69,7 @@ Ett steg efter varje del. Varje steg bygger på förra. Saknar ditt ämne något
 Riktiga webbappar körs på en server, oftast en Linux-dator. Vi låtsas att WSL är den servern. Du utvecklar i Windows, pushar till GitHub, och servern hämtar koden därifrån. Precis så går det till i riktiga företag, fast med en dator i ett datacenter.
 
 ```
-Antigravity (Windows) ── push ──▶ GitHub ── pull ──▶ WSL-servern ──▶ webbläsaren
+VS Code (Windows) ── push ──▶ GitHub ── pull ──▶ WSL-servern ──▶ webbläsaren
 ```
 
 ### En gång: förbered servern
@@ -75,7 +97,7 @@ cd ~/server/prog1/projekt && python3 -m venv .venv
 
 ### Varje gång: hämta och starta
 
-Pusha först från Antigravity eller GitHub Desktop. Sedan i WSL:
+Pusha först från GitHub Desktop. Sedan i WSL:
 
 ```bash
 cd ~/server/prog1 && git pull
@@ -93,11 +115,33 @@ Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch projek
 
 **Tänk på:** servern kör koden som finns på GitHub, inte den du har på datorn. Ser du inte din ändring? Har du pushat? Har du kört `git pull`?
 
-## Bedömning
+## Redovisning
 
-Projekten bedöms tillsammans med uppgifterna och proven. Det läraren tittar efter:
+Varje projektsteg redovisas i ett kort samtal med läraren, vid datorn. Du behöver inte ha byggt något stort. Du ska visa att du **kan läsa kod, förstå den och göra medvetna val**. Det är just det programmerare gör mest när AI skriver mycket av koden.
 
-- Kan du **förklara och ändra** koden?
-- Har projektet **växt** i varje steg, med commits efter hand?
-- Är det **anpassat till användaren**: tydliga frågor och felmeddelanden, och tillgängligt?
-- Visar din **reflektion** vad du gjorde, vad agenten gjorde och vad du lärde dig?
+### Förbered
+
+Skriv under rubriken **Mina val** i `projekt/README.md`:
+
+- **Vad programmet gör**, i några meningar.
+- **En del av koden du kan förklara noga**, till exempel en funktion eller en loop. Rita gärna ett [flödesschema](problemlosning.md) över den.
+- **Minst två val du gjorde.** Vad bad du Copilot om? Vilka förslag tog du, ändrade eller sa nej till, och varför?
+- **Vad som var svårt**, och vad du lärde dig.
+
+### Under redovisningen
+
+1. **Visa programmet** när det körs.
+2. **Förklara den del du har valt**, rad för rad, med egna ord.
+3. **Läraren pekar på en annan del:** vad gör den? Vad händer om användaren skriver till exempel 0, ingenting eller en bokstav? Följ koden steg för steg.
+4. **Dina val:** varför löste du det så? Fanns det något annat sätt?
+5. **Ändra något på plats**, till exempel en text, en regel eller en gräns, och kör igen.
+
+### Vad läraren tittar efter
+
+| | Läsa och förstå koden | Val |
+|---|---|---|
+| **E** | Förklarar med egna ord vad en enklare del gör, och kan följa koden för ett givet exempel. | Kan berätta vad du bad om och vad du valde. |
+| **C** | Förklarar hur delarna hänger ihop, och vad som händer i olika fall, även när något går fel. Gör en ändring på plats. | Motiverar dina val och vad du ändrade i Copilots förslag. |
+| **A** | Förklarar även svårare delar och ser brister i koden, till exempel fall som inte hanteras, otydliga namn eller problem för användaren. Gör ändringar självständigt. | Jämför olika lösningar och förklarar varför du valde som du gjorde. |
+
+Läraren tittar också på att projektet har **vuxit med commits efter hand**, och att det är **anpassat till användaren**: tydliga frågor och felmeddelanden, och tillgängligt.

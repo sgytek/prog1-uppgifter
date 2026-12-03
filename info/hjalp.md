@@ -2,7 +2,7 @@
 
 [← Startsidan](../README.md)
 
-**Kört fast?** Läs felmeddelandet. Kolla listan nedan. Fråga [CS50 Duck](https://cs50.ai) (AI-handledare, ger ledtrådar men inte lösningen). Fråga en kompis eller läraren.
+**Kört fast?** Läs felmeddelandet. Kolla listan nedan. Fråga Copilot Chat i VS Code om vad felet betyder. Be om en ledtråd, inte lösningen, och skriv koden själv. Fråga en kompis eller läraren.
 
 ## Testerna
 

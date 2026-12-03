@@ -8,7 +8,7 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 
 - **Professionellt arbetssätt från dag ett.** Git, grenar, pull requests, kodgranskning och automatiska tester (CI) i GitHub Actions.
 - **Linux som server.** Eleverna kör sina projekt i WSL, som en simulerad server. Det är krångligt att hyra en VPS per elev. Nivån är medvetet enkel: pusha till GitHub, `git pull` i WSL och starta med `uvicorn`, så att appen nås i webbläsaren. Det räcker för att diskutera exekveringsmiljö, processer, portar och paket.
-- **AI-stödd utveckling.** Efter varje del finns ett projektmoment där eleverna bygger fritt med en AI-agent (Antigravity, gratis för elever).
+- **AI-stödd utveckling med GitHub Copilot** (Copilot Student, gratis via GitHub Education). Till föreläsningar och uppgifter får eleverna fråga Copilot, men skriver all kod själva. I projekten får Copilot skriva kod, och redovisningen bygger på att eleven förklarar koden och sina val. Att läsa och förstå kod och göra medvetna val väger tyngre än hur avancerat programmet är.
 - **Egen takt, förståelse före tempo.** Kursen har tre delar (Del 1–3) med två eller tre CS50P-föreläsningar var. Föreläsning 7–9 är överkurs och meriterande för höga betyg. Eleverna väljer själva video eller anteckningar, bara de kodar med aktivt.
 - **Eget material.** CS50P är grunden, men kursen har eget material i [`material/`](../material/) med begrepp och kodexempel. Där täcks det CS50P saknar.
 - **Grunden prövas individuellt.** Efter varje del skrivs ett skriftligt prov i låst miljö (Trelson). Där syns vad eleven själv kan, så AI-stödet i projekten undergräver inte bedömningen.
@@ -18,15 +18,15 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 **Varje föreläsning:**
 
 1. **Föreläsning med kod-längs**, från CS50P. Video eller anteckningar, eleven väljer.
-2. **Uppgifter** utan AI-agent (CS50 Duck är tillåten). De testas automatiskt med check50 vid push.
+2. **Uppgifter** som eleven skriver själv. Copilot Chat får användas för frågor, kodförslagen ska vara avstängda. De testas automatiskt med check50 vid push.
 3. **Pull request** i grenen `fN` (N = föreläsningens nummer), med feedback från läraren.
 
 **Efter varje del:**
 
-1. **Projektsteg** med AI-agent, scope enligt projekttrappan nedan. Mappen `projekt/` i elevens repo, gren `projektN` och en egen pull request.
+1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `projekt/` i elevens repo, gren `projektN` och en egen pull request.
 2. **Skriftligt prov** i låst miljö (Trelson) på delens föreläsningar och begrepp.
 
-**Regel för projektet:** eleven ska kunna förklara och ändra all kod. Kontrollera det med muntliga frågor vid granskning, till exempel "förklara den här funktionen" eller "ändra X nu".
+**Redovisning av projektet:** ett kort samtal vid datorn. Eleven visar programmet, förklarar en förberedd del rad för rad, följer en del läraren pekar ut med givna indata, motiverar sina val och gör en ändring på plats. Underlaget och bedömningen per betygsnivå står i [material/projekt.md](../material/projekt.md#redovisning).
 
 ## Delar
 
@@ -55,7 +55,7 @@ Ett projekt som växer genom kursen, ett steg efter varje del. Elevtexten finns 
 
 | Efter | Scope | Det eleven tränar och diskuterar |
 |---|---|---|
-| Del 1 | Terminalprogram om ett eget intresse, med val och loopar (meny, quiz). **Flödesschema som eleven ritar själv.** | Tolk, terminal, pseudokod och diagramteknik, att läsa andras kod |
+| Del 1 | **Helt fritt**, med idélista i elevmaterialet (spel, generativ konst, data och diagram, simuleringar, verktyg). Får vara mer avancerat än eleven kan skriva själv. | Läsa och förklara kod, flödesschema, att välja |
 | Del 2 | **Försök knäcka programmet** och laga det. Använd ett bibliotek eller öppet API. Virtuell miljö och `pip` i WSL. | Feltyper, att förebygga fel, paket, beroenden, Linux |
 | Del 3 | **FastAPI-backend** med tester, **Tailwind-frontend**, lagring i fil, körs på WSL-servern. Gärna i par via pull requests. | HTTP, klient och server, portar, processer, gränssnitt, tillgänglighet |
 
@@ -74,7 +74,7 @@ Ett projekt som växer genom kursen, ett steg efter varje del. Elevtexten finns 
 | Strukturerad problemlösning | Uppgifterna, projekten |
 | Pseudokod och diagramteknik | [Problemlösning](../material/problemlosning.md), projekt Del 1 (flödesschema) |
 | Programmering i textbaserat språk | Python |
-| Verktyg: IDE och versionshantering | VS Code, Antigravity, git, GitHub Desktop, pull requests |
+| Verktyg: IDE och versionshantering | VS Code, GitHub Copilot, git, GitHub Desktop, pull requests |
 | Grundläggande kontrollstrukturer | Föreläsning 0–2 |
 | Skapa enkla program som löser en uppgift | Uppgifterna |
 | Sociala aspekter av programmering | [Programmering och samhället](../material/samhalle-och-etik.md). Diskussion behövs i undervisningen. |
@@ -83,7 +83,7 @@ Ett projekt som växer genom kursen, ett steg efter varje del. Elevtexten finns 
 | Namngivning, kommentarer, strukturerad kod | Kodgranskning i pull requests. Gör det till uttryckliga kriterier i feedbacken. |
 | Gränssnitt mellan program och användare | Terminalprogram, FastAPI och frontend i projektet |
 | Syftet: programspråk, traditioner och nya trender | AI-stödd utveckling, språkjämförelse i [Programmering och samhället](../material/samhalle-och-etik.md) |
-| Syftet: etik | [Programmering och samhället](../material/samhalle-och-etik.md), [AI-agenter](../material/ai-agenter.md) |
+| Syftet: etik | [Programmering och samhället](../material/samhalle-och-etik.md), [Att programmera med AI](../material/ai.md) |
 | Syftet: projekt, enskilt eller i grupp | Projekttrappan, slutprojekt i par |
 | Betygskriterierna: anpassning till syfte, användare och tillgänglighet | Projekten, Lighthouse i projekt Del 3 |
 
@@ -93,6 +93,7 @@ Ett projekt som växer genom kursen, ett steg efter varje del. Elevtexten finns 
 - [ ] **Sociala aspekter och etik:** planera ett par diskussionstillfällen utifrån materialsidan.
 - [ ] **Fler uppgifter i föreläsning 2** (har bara `rovarsprak`), t.ex. en uppgift med lista och en med dictionary.
 - [ ] **Testa innan start:**
-  - Fungerar Antigravity för eleverna? Konton, ålderskrav, GDPR och skolans avtal. Kolla med IT.
+  - Copilot Student för eleverna: verifiering via GitHub Education, ålderskrav, GDPR och skolans avtal. Kolla med IT.
+  - Copilot som handledare: `mall/.github/instructions/uppgifter.instructions.md` gäller bara uppgiftsmapparna och `forelasning*` (via `applyTo`). Prova i VS Code att Copilot ger ledtrådar i en uppgiftsmapp och skriver kod fritt i `projekt/`. Kontrollera under **Chat: Open Customizations** att filen hittas. Instruktionen gäller bara när filer i mapparna är med i frågan, inte när eleven frågar utan öppen fil. Den gäller inte heller i Copilot Chat på github.com.
   - WSL på elevdatorerna: `apt install gh`, `gh auth login` och `gh repo clone prog1` enligt [projekt.md](../material/projekt.md#din-server-wsl), och att `localhost:8000` nås från Windows.
   - `vokaler` i GitHub Actions: pytest installeras och testerna går igenom. Provkört lokalt, inte i Actions.
