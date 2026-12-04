@@ -10,6 +10,7 @@ sgytek/prog1-uppgifter (det här repot, publikt)
   tester/: en mapp per uppgift med check50-testerna. Uppgiftstexterna står i README.
   ci/kor_tester.py: skriptet som kör testerna på elevernas kod.
   mall/: innehållet i mallrepot nedan.
+  verktyg/: skript för läraren, se Uppdatera mallen och elevernas repon.
 
 sgytek/prog1-mall (publikt mallrepo, "template")
   Det eleverna kopierar en gång. Innehåller en README,
@@ -171,7 +172,13 @@ Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. De
 
 Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull request redan är mergad, så att de inte blir liggande i elevernas GitHub Desktop.
 
-Ändringar i uppgiftstexter, tester och `ci/kor_tester.py` behöver inte skickas ut. De hämtas från det här repot vid varje testkörning.
+Tester och `ci/kor_tester.py` behöver inte skickas ut. De hämtas från det här repot vid varje testkörning.
+
+### Kursfilen och Copilot
+
+Varje elevrepo har `kurs/README.md`, en kopia av README och [hjälpsidan](hjalp.md) med fulla länkar till GitHub. Den gör att Copilot kan svara exakt på praktiska frågor: nästa uppgift, uppgiftens specifikation (återgiven ordagrant, med länk till originalet), om mappar och filer ligger rätt, och hur eleven gör i GitHub Desktop. Det styrs av `.github/copilot-instructions.md`, som gäller i hela repot. Handledarreglerna i `.github/instructions/uppgifter.instructions.md` gäller som förut för själva programmeringen.
+
+Kursfilen byggs av `verktyg/bygg_kursfil.py`. Uppdateringsskriptet bygger den själv från README här innan det skickar ut, så **ändrade uppgiftstexter når eleverna när du kör uppdateringsskriptet**. Fram till dess har eleverna den äldre texten. Copilot vet att originalet på GitHub gäller och länkar dit. Kör `python3 verktyg/bygg_kursfil.py` och pusha mallen om du vill att nya elevrepon ska få den senaste texten direkt.
 
 ## Felsökning
 

@@ -15,6 +15,9 @@ gh är inloggat med lärarkontot.
 
 Elevens egna filer (uppgifter, projekt, README) rörs aldrig.
 
+Kursfilen kurs/README.md byggs från README.md här (se bygg_kursfil.py), så
+ändrade uppgiftstexter når eleverna nästa gång skriptet körs.
+
 Skriptet städar också: grenar som det har skapat tidigare (mall-…) och vars
 pull request redan är mergad tas bort från GitHub. Elevens egna grenar rörs inte.
 """
@@ -28,10 +31,12 @@ import sys
 import tempfile
 from pathlib import Path
 
+from bygg_kursfil import STANDARD_UT, bygg_kursfil
+
 MALL = "sgytek/prog1-mall"
 REPONAMN = "prog1"
 # Sökvägar i mallen som läraren äger och som skrivs över i elevernas repon.
-MALLENS_FILER = [".github", "notes"]
+MALLENS_FILER = [".github", "notes", "kurs"]
 # Startfiler som bara läggs till om eleven inte redan har dem. Eleven skriver i dem.
 STARTFILER = ["scratch.py"]
 
@@ -101,7 +106,7 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
               "--title", "Uppdatering från läraren",
               "--body", (
                   "Läraren har uppdaterat kursens filer (instruktioner till Copilot, "
-                  "anteckningar och tester). Dina egna filer ändras inte.\n\n"
+                  "anteckningar och uppgiftstexter). Dina egna filer ändras inte.\n\n"
                   "**Gör så här:**\n\n"
                   "1. Klicka **Merge pull request → Confirm merge** här nedanför.\n"
                   "2. I GitHub Desktop: välj `main` under **Current branch**, "
@@ -131,6 +136,9 @@ def main():
         tmp = Path(tmp)
         mall_dir = tmp / "mall"
         kor("gh", "repo", "clone", MALL, str(mall_dir), "--", "--quiet", "--depth", "1")
+        # Uppgiftstexterna tas från det här repot, så att eleverna får den senaste versionen
+        # även om mallrepot inte har pushats sedan README ändrades.
+        bygg_kursfil(mall_dir / STANDARD_UT.relative_to(STANDARD_UT.parents[1]))
         fel = 0
         for repo in repon:
             try:
