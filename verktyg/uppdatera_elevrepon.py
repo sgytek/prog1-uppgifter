@@ -31,7 +31,7 @@ from pathlib import Path
 MALL = "sgytek/prog1-mall"
 REPONAMN = "prog1"
 # Sökvägar i mallen som läraren äger och som skrivs över i elevernas repon.
-MALLENS_FILER = [".github", "anteckningar"]
+MALLENS_FILER = [".github", "notes"]
 # Startfiler som bara läggs till om eleven inte redan har dem. Eleven skriver i dem.
 STARTFILER = ["scratch.py"]
 

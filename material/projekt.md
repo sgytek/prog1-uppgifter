@@ -8,13 +8,13 @@ Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa o
 
 ## Var projektet ligger
 
-I mappen `projekt/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `project1`, `project2` och `project3`. Lämna in steget som en pull request med titeln `Projekt N`, precis som en föreläsning.
+I mappen `project/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `project1`, `project2` och `project3`. Lämna in steget som en pull request med titeln `Projekt N`, precis som en föreläsning.
 
 ```
 prog1/
-├── hej/
-├── summera/
-└── projekt/
+├── hello/
+├── addition/
+└── project/
     ├── README.md      ← vad projektet är, dina val och din reflektion
     └── ...
 ```
@@ -92,7 +92,7 @@ gh auth setup-git
 gh repo clone prog1 ~/server/prog1
 ```
 ```bash
-cd ~/server/prog1/projekt && python3 -m venv .venv
+cd ~/server/prog1/project && python3 -m venv .venv
 ```
 
 ### Varje gång: hämta och starta
@@ -103,7 +103,7 @@ Pusha först från GitHub Desktop. Sedan i WSL:
 cd ~/server/prog1 && git pull
 ```
 ```bash
-cd projekt && source .venv/bin/activate && pip install -r requirements.txt
+cd project && source .venv/bin/activate && pip install -r requirements.txt
 ```
 ```bash
 uvicorn main:app --host 0.0.0.0 --port 8000
@@ -121,7 +121,7 @@ Varje projektsteg redovisas i ett kort samtal med läraren, vid datorn. Du behö
 
 ### Förbered
 
-Skriv under rubriken **Mina val** i `projekt/README.md`:
+Skriv under rubriken **Mina val** i `project/README.md`:
 
 - **Vad programmet gör**, i några meningar.
 - **En del av koden du kan förklara noga**, till exempel en funktion eller en loop. Rita gärna ett [flödesschema](problemlosning.md) över den.

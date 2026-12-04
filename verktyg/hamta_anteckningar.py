@@ -3,7 +3,7 @@
     pip install beautifulsoup4 markdownify
     python verktyg/hamta_anteckningar.py
 
-Filerna hamnar i mall/anteckningar/, så att Copilot i elevernas repon kan
+Filerna hamnar i mall/notes/, så att Copilot i elevernas repon kan
 söka i dem när den hjälper eleverna. Kör skriptet igen om CS50 uppdaterar
 anteckningarna, och pusha sedan mallen.
 
@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 from markdownify import markdownify
 
 BAS = "https://cs50.harvard.edu/python/"
-UT = Path(__file__).resolve().parent.parent / "mall" / "anteckningar"
+UT = Path(__file__).resolve().parent.parent / "mall" / "notes"
 
 FORELASNINGAR = [
     ("Functions, Variables", "Variabler och funktioner"),
@@ -90,7 +90,7 @@ def main():
             f"> © Harvard University, licens [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). "
             f"Hämtad {idag}. Texten är oförändrad, bara konverterad till Markdown.\n\n"
         )
-        (UT / f"forelasning-{nummer}.md").write_text(huvud + text + "\n", encoding="utf-8")
+        (UT / f"lecture{nummer}.md").write_text(huvud + text + "\n", encoding="utf-8")
     print(f"Klart: {len(FORELASNINGAR)} filer i {UT}")
 
 

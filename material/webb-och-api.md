@@ -49,8 +49,8 @@ JSON ser ut nästan precis som en Python-dictionary. Hämta data från ett API m
 ```python
 import requests
 
-svar = requests.get("https://api.github.com/users/octocat")
-data = svar.json()           # JSON blir en dictionary
+response = requests.get("https://api.github.com/users/octocat")
+data = response.json()           # JSON blir en dictionary
 print(data["name"])
 ```
 
@@ -75,9 +75,9 @@ def hem():
     return {"meddelande": "Hej från min server!"}
 
 
-@app.get("/halsa/{namn}")
-def halsa(namn: str):
-    return {"halsning": f"Hej, {namn}!"}
+@app.get("/greet/{name}")
+def greet(name: str):
+    return {"greeting": f"Hej, {name}!"}
 ```
 
 Starta servern:
@@ -93,7 +93,7 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 Öppna i webbläsaren:
 
 - http://localhost:8000/
-- http://localhost:8000/halsa/Ada
+- http://localhost:8000/greet/Ada
 - http://localhost:8000/docs (FastAPI gör automatiskt en sida där du kan prova ditt API)
 
 Servern är en **process** som körs tills du trycker **Ctrl + C**.
@@ -116,17 +116,17 @@ Servern är en **process** som körs tills du trycker **Ctrl + C**.
 <body class="bg-slate-100 p-8">
   <main class="mx-auto max-w-md rounded-xl bg-white p-6 shadow">
     <h1 class="text-2xl font-bold">Hälsning</h1>
-    <label for="namn" class="mt-4 block">Ditt namn</label>
-    <input id="namn" class="mt-1 w-full rounded border p-2">
-    <button id="knapp" class="mt-4 rounded bg-blue-700 px-4 py-2 text-white">Hälsa</button>
-    <p id="svar" class="mt-4 text-lg"></p>
+    <label for="name" class="mt-4 block">Ditt namn</label>
+    <input id="name" class="mt-1 w-full rounded border p-2">
+    <button id="button" class="mt-4 rounded bg-blue-700 px-4 py-2 text-white">Hälsa</button>
+    <p id="answer" class="mt-4 text-lg"></p>
   </main>
   <script>
-    document.querySelector("#knapp").addEventListener("click", async () => {
-      const namn = document.querySelector("#namn").value;
-      const svar = await fetch(`/halsa/${encodeURIComponent(namn)}`);
-      const data = await svar.json();
-      document.querySelector("#svar").textContent = data.halsning;
+    document.querySelector("#button").addEventListener("click", async () => {
+      const name = document.querySelector("#name").value;
+      const response = await fetch(`/greet/${encodeURIComponent(name)}`);
+      const data = await response.json();
+      document.querySelector("#answer").textContent = data.greeting;
     });
   </script>
 </body>

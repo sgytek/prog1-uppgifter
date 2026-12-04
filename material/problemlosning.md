@@ -10,7 +10,7 @@ Bra programmerare tänker ut algoritmen *innan* de skriver kod.
 
 ## Pseudokod
 
-**Pseudokod** är en algoritm skriven med vanliga ord, nästan som kod men utan att bry sig om exakt syntax. Exempel för uppgiften `storst`:
+**Pseudokod** är en algoritm skriven med vanliga ord, nästan som kod men utan att bry sig om exakt syntax. Exempel för uppgiften `largest`:
 
 ```
 läs in tal a

@@ -6,7 +6,7 @@ Vad händer egentligen när du trycker ▶ i VS Code?
 
 ## Källkod och tolk
 
-Det du skriver i `hej.py` är **källkod**: text som människor kan läsa. Datorns processor förstår inte text. Den förstår bara **maskinkod**, långa rader med ettor och nollor.
+Det du skriver i `hello.py` är **källkod**: text som människor kan läsa. Datorns processor förstår inte text. Den förstår bara **maskinkod**, långa rader med ettor och nollor.
 
 Någon måste översätta. Det finns två sätt:
 
@@ -18,10 +18,10 @@ Någon måste översätta. Det finns två sätt:
 Python använder en **tolk**. När du trycker ▶ kör VS Code egentligen ett kommando i terminalen:
 
 ```
-python hej.py
+python hello.py
 ```
 
-`python` är tolken, ett program som någon annan har skrivit (i C!). Den läser `hej.py` och gör det som står där, rad för rad. Det är därför ett fel på rad 10 inte märks förrän programmet kommer dit.
+`python` är tolken, ett program som någon annan har skrivit (i C!). Den läser `hello.py` och gör det som står där, rad för rad. Det är därför ett fel på rad 10 inte märks förrän programmet kommer dit.
 
 ## Exekveringsmiljö
 
@@ -29,7 +29,7 @@ Ditt program körs aldrig ensamt. Det körs i en **exekveringsmiljö**, alltså 
 
 ```
 ┌──────────────────────────────┐
-│  ditt program (hej.py)       │
+│  ditt program (hello.py)      │
 ├──────────────────────────────┤
 │  Python-tolken + bibliotek   │
 ├──────────────────────────────┤

@@ -21,7 +21,7 @@ Allt fler programmerare arbetar med AI. Den skriver mycket av koden, men männis
 
 **Uppgifterna** är där du lär dig programmera. Det lär du dig bara genom att skriva koden själv, med egna fingrar, och göra egna fel. Använd chatten som en handledare: fråga om det du inte förstår, men be inte om lösningen.
 
-**Copilot är handledare i uppgiftsmapparna.** Ditt repo har en fil, `.github/instructions/uppgifter.instructions.md`, som säger åt Copilot att ge förklaringar, frågor och ledtrådar i stället för färdig kod när du arbetar i en uppgiftsmapp eller i `scratch.py`. Ha uppgiftens fil öppen när du frågar, så vet Copilot att det gäller. Copilot använder också anteckningarna till föreläsningarna, som finns i mappen `anteckningar/` i ditt repo, och hänvisar dig dit. Använder du vanliga chatten i stället för agentläget: skriv `#codebase` i frågan så att Copilot söker i repot. I `projekt/` gäller inte instruktionen, där hjälper Copilot fullt ut. Ändra inte filen.
+**Copilot är handledare i uppgiftsmapparna.** Ditt repo har en fil, `.github/instructions/uppgifter.instructions.md`, som säger åt Copilot att ge förklaringar, frågor och ledtrådar i stället för färdig kod när du arbetar i en uppgiftsmapp eller i `scratch.py`. Ha uppgiftens fil öppen när du frågar, så vet Copilot att det gäller. Copilot använder också anteckningarna till föreläsningarna, som finns i mappen `notes/` i ditt repo, och hänvisar dig dit. Använder du vanliga chatten i stället för agentläget: skriv `#codebase` i frågan så att Copilot söker i repot. I `project/` gäller inte instruktionen, där hjälper Copilot fullt ut. Ändra inte filen.
 
 **Stäng av kodförslagen** när du gör uppgifter. Annars föreslår Copilot färdig kod medan du skriver, och då är det inte din kod längre. Klicka på Copilot-ikonen längst ner i VS Code och stäng av kodkompletteringen (*completions*). Slå på den igen när du arbetar med projektet.
 
@@ -43,7 +43,7 @@ I projekten får Copilot skriva kod åt dig, till exempel i agentläget i chatte
 
 Så arbetar du:
 
-1. **Bestäm själv vad du vill bygga** innan du ber om kod. Skriv det kort i `projekt/README.md`.
+1. **Bestäm själv vad du vill bygga** innan du ber om kod. Skriv det kort i `project/README.md`.
 2. **Be om små steg.** "Lägg till att man kan välja svårighetsgrad" fungerar bättre än "gör hela spelet".
 3. **Läs koden Copilot skrev.** Förstår du inte en rad: fråga vad den gör, eller slå upp den. Kod du inte förstår kan du inte redovisa.
 4. **Kör och testa** efter varje steg. Copilot har ofta fel, med full säkerhet.

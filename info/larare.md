@@ -15,7 +15,7 @@ sgytek/prog1-mall (publikt mallrepo, "template")
   Det eleverna kopierar en gång. Innehåller en README,
   .github/workflows/check50.yml (testerna) och
   .github/instructions/uppgifter.instructions.md (Copilot som handledare i uppgiftsmapparna) och
-  anteckningar/ (CS50P:s anteckningar som Markdown, så att Copilot kan söka i dem).
+  notes/ (CS50P:s anteckningar som Markdown, så att Copilot kan söka i dem).
   Anteckningarna hämtas med verktyg/hamta_anteckningar.py.
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
@@ -52,7 +52,7 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
 - [ ] [Kom igång](../README.md#kom-igång): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
-- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `lecture0`, lös `hej`, commit och push i Desktop.
+- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `lecture0`, lös `hello`, commit och push i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.
@@ -116,7 +116,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
 
 ## Lägga till en uppgift
 
-1. Skapa en mapp i `tester/`, t.ex. `tester/medelvarde/`. Namnet blir det mappnamn eleverna måste använda.
+1. Skapa en mapp i `tester/`, t.ex. `tester/average/`. Namnet blir det mappnamn eleverna måste använda.
 2. Lägg till `.cs50.yml`:
    ```yaml
    check50:
@@ -125,14 +125,14 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
 3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser. Använd `.stdin("...", prompt=False)` så att elever inte underkänns för sin inmatningsprompt.
 4. Testa mot en egen lösning innan du pushar:
    ```bash
-   cd /sökväg/till/min-losning/medelvarde && check50 --dev ~/prog1-uppgifter/tester/medelvarde
+   cd /sökväg/till/min-losning/average && check50 --dev ~/prog1-uppgifter/tester/average
    ```
    Du kan också köra hela testskriptet som GitHub gör, mot en mapp med lösningar:
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
 5. Lägg till uppgiftsmappen i `applyTo` och i tabellen över föreläsningar i [`mall/.github/instructions/uppgifter.instructions.md`](../mall/.github/instructions/uppgifter.instructions.md) och pusha mallen, så att Copilot är handledare även i den nya mappen. Det gäller bara repon som skapas efteråt. Befintliga elever kan lägga till mappnamnet själva.
-6. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `medelvarde/medelvarde.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
+6. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `average/average.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
 ## Lägga till en föreläsning
 
@@ -155,7 +155,7 @@ Ett elevrepo är en kopia av mallen från när det skapades. Ändrar du mallen (
    python3 verktyg/uppdatera_elevrepon.py --skicka
    ```
 
-Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `anteckningar/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera grenen hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
+Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `notes/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera grenen hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
 
 Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull request redan är mergad, så att de inte blir liggande i elevernas GitHub Desktop.
 

@@ -70,13 +70,13 @@ Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer 
 
 Du lär dig programmera genom att göra det, inte genom att titta på någon annan som gör eller pratar om det. Läs också **Begrepp** under föreläsningen.
 
-**3. Gör uppgifterna.** Varje uppgift följer syntax av en **mapp** med en **Python-fil** i. `hej/hej.py` betyder: mappen `hej`, och i den filen `hej.py`.
-- **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hej`. Högerklicka sedan på mappen `hej` → **New File…** → `hej.py`.
-- **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hej`, sedan `code hej/hej.py`.
+**3. Gör uppgifterna.** Varje uppgift följer syntax av en **mapp** med en **Python-fil** i. `hello/hello.py` betyder: mappen `hello`, och i den filen `hello.py`.
+- **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hello`. Högerklicka sedan på mappen `hello` → **New File…** → `hello.py`.
+- **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hello`, sedan `code hello/hello.py`.
 
 Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
 
-**Skriv koden på engelska.** Kursen är på svenska, men namn på variabler och funktioner, och kommentarer, skriver programmerare nästan alltid på engelska: `name`, `total`, `get_number()`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Undantag: namn som en uppgift kräver, till exempel mappen `summera` eller funktionen `rovarsprak()`, skriver du exakt som det står i uppgiften, annars hittar testerna dem inte.
+**Skriv koden på engelska.** Kursen är på svenska, men koden skriver programmerare nästan alltid på engelska: namn på mappar, filer, variabler och funktioner, och kommentarer. Till exempel `name`, `total`, `get_number()`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Därför heter uppgifterna också `hello`, `robber()` och så vidare. Det som programmet skriver ut till användaren är däremot på svenska. Namn som en uppgift kräver skriver du exakt som det står, annars hittar testerna dem inte.
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
@@ -126,15 +126,15 @@ Gren: `lecture0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/
 
 - **Källkod:** programmet som text, det du skriver i `.py`-filen.
 - **Tolk:** programmet `python`, som läser din kod och kör den rad för rad. [Mer: Datorn och Python](material/datorn-och-python.md)
-- **Variabel:** ett namn på ett värde i datorns minne, t.ex. `namn = "Ada"`.
+- **Variabel:** ett namn på ett värde i datorns minne, t.ex. `name = "Ada"`.
 - **Datatyp:** vilken sorts värde det är: text (`str`), heltal (`int`), decimaltal (`float`). [Mer: Datatyper](material/datatyper.md)
 - **Funktion:** en namngiven bit kod som gör något, t.ex. `print()`. Det du skickar in kallas **argument**, det som kommer tillbaka **returvärde**.
 
 #### Uppgifter
 
-##### hej
+##### hello
 
-Skriv `hej/hej.py` som frågar efter ett namn och hälsar.
+Skriv `hello/hello.py` som frågar efter ett namn och hälsar.
 
 ```
 Vad heter du? Ada
@@ -143,9 +143,9 @@ Hej, Ada!
 
 Programmet ska skriva ut exakt `Hej, <namn>!`, med mellanslag efter kommatecknet och utropstecken sist. Frågan får se ut hur du vill.
 
-##### summera
+##### addition
 
-Skriv `summera/summera.py` som läser in två heltal (ett per rad) och skriver ut summan.
+Skriv `addition/addition.py` som läser in två heltal (ett per rad) och skriver ut summan.
 
 ```
 Första talet: 2
@@ -166,16 +166,16 @@ Gren: `lecture1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/w
 
 #### Begrepp
 
-- **Sanningsvärde** (`bool`): `True` eller `False`. Det är vad en jämförelse som `alder >= 18` blir.
+- **Sanningsvärde** (`bool`): `True` eller `False`. Det är vad en jämförelse som `age >= 18` blir.
 - **Villkor:** `if`, `elif` och `else` låter programmet välja väg.
 - **Algoritm:** en exakt beskrivning, steg för steg, av hur ett problem löses.
 - **Pseudokod och flödesschema:** sätt att planera en algoritm innan du skriver kod. [Mer: Problemlösning](material/problemlosning.md)
 
 #### Uppgifter
 
-##### jamnt
+##### even
 
-Skriv `jamnt/jamnt.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
+Skriv `even/even.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
 
 ```
 Skriv ett tal: 7
@@ -184,9 +184,9 @@ udda
 
 Tips: `%` ger resten vid division. Vad blir `12 % 2`? Och `7 % 2`? Fundera: är 0 jämnt?
 
-##### storst
+##### largest
 
-Skriv `storst/storst.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
+Skriv `largest/largest.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
 
 ```
 Första talet: 3
@@ -196,9 +196,9 @@ Andra talet: 8
 
 Använd `if`, `elif` och `else`. Funktionen `max()` är inte tillåten den här gången!
 
-##### ja_nej
+##### yes_no
 
-Skriv `ja_nej/ja_nej.py` som frågar `Gillar du Python?` och svarar:
+Skriv `yes_no/yes_no.py` som frågar `Gillar du Python?` och svarar:
 
 | Svar | Utskrift |
 |---|---|
@@ -210,9 +210,9 @@ Stora/små bokstäver och mellanslag runt svaret ska inte spela roll: `JA` och `
 
 Tips: `.lower()`, `.strip()` och `or`.
 
-##### betyg
+##### grade
 
-Skriv `betyg/betyg.py` som läser in en poäng (0–100) och skriver ut betyget:
+Skriv `grade/grade.py` som läser in en poäng (0–100) och skriver ut betyget:
 
 | Poäng | 90–100 | 80–89 | 70–79 | 60–69 | 50–59 | 0–49 |
 |---|---|---|---|---|---|---|
@@ -240,18 +240,18 @@ Gren: `lecture2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/
 
 - **Loop** (iteration): kod som upprepas, med `while` (så länge något är sant) eller `for` (för varje sak i en samling).
 - **Lista:** flera värden i ordning, `[1, 2, 3]`. Varje värde har ett **index**, med start på 0.
-- **Dictionary:** värden som slås upp med en nyckel, `{"namn": "Ada"}`.
+- **Dictionary:** värden som slås upp med en nyckel, `{"name": "Ada"}`.
 - **Debugger:** verktyg som kör koden rad för rad så att du ser vad variablerna innehåller. [Mer: Felsökning](material/felsokning.md)
 
 #### Uppgifter
 
-##### rovarsprak
+##### robber
 
-Skriv `rovarsprak/rovarsprak.py` med en **funktion** `rovarsprak(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
+Skriv `robber/robber.py` med en **funktion** `robber(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
 
 ```python
-rovarsprak("hej")   # "hohejoj"
-rovarsprak("Bo")    # "BoBo"
+robber("hej")   # "hohejoj"
+robber("Bo")    # "BoBo"
 ```
 
 Programmet ska också fråga efter en text, men lägg den delen under `if __name__ == "__main__":` så att testerna kan använda din funktion.
@@ -301,9 +301,9 @@ Gren: `lecture3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/wee
 
 #### Uppgifter
 
-##### alder
+##### age
 
-Skriv `alder/alder.py` som frågar efter din ålder och skriver hur gammal du är om 10 år.
+Skriv `age/age.py` som frågar efter din ålder och skriver hur gammal du är om 10 år.
 
 ```
 Ålder: femton
@@ -315,9 +315,9 @@ Skriver användaren något som inte är ett heltal, eller ett negativt tal, ska 
 
 Tips: `while True`, `try`/`except ValueError` och `break`.
 
-##### dela
+##### divide
 
-Skriv `dela/dela.py` som läser in två heltal, en täljare och en nämnare (ett per rad), och skriver ut kvoten med två decimaler.
+Skriv `divide/divide.py` som läser in två heltal, en täljare och en nämnare (ett per rad), och skriver ut kvoten med två decimaler.
 
 ```
 Täljare: 10
@@ -328,7 +328,7 @@ Nämnare: 3
 - Är nämnaren 0: skriv `Det går inte att dela med noll`.
 - Är något av talen inte ett heltal: skriv `Det där är inget heltal`.
 
-Programmet ska inte krascha i något av fallen. Tips: `f"{tal:.2f}"` ger två decimaler. Vilka undantag kan uppstå? Prova att framkalla dem först.
+Programmet ska inte krascha i något av fallen. Tips: `f"{number:.2f}"` ger två decimaler. Vilka undantag kan uppstå? Prova att framkalla dem först.
 
 ---
 
@@ -343,29 +343,29 @@ Gren: `lecture4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/week
 
 - **Modul och bibliotek:** kod som någon annan har skrivit och som du hämtar in med `import`. Python har ett stort **standardbibliotek** (`random`, `statistics`, `sys` …).
 - **Paket och pip:** fler bibliotek installeras från internet med `pip install`. [Mer: Terminalen och Linux](material/terminal-och-linux.md)
-- **Kommandoradsargument:** det som skrivs efter programnamnet, `python halsa.py Ada`, och hamnar i listan `sys.argv`.
+- **Kommandoradsargument:** det som skrivs efter programnamnet, `python greet.py Ada`, och hamnar i listan `sys.argv`.
 - **Slumptal:** datorer kan inte slumpa på riktigt. `random` räknar fram tal som *ser* slumpmässiga ut (pseudoslump).
 - **API och JSON:** ett sätt för program att hämta data från varandra över internet. [Mer: Webben och API:er](material/webb-och-api.md)
 
 #### Uppgifter
 
-Kör programmen i terminalen (**Terminal → New Terminal**), t.ex. `python halsa.py Ada`. Stå i rätt mapp: `cd halsa`.
+Kör programmen i terminalen (**Terminal → New Terminal**), t.ex. `python greet.py Ada`. Stå i rätt mapp: `cd greet`.
 
-##### halsa
+##### greet
 
-Skriv `halsa/halsa.py` som hälsar på varje namn som skrivs efter programnamnet, ett per rad.
+Skriv `greet/greet.py` som hälsar på varje namn som skrivs efter programnamnet, ett per rad.
 
 ```
-> python halsa.py Ada Bo
+> python greet.py Ada Bo
 Hej, Ada!
 Hej, Bo!
 ```
 
-Skrivs inget namn ska programmet avslutas med `sys.exit("Användning: python halsa.py NAMN ...")`.
+Skrivs inget namn ska programmet avslutas med `sys.exit("Användning: python greet.py NAMN ...")`.
 
-##### tarning
+##### dice
 
-Skriv `tarning/tarning.py` med en **funktion** `kasta(antal)` som returnerar en lista med `antal` slumpade tärningskast (heltal 1–6). Programmet frågar hur många tärningar, skriver ut kasten och summan.
+Skriv `dice/dice.py` med en **funktion** `roll(count)` som returnerar en lista med `count` slumpade tärningskast (heltal 1–6). Programmet frågar hur många tärningar, skriver ut kasten och summan.
 
 ```
 Antal tärningar: 3
@@ -375,9 +375,9 @@ Summa: 11
 
 Lägg frågan under `if __name__ == "__main__":` så att testerna kan använda din funktion. Tips: `random.randint`.
 
-##### statistik
+##### stats
 
-Skriv `statistik/statistik.py` som läser in tal (ett per rad, decimaltal tillåtna) tills användaren skriver en tom rad. Skriv sedan ut medelvärdet och medianen med två decimaler.
+Skriv `stats/stats.py` som läser in tal (ett per rad, decimaltal tillåtna) tills användaren skriver en tom rad. Skriv sedan ut medelvärdet och medianen med två decimaler.
 
 ```
 Tal: 1
@@ -397,7 +397,7 @@ Använd modulen `statistics`. Vad är skillnaden mellan medel och median? Varfö
 
 Gren: `project2` · Med Copilot · [Så gör du](material/projekt.md)
 
-Bygg vidare på ditt projekt, eller börja på ett nytt. **Försök knäcka ditt program:** skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `projekt/README.md` och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö.
+Bygg vidare på ditt projekt, eller börja på ett nytt. **Försök knäcka ditt program:** skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `project/README.md` och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö.
 
 ### Prov
 
@@ -428,26 +428,26 @@ Gren: `lecture5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/wee
 
 #### Uppgifter
 
-##### vokaler
+##### vowels
 
-Skriv `vokaler/vokaler.py` med en **funktion** `antal_vokaler(text)` som returnerar hur många vokaler (`a e i o u y å ä ö`, stora och små) texten har.
-
-```python
-antal_vokaler("Python")   # 2
-antal_vokaler("ÅÄÖ")      # 3
-```
-
-Skriv också `vokaler/test_vokaler.py` med **egna tester** för pytest:
+Skriv `vowels/vowels.py` med en **funktion** `count_vowels(text)` som returnerar hur många vokaler (`a e i o u y å ä ö`, stora och små) texten har.
 
 ```python
-from vokaler import antal_vokaler
-
-
-def test_sma_bokstaver():
-    assert antal_vokaler("hej") == 1
+count_vowels("Python")   # 2
+count_vowels("ÅÄÖ")      # 3
 ```
 
-Kör dina tester i terminalen: `cd vokaler`, sedan `python -m pytest test_vokaler.py`.
+Skriv också `vowels/test_vowels.py` med **egna tester** för pytest:
+
+```python
+from vowels import count_vowels
+
+
+def test_lowercase():
+    assert count_vowels("hej") == 1
+```
+
+Kör dina tester i terminalen: `cd vowels`, sedan `python -m pytest test_vowels.py`.
 
 GitHub kontrollerar både din funktion **och dina tester**: testerna ska upptäcka felaktiga versioner av funktionen. Fundera på vad som kan gå fel. Stora bokstäver? `å`, `ä` och `ö`? `y`?
 
@@ -463,16 +463,16 @@ Gren: `lecture6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks
 #### Begrepp
 
 - **Minne och disk:** variabler finns i minnet (RAM) och försvinner när programmet slutar. Filer sparas på disken och finns kvar. [Mer: Datorn och Python](material/datorn-och-python.md)
-- **Sökväg:** var en fil ligger, t.ex. `dagbok.txt` (i samma mapp) eller `/home/ada/data.csv`.
+- **Sökväg:** var en fil ligger, t.ex. `diary.txt` (i samma mapp) eller `/home/ada/data.csv`.
 - **`with open(...)`:** öppnar en fil och stänger den automatiskt. `"r"` läser, `"w"` skriver över, `"a"` lägger till sist.
 - **CSV:** en textfil med en tabell, där värdena skiljs åt med komma. Kan öppnas i Excel.
 - **Server och process:** i projektet kör du din app på en egen server i WSL. [Mer: Projektet](material/projekt.md#din-server-wsl)
 
 #### Uppgifter
 
-##### dagbok
+##### diary
 
-Skriv `dagbok/dagbok.py` som frågar efter dagens anteckning, lägger till den sist i filen `dagbok.txt` och sedan skriver ut alla anteckningar numrerade.
+Skriv `diary/diary.py` som frågar efter dagens anteckning, lägger till den sist i filen `diary.txt` och sedan skriver ut alla anteckningar numrerade.
 
 ```
 Dagens anteckning: Andra dagen
@@ -480,29 +480,29 @@ Dagens anteckning: Andra dagen
 2. Andra dagen
 ```
 
-Finns inte `dagbok.txt` ska den skapas. Kör programmet flera gånger. Öppna `dagbok.txt` och titta.
+Finns inte `diary.txt` ska den skapas. Kör programmet flera gånger. Öppna `diary.txt` och titta.
 
-##### elever
+##### students
 
-Skriv `elever/elever.py` som läser en CSV-fil med kolumnerna `namn`, `klass` och `poang`, och skriver ut eleverna sorterade efter poäng, högst först. Filnamnet ges som kommandoradsargument.
+Skriv `students/students.py` som läser en CSV-fil med kolumnerna `name`, `class` och `score`, och skriver ut eleverna sorterade efter poäng, högst först. Filnamnet ges som kommandoradsargument.
 
-Skapa `elever/klass.csv` att prova med:
+Skapa `students/class.csv` att prova med:
 
 ```
-namn,klass,poang
+name,class,score
 Bo,TE1B,72
 Ada,TE1A,95
 Cy,TE1A,88
 ```
 
 ```
-> python elever.py klass.csv
+> python students.py class.csv
 Ada (TE1A): 95
 Cy (TE1A): 88
 Bo (TE1B): 72
 ```
 
-- Inget filnamn: `sys.exit("Användning: python elever.py FIL")`.
+- Inget filnamn: `sys.exit("Användning: python students.py FIL")`.
 - Filen finns inte: `sys.exit("Filen finns inte")`.
 
 Tips: `csv.DictReader`, och `sorted` med `key=` och `reverse=True`.
@@ -542,17 +542,17 @@ Gren: `lecture7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/p
 
 #### Uppgifter
 
-##### postnummer
+##### postcode
 
-Skriv `postnummer/postnummer.py` som frågar efter ett postnummer och skriver `Giltigt` eller `Ogiltigt`.
+Skriv `postcode/postcode.py` som frågar efter ett postnummer och skriver `Giltigt` eller `Ogiltigt`.
 
 Ett giltigt postnummer har fem siffror, eventuellt med ett mellanslag efter de tre första (`752 37` eller `75237`). Inget postnummer börjar med 0. Mellanslag runt hela svaret ska inte spela roll.
 
 Tips: `re.fullmatch` och `.strip()`.
 
-##### personnummer
+##### personal_number
 
-Skriv `personnummer/personnummer.py` med en **funktion** `giltigt(pnr)` som returnerar `True` om `pnr` är ett giltigt personnummer på formen `ÅÅMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
+Skriv `personal_number/personal_number.py` med en **funktion** `is_valid(pnr)` som returnerar `True` om `pnr` är ett giltigt personnummer på formen `ÅÅMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
 
 Sista siffran är en **kontrollsiffra** enligt Luhn-algoritmen:
 
@@ -562,8 +562,8 @@ Sista siffran är en **kontrollsiffra** enligt Luhn-algoritmen:
 4. Summera allt. Är summan delbar med 10 är numret giltigt.
 
 ```python
-giltigt("811218-9876")   # True (ett fiktivt nummer)
-giltigt("811218-9875")   # False
+is_valid("811218-9876")   # True (ett fiktivt nummer)
+is_valid("811218-9875")   # False
 ```
 
 Lägg frågan under `if __name__ == "__main__":`.
@@ -579,30 +579,30 @@ Gren: `lecture8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harva
 
 #### Begrepp
 
-- **Klass:** en ritning för en sorts sak, t.ex. `Konto`.
+- **Klass:** en ritning för en sorts sak, t.ex. `Account`.
 - **Objekt:** en sak gjord efter ritningen, t.ex. Adas konto. En klass kan ge många objekt.
-- **Attribut:** värden som hör till objektet, t.ex. `saldo`.
-- **Metod:** en funktion som hör till objektet, t.ex. `ta_ut()`.
+- **Attribut:** värden som hör till objektet, t.ex. `balance`.
+- **Metod:** en funktion som hör till objektet, t.ex. `withdraw()`.
 - **Inkapsling:** objektet vaktar sina egna värden, så att saldot inte kan bli fel av misstag.
 
 #### Uppgifter
 
-##### konto
+##### account
 
-Skriv `konto/konto.py` med en **klass** `Konto`:
+Skriv `account/account.py` med en **klass** `Account`:
 
-- `Konto("Ada")` skapar ett konto med attributen `agare` (`"Ada"`) och `saldo` (`0`).
-- `satt_in(belopp)` ökar saldot.
-- `ta_ut(belopp)` minskar saldot.
+- `Account("Ada")` skapar ett konto med attributen `owner` (`"Ada"`) och `balance` (`0`).
+- `deposit(amount)` ökar saldot.
+- `withdraw(amount)` minskar saldot.
 - Ett belopp som inte är större än 0, eller ett uttag större än saldot, ska ge `ValueError`. Saldot ska då inte ändras.
-- `str(konto)` ger t.ex. `Ada: 150 kr`.
+- `str(account)` ger t.ex. `Ada: 150 kr`.
 
 ```python
-konto = Konto("Ada")
-konto.satt_in(200)
-konto.ta_ut(50)
-print(konto)          # Ada: 150 kr
-konto.ta_ut(1000)     # ValueError
+account = Account("Ada")
+account.deposit(200)
+account.withdraw(50)
+print(account)          # Ada: 150 kr
+account.withdraw(1000)  # ValueError
 ```
 
 ---
@@ -617,22 +617,22 @@ Gren: `lecture9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/week
 #### Begrepp
 
 - **Mängd** (`set`): en samling utan dubbletter.
-- **Comprehension:** ett kort sätt att bygga en lista eller dictionary, t.ex. `[x * 2 for x in tal]`.
+- **Comprehension:** ett kort sätt att bygga en lista eller dictionary, t.ex. `[x * 2 for x in numbers]`.
 - **`lambda`:** en liten namnlös funktion, ofta som `key=` vid sortering.
-- **Typannotering:** `def halsa(namn: str) -> str:` visar vilka typer funktionen tar och ger. Du har redan sett det i FastAPI.
+- **Typannotering:** `def greet(name: str) -> str:` visar vilka typer funktionen tar och ger. Du har redan sett det i FastAPI.
 
 #### Uppgifter
 
-##### ordfrekvens
+##### word_frequency
 
-Skriv `ordfrekvens/ordfrekvens.py` med en **funktion** `vanligaste(text, n)` som returnerar en lista med de `n` vanligaste orden i texten, som tupler `(ord, antal)`.
+Skriv `word_frequency/word_frequency.py` med en **funktion** `most_common(text, n)` som returnerar en lista med de `n` vanligaste orden i texten, som tupler `(word, count)`.
 
 - Ord jämförs med små bokstäver: `Hej` och `hej` är samma ord.
 - Skiljetecken runt orden ignoreras: `ja,` och `ja!` räknas som `ja`.
 - Vid lika antal kommer orden i bokstavsordning.
 
 ```python
-vanligaste("Ja, ja! Nej? ja.", 2)   # [("ja", 3), ("nej", 1)]
+most_common("Ja, ja! Nej? ja.", 2)   # [("ja", 3), ("nej", 1)]
 ```
 
 Tips: en dictionary för att räkna, `string.punctuation`, och `sorted` med en `lambda` som sorterar på två saker.

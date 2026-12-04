@@ -23,7 +23,7 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 
 **Efter varje del:**
 
-1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `projekt/` i elevens repo, gren `projectN` och en egen pull request.
+1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `project/` i elevens repo, gren `projectN` och en egen pull request.
 2. **Skriftligt prov** i låst miljö (Trelson) på delens föreläsningar och begrepp.
 
 **Redovisning av projektet:** ett kort samtal vid datorn. Eleven visar programmet, förklarar en förberedd del rad för rad, följer en del läraren pekar ut med givna indata, motiverar sina val och gör en ändring på plats. Underlaget och bedömningen per betygsnivå står i [material/projekt.md](../material/projekt.md#redovisning).
@@ -32,20 +32,20 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 
 | Del | CS50P | Föreläsning och uppgifter | Status |
 |---|---|---|---|
-| **1: Grunderna** | 0 | Variabler och funktioner: `hej`, `summera` | Klar |
-| | 1 | Villkor: `jamnt`, `storst`, `ja_nej`, `betyg` | Klar |
-| | 2 | Loopar: `rovarsprak` | Klar, men bara en uppgift |
-| **2: Felhantering och bibliotek** | 3 | Felhantering: `alder`, `dela` | Klar |
-| | 4 | Bibliotek: `halsa`, `tarning`, `statistik` | Klar |
-| **3: Testning, filer och webbappen** | 5 | Testa din kod: `vokaler` (eleven skriver egna pytest-tester, som kontrolleras mot buggiga versioner) | Klar |
-| | 6 | Filer: `dagbok`, `elever` | Klar |
-| **Överkurs** | 7 | Reguljära uttryck: `postnummer`, `personnummer` | Klar |
-| | 8 | Objektorienterad programmering: `konto` | Klar |
-| | 9 | Mer Python: `ordfrekvens` | Klar |
+| **1: Grunderna** | 0 | Variabler och funktioner: `hello`, `addition` | Klar |
+| | 1 | Villkor: `even`, `largest`, `yes_no`, `grade` | Klar |
+| | 2 | Loopar: `robber` | Klar, men bara en uppgift |
+| **2: Felhantering och bibliotek** | 3 | Felhantering: `age`, `divide` | Klar |
+| | 4 | Bibliotek: `greet`, `dice`, `stats` | Klar |
+| **3: Testning, filer och webbappen** | 5 | Testa din kod: `vowels` (eleven skriver egna pytest-tester, som kontrolleras mot buggiga versioner) | Klar |
+| | 6 | Filer: `diary`, `students` | Klar |
+| **Överkurs** | 7 | Reguljära uttryck: `postcode`, `personal_number` | Klar |
+| | 8 | Objektorienterad programmering: `account` | Klar |
+| | 9 | Mer Python: `word_frequency` | Klar |
 
 Alla uppgifter har tester som är provkörda mot egna lösningar och mot felaktiga lösningar. Testning och filer (föreläsning 5 och 6) ligger formellt på nivå 2, liksom OOP, men behövs för de professionella verktygen och projekten. Är tiden knapp är de först att krympa.
 
-`vokaler` behöver pytest. Den listas under `dependencies` i `tester/vokaler/.cs50.yml`, och `ci/kor_tester.py` installerar den innan testerna körs (check50 `--dev` hoppar annars över det).
+`vowels` behöver pytest. Den listas under `dependencies` i `tester/vowels/.cs50.yml`, och `ci/kor_tester.py` installerar den innan testerna körs (check50 `--dev` hoppar annars över det).
 
 **Tid:** 100 poäng är ungefär 60–70 effektiva timmar. Räkna med 6–10 timmar per föreläsning inklusive uppgifter, 4–6 timmar per projektsteg och tid för proven. Del 1 får gärna ta mest tid.
 
@@ -91,9 +91,9 @@ Ett projekt som växer genom kursen, ett steg efter varje del. Elevtexten finns 
 
 - [ ] **Prov:** frågebank för Del 1, 2 och 3 i Trelson.
 - [ ] **Sociala aspekter och etik:** planera ett par diskussionstillfällen utifrån materialsidan.
-- [ ] **Fler uppgifter i föreläsning 2** (har bara `rovarsprak`), t.ex. en uppgift med lista och en med dictionary.
+- [ ] **Fler uppgifter i föreläsning 2** (har bara `robber`), t.ex. en uppgift med lista och en med dictionary.
 - [ ] **Testa innan start:**
   - Copilot Student för eleverna: verifiering via GitHub Education, ålderskrav, GDPR och skolans avtal. Kolla med IT.
-  - Copilot som handledare: `mall/.github/instructions/uppgifter.instructions.md` gäller bara uppgiftsmapparna och `scratch.py` (via `applyTo`). Prova i VS Code att Copilot ger ledtrådar i en uppgiftsmapp och skriver kod fritt i `projekt/`. Kontrollera under **Chat: Open Customizations** att filen hittas. Instruktionen gäller bara när filer i mapparna är med i frågan, inte när eleven frågar utan öppen fil. Den gäller inte heller i Copilot Chat på github.com.
+  - Copilot som handledare: `mall/.github/instructions/uppgifter.instructions.md` gäller bara uppgiftsmapparna och `scratch.py` (via `applyTo`). Prova i VS Code att Copilot ger ledtrådar i en uppgiftsmapp och skriver kod fritt i `project/`. Kontrollera under **Chat: Open Customizations** att filen hittas. Instruktionen gäller bara när filer i mapparna är med i frågan, inte när eleven frågar utan öppen fil. Den gäller inte heller i Copilot Chat på github.com.
   - WSL på elevdatorerna: `apt install gh`, `gh auth login` och `gh repo clone prog1` enligt [projekt.md](../material/projekt.md#din-server-wsl), och att `localhost:8000` nås från Windows.
-  - `vokaler` i GitHub Actions: pytest installeras och testerna går igenom. Provkört lokalt, inte i Actions.
+  - `vowels` i GitHub Actions: pytest installeras och testerna går igenom. Provkört lokalt, inte i Actions.

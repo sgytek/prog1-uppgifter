@@ -11,7 +11,7 @@ Varje värde i Python har en **datatyp**. Typen bestämmer vad värdet är och v
 | `float` | flyttal (decimaltal) | `3.14`, `-0.5` |
 | `bool` | sanningsvärde | `True`, `False` |
 | `list` | lista | `[1, 2, 3]` |
-| `dict` | dictionary (uppslagsverk) | `{"namn": "Ada", "alder": 16}` |
+| `dict` | dictionary (uppslagsverk) | `{"name": "Ada", "age": 16}` |
 
 ```python
 print(type("42"))   # <class 'str'>
@@ -30,9 +30,9 @@ print("4" * 3)      # 444
 `input()` ger **alltid** en sträng, även om användaren skriver en siffra. Därför behövs **typomvandling**:
 
 ```python
-tal = input("Tal: ")      # "5", en sträng
-tal = int(tal)            # 5, ett heltal
-print(tal + 1)            # 6
+number = input("Tal: ")      # "5", en sträng
+number = int(number)         # 5, ett heltal
+print(number + 1)            # 6
 ```
 
 `int("fem")` går inte, och ger ett `ValueError`. Det lär du dig hantera i föreläsning 3.
@@ -60,9 +60,9 @@ print(f"{0.1 + 0.2:.2f}")    # 0.30 (två decimaler)
 Jämförelser ger ett `bool`:
 
 ```python
-alder = 16
-print(alder >= 18)            # False
-print(alder > 12 and alder < 20)  # True
+age = 16
+print(age >= 18)            # False
+print(age > 12 and age < 20)  # True
 ```
 
 Det är det som styr `if` och `while` (föreläsning 1 och 2).

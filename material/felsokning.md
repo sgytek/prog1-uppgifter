@@ -10,7 +10,7 @@ Alla programmerare skriver fel hela tiden. Skillnaden är att erfarna programmer
 |---|---|---|
 | **Syntaxfel** | Python kan inte ens läsa koden. Programmet startar inte. | `print("Hej"` (parentes saknas) |
 | **Exekveringsfel** (runtime error) | Programmet startar men kraschar medan det körs. | `int("fem")`, dela med noll |
-| **Logiskt fel** | Programmet körs utan fel, men gör fel sak. | `if poang > 50` när det skulle vara `>=` |
+| **Logiskt fel** | Programmet körs utan fel, men gör fel sak. | `if score > 50` när det skulle vara `>=` |
 
 Logiska fel är svårast, eftersom datorn inte säger något. Det är dem testerna i GitHub Actions hittar.
 
@@ -39,8 +39,8 @@ Klistra gärna in felmeddelandet i Copilot Chat och fråga vad det betyder.
 Det enklaste verktyget: lägg till `print` och se vad variablerna faktiskt innehåller.
 
 ```python
-poang = int(input("Poäng: "))
-print("DEBUG poang =", poang, type(poang))
+score = int(input("Poäng: "))
+print("DEBUG score =", score, type(score))
 ```
 
 Ta bort raderna när felet är hittat.
@@ -59,7 +59,7 @@ Prova på en loop. Se hur variablerna ändras varje varv.
 ## Förebygg fel
 
 - **Små steg:** skriv lite kod, kör, skriv lite till. Då vet du att felet finns i det du nyss skrev.
-- **Tydliga namn:** `antal_elever` är svårare att blanda ihop än `x`.
+- **Tydliga namn:** `number_of_students` är svårare att blanda ihop än `x`.
 - **Kontrollera indata:** användare skriver fel. Hantera det med `try`/`except` (föreläsning 3).
 - **Testa automatiskt:** tester som körs varje gång hittar fel som smyger sig in senare (föreläsning 5).
 - **Commit ofta:** blir det helt fel kan du gå tillbaka till en version som fungerade.

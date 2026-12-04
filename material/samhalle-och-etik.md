@@ -43,15 +43,15 @@ Det finns hundratals programspråk. Samma program i tre av dem:
 **Python** (tolkat, enkel syntax, används till allt från AI till webb):
 
 ```python
-namn = input("Vad heter du? ")
-print(f"Hej, {namn}!")
+name = input("Vad heter du? ")
+print(f"Hej, {name}!")
 ```
 
 **JavaScript** (körs i alla webbläsare, och på servrar med Node.js):
 
 ```javascript
-const namn = prompt("Vad heter du?");
-console.log(`Hej, ${namn}!`);
+const name = prompt("Vad heter du?");
+console.log(`Hej, ${name}!`);
 ```
 
 **C** (kompilerat, från 1972, snabbt och nära hårdvaran, används i operativsystem):
@@ -61,10 +61,10 @@ console.log(`Hej, ${namn}!`);
 
 int main(void)
 {
-    char namn[50];
+    char name[50];
     printf("Vad heter du? ");
-    scanf("%49s", namn);
-    printf("Hej, %s!\n", namn);
+    scanf("%49s", name);
+    printf("Hej, %s!\n", name);
 }
 ```
 
