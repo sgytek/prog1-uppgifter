@@ -10,7 +10,7 @@ sgytek/prog1-uppgifter (det här repot, publikt)
   tester/: en mapp per uppgift med check50-testerna. Uppgiftstexterna står i README.
   ci/kor_tester.py: skriptet som kör testerna på elevernas kod.
   mall/: innehållet i mallrepot nedan.
-  verktyg/: skript för läraren, se Uppdatera mallen och elevernas repon.
+  verktyg/: skript för läraren: uppdatera elevrepon, bygga kursfilen, hitta utbyggnader.
 
 sgytek/prog1-mall (publikt mallrepo, "template")
   Det eleverna kopierar en gång. Innehåller en README,
@@ -110,6 +110,16 @@ Eleven lämnar in länken till sin föreläsningsmapp, till exempel `github.com/
 3. **Feedback:** skriv en privat kommentar i Classroom och sätt betyg eller markera som klar. Ska eleven rätta något, säg det i kommentaren. Länken visar alltid elevens senaste version, så du ser rättelsen när eleven har pushat.
 
 Vill du kommentera en enskild rad går det också: öppna filen, klicka på radnumret och välj **Copy permalink**, och klistra in länken i Classroom-kommentaren.
+
+### Utbyggnader
+
+Elever som vill göra mer av en uppgift bygger vidare i en egen fil bredvid uppgiftens, till exempel `lecture0/einstein/einstein_v2.py`. Testerna kör bara uppgiftens fil, så utbyggnaden påverkar inte ✅ eller ❌. Så här hittar du dem:
+
+```bash
+python3 verktyg/hitta_utbyggnader.py
+```
+
+Skriptet listar, per elev, alla `.py`-filer i föreläsningsmapparna som inte är en uppgifts testade fil, med storlek (jämfört med uppgiftens fil) och länk på GitHub. Det läser via GitHub och klonar ingenting. Bra underlag för feedback och för de högre betygen.
 
 ### Projekt
 

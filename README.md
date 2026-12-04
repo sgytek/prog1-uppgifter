@@ -111,6 +111,8 @@ prog1/
 
 Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
 
+**Vill du göra mer?** Testerna jämför utskriften, så uppgiftens fil ska skriva ut exakt det uppgiften visar, inget mer. Vill du bygga ut programmet med till exempel en rubrik, färger eller fler frågor: kopiera filen till en egen version i samma mapp, till exempel `lecture0/einstein/einstein_v2.py`, och bygg vidare där. Den testas inte, men läraren ser den. Fråga gärna AIn hur du kommer igång.
+
 **Skriv koden på engelska.** Kursen är på svenska, men koden skriver programmerare nästan alltid på engelska: namn på mappar, filer, variabler och funktioner, och kommentarer. Till exempel `name`, `total`, `get_number()`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Därför heter uppgifterna också `hello`, `robber()` och så vidare. Det som programmet skriver ut till användaren är däremot på svenska. Namn som en uppgift kräver skriver du exakt som det står, annars hittar testerna dem inte.
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
