@@ -64,28 +64,29 @@ Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer 
 
 **2. Gå igenom föreläsningen och koda med.** Video eller anteckningar, välj det som fungerar bäst för dig. Länkarna finns under varje föreläsning nedan.
 - **Pausa** varje gång det kommer kod.
-- **Skriv samma kod själv** i VS Code, i en mapp för föreläsningen (`forelasningN`, t.ex. `forelasning0`). Skriv koden, kopiera den inte.
-- **Kör koden** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
+- **Skriv samma kod själv** i VS Code, i en mapp eller fil för föreläsningen eller använd en fil som anteckningsblock (`scratch.py` eller `forelasningN`). Skriv koden själv och kör den.
+- **Kör koden!** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
 - **Ändra något** och kör igen. Vad händer?
 
-Du lär dig programmera med händerna, inte genom att titta på någon annan. Läs också **Begrepp** under föreläsningen.
+Du lär dig programmera genom att göra det, inte genom att titta på någon annan som gör eller pratar om det. Läs också **Begrepp** under föreläsningen.
 
-**3. Gör uppgifterna.** Varje uppgift är en **mapp** med en **Python-fil** i. `hej/hej.py` betyder: mappen `hej`, och i den filen `hej.py`.
+**3. Gör uppgifterna.** Varje uppgift följer syntax av en **mapp** med en **Python-fil** i. `hej/hej.py` betyder: mappen `hej`, och i den filen `hej.py`.
 - **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hej`. Högerklicka sedan på mappen `hej` → **New File…** → `hej.py`.
 - **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hej`, sedan `code hej/hej.py`.
-- Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
 
+ Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
-- Kör programmet och se att output verkar rimlig, nä du tror att du kan klara testerna gör en commit i Github Desktop och en push för att se resultat.
+- Dela upp problem i delar, kör koden och verifiera att allt verkar rimligt. När du tror att din kod passerar testerna gör en commit i Github Desktop och en push för att se resultat.
+- Du kan göra hur många commits och pushes du vill för att korrigera fel i koden.
 - GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to fN** → **Push origin**.
   - En *commit* sparar en ögonblicksbild av koden med en kort beskrivning. Du kan alltid gå tillbaka till den. *Push* skickar dina commits till GitHub.
 - **Repository → View on GitHub** → fliken **Actions**. Efter ungefär en minut: ✅ eller ❌.
   - *GitHub Actions* låter GitHub köra program åt dig när något händer i repot. Här kör det testerna varje gång du pushar. Programmerare använder samma teknik för att testa all ny kod automatiskt (*continuous integration*, CI). Tekniken används också för att lägga ut ny kod på en server eller webbplats så fort den är klar (*continuous deployment*, CD).
 - ❌? Klicka på körningen och läs vad som är fel. Rätta och gör om.
 
-**5. Lämna in** när allt är ✅ (eller när du har kört fast)
+**5. Lämna in** när alla tester för uppgifter kopplade till föreläsningen är ✅ (eller när du har kört fast)
 - GitHub Desktop: **Create Pull Request**. Titel: `Föreläsning N` → **Create pull request**.
   - En *pull request* är en begäran om att föra in din grens ändringar i `main`. Där kan läraren läsa koden, kommentera enskilda rader och godkänna. Programmerare granskar varandras kod på samma sätt i arbetslivet.
 - **Reviewers** → `mg-edu`.
