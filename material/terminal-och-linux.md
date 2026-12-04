@@ -11,7 +11,7 @@ I **terminalen** styr du datorn med textkommandon i stället för att klicka. De
 | `pwd` | visar vilken mapp du står i | `pwd` |
 | `ls` | listar filerna i mappen | `ls` |
 | `cd` | byter mapp | `cd prog1`, `cd ..` (upp en nivå), `cd ~` (hem) |
-| `mkdir` | skapar en mapp | `mkdir hello` |
+| `mkdir` | skapar en mapp | `mkdir lecture0` |
 | `python3` | kör ett Python-program | `python3 hello.py` |
 | `code` | öppnar en fil i VS Code | `code hello.py` |
 | **Ctrl + C** | avbryter programmet som körs | |
@@ -22,8 +22,8 @@ I **terminalen** styr du datorn med textkommandon i stället för att klicka. De
 
 En **sökväg** (path) säger var en fil ligger.
 
-- Windows: `C:\Users\ada\prog1\hello\hello.py`
-- Linux: `/home/ada/prog1/hello/hello.py`
+- Windows: `C:\Users\ada\prog1\lecture0\hello\hello.py`
+- Linux: `/home/ada/prog1/lecture0/hello/hello.py`
 
 Linux har inga enhetsbokstäver som `C:`. Allt börjar i `/`, och din hemmapp är `~`. Linux skiljer också på stora och små bokstäver: `Hello.py` och `hello.py` är två olika filer.
 

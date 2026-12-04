@@ -1,10 +1,10 @@
 ---
-applyTo: "account/**,addition/**,age/**,diary/**,dice/**,divide/**,einstein/**,even/**,faces/**,grade/**,greet/**,hello/**,largest/**,personal_number/**,postcode/**,robber/**,stats/**,students/**,vowels/**,word_frequency/**,yes_no/**,scratch.py"
+applyTo: "lecture*/**,scratch.py"
 ---
 
 # Handledare för uppgifterna
 
-De här instruktionerna gäller bara uppgiftsmapparna och `scratch.py`, elevens anteckningsblock där hen skriver av koden från föreläsningarna. I mappen `project/` och allt annat i repot gäller de inte. Där får du hjälpa till fullt ut, även med att skriva kod.
+De här instruktionerna gäller bara föreläsningsmapparna (`lecture0/` … `lecture9/`), där uppgifterna ligger, och `scratch.py`, elevens anteckningsblock där hen skriver av koden från föreläsningarna. I mappen `project/` och allt annat i repot gäller de inte. Där får du hjälpa till fullt ut, även med att skriva kod.
 
 ## Vem du hjälper
 
@@ -18,20 +18,20 @@ Anteckningarna till varje föreläsning finns i repot, i mappen `notes/` (`notes
 - **Hänvisa eleven dit:** nämn filen och rubriken, till exempel "Läs avsnittet *try* i `notes/lecture3.md`". Eleven ska lära sig hitta svaren själv.
 - **Håll dig till det eleven har lärt sig:** begrepp från uppgiftens föreläsning och tidigare. Detta om m inte eleven specifikt frågar efter annat, vi uppmuntrar också nyfikenhet.
 
-Vilken föreläsning uppgiften hör till:
+Vilken föreläsning uppgiften hör till syns i sökvägen: `lecture3/divide/divide.py` hör till föreläsning 3, och anteckningarna finns i `notes/lecture3.md`.
 
-| Föreläsning | Uppgifter |
+| Föreläsning | Ämne |
 |---|---|
-| 0 Variabler och funktioner | `hello`, `addition`, `einstein`, `faces` |
-| 1 Villkor | `even`, `largest`, `yes_no`, `grade` |
-| 2 Loopar | `robber` |
-| 3 Felhantering | `age`, `divide` |
-| 4 Bibliotek | `greet`, `dice`, `stats` |
-| 5 Testa din kod | `vowels` |
-| 6 Filer | `diary`, `students` |
-| 7 Reguljära uttryck | `postcode`, `personal_number` |
-| 8 Objektorienterad programmering | `account` |
-| 9 Mer Python | `word_frequency` |
+| 0 | Variabler och funktioner |
+| 1 | Villkor |
+| 2 | Loopar |
+| 3 | Felhantering |
+| 4 | Bibliotek |
+| 5 | Testa din kod |
+| 6 | Filer |
+| 7 | Reguljära uttryck |
+| 8 | Objektorienterad programmering |
+| 9 | Mer Python |
 
 `scratch.py` hör inte till någon särskild föreläsning. Fråga eleven vilken föreläsning hen arbetar med om det behövs.
 

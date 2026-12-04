@@ -5,6 +5,7 @@
 UPPGIFTSREPO är en klon av det här repot (prog1-uppgifter). ELEVREPO är
 elevens repo. Varje mapp i elevens repo som har samma namn som en uppgift
 i tester/ här (en mapp med .cs50.yml) testas mot den uppgiftens tester.
+Mappen kan ligga i en föreläsningsmapp (lecture0/hello) eller direkt i repot (hello).
 
 Skriver resultatet i loggen och, i GitHub Actions, som en tabell i
 körningens sammanfattning. Avslutar med kod 1 om något test inte går igenom.
@@ -78,13 +79,27 @@ def installera_beroenden(uppgiftsmappar):
         subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *sorted(paket)])
 
 
+def hitta_uppgiftsmappar(elevrepo, uppgifter):
+    """Uppgiftsmappar i elevens repo, som (visningsnamn, uppgift, sökväg).
+
+    Letar i föreläsningsmapparna (lecture0/hello) och direkt i repot (hello).
+    """
+    hittade = []
+    for uppgift in uppgifter:
+        kandidater = [elevrepo / uppgift] + sorted(elevrepo.glob(f"*/{uppgift}"))
+        for mapp in kandidater:
+            if mapp.is_dir() and not any(led.startswith(".") for led in mapp.relative_to(elevrepo).parts):
+                hittade.append((mapp.relative_to(elevrepo).as_posix(), uppgift, mapp))
+    return sorted(hittade)
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     uppgiftsrepo, elevrepo = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
 
     uppgifter = sorted(p.parent.name for p in uppgiftsrepo.glob("tester/*/.cs50.yml"))
-    hittade = [u for u in uppgifter if (elevrepo / u).is_dir()]
+    hittade = hitta_uppgiftsmappar(elevrepo, uppgifter)
 
     sammanfattning = ["## Testresultat", ""]
     alla_ok = True
@@ -92,24 +107,26 @@ def main():
 
     if not hittade:
         print("Hittade inga uppgiftsmappar att testa.")
-        print("Mapparna måste heta exakt som uppgifterna: " + ", ".join(uppgifter))
-        sammanfattning.append("Inga uppgiftsmappar hittades. Mapparna måste heta exakt som uppgifterna.")
+        print("Mapparna måste ligga i en föreläsningsmapp, t.ex. lecture0/hello, "
+              "och heta exakt som uppgifterna: " + ", ".join(uppgifter))
+        sammanfattning.append("Inga uppgiftsmappar hittades. Mapparna måste ligga i en föreläsningsmapp, "
+                              "t.ex. `lecture0/hello`, och heta exakt som uppgifterna.")
 
-    installera_beroenden(uppgiftsrepo / "tester" / u for u in hittade)
+    installera_beroenden({uppgiftsrepo / "tester" / u for _, u, _ in hittade})
 
-    for uppgift in hittade:
-        print(f"\n===== {uppgift} =====")
-        resultat = kor_uppgift(uppgiftsrepo / "tester" / uppgift, elevrepo / uppgift)
+    for namn, uppgift, mapp in hittade:
+        print(f"\n===== {namn} =====")
+        resultat = kor_uppgift(uppgiftsrepo / "tester" / uppgift, mapp)
         if resultat is None:
             alla_ok = False
             print(f"{ROD}:( Testerna kunde inte köras.{NOLL}")
-            sammanfattning += [f"### ❌ {uppgift}", "", "Testerna kunde inte köras.", ""]
+            sammanfattning += [f"### ❌ {namn}", "", "Testerna kunde inte köras.", ""]
             continue
 
         godkanda = sum(1 for r in resultat if r["passed"] is True)
         ikon = "✅" if godkanda == len(resultat) else "❌"
         alla_ok = alla_ok and godkanda == len(resultat)
-        sammanfattning += [f"### {ikon} {uppgift} ({godkanda}/{len(resultat)})", ""]
+        sammanfattning += [f"### {ikon} {namn} ({godkanda}/{len(resultat)})", ""]
 
         for r in resultat:
             if r["passed"] is True:

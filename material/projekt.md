@@ -12,8 +12,8 @@ I mappen `project/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg 
 
 ```
 prog1/
-├── hello/
-├── addition/
+├── lecture0/
+├── lecture1/
 └── project/
     ├── README.md      ← vad projektet är, dina val och din reflektion
     └── ...

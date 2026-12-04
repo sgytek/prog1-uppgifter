@@ -70,9 +70,25 @@ Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer 
 
 Du lär dig programmera genom att göra det, inte genom att titta på någon annan som gör eller pratar om det. Läs också **Begrepp** under föreläsningen.
 
-**3. Gör uppgifterna.** Varje uppgift följer syntax av en **mapp** med en **Python-fil** i. `hello/hello.py` betyder: mappen `hello`, och i den filen `hello.py`.
-- **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hello`. Högerklicka sedan på mappen `hello` → **New File…** → `hello.py`.
-- **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hello`, sedan `code hello/hello.py`.
+**3. Gör uppgifterna.** Varje föreläsning får en **mapp**, och i den har varje uppgift en egen **mapp** med en **Python-fil**. `lecture0/hello/hello.py` betyder: mappen `lecture0`, i den mappen `hello`, och i den filen `hello.py`. Så här ser ditt repo ut efter några föreläsningar:
+
+```
+prog1/
+├── lecture0/
+│   ├── hello/
+│   │   └── hello.py
+│   └── addition/
+│       └── addition.py
+├── lecture1/
+│   └── even/
+│       └── even.py
+├── notes/
+├── project/
+└── scratch.py
+```
+
+- **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `lecture0` (bara första gången i en föreläsning). Högerklicka på `lecture0` → **New Folder…** → `hello`. Högerklicka sedan på `hello` → **New File…** → `hello.py`.
+- **Eller i terminalen** (**Terminal → New Terminal**): `mkdir -p lecture0/hello`, sedan `code lecture0/hello/hello.py`. `-p` skapar båda mapparna på en gång.
 
 Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
 
@@ -134,7 +150,7 @@ Gren: `lecture0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/
 
 ##### hello
 
-Skriv `hello/hello.py` som frågar efter ett namn och hälsar.
+Skriv `lecture0/hello/hello.py` som frågar efter ett namn och hälsar.
 
 ```
 Vad heter du? Ada
@@ -145,7 +161,7 @@ Programmet ska skriva ut exakt `Hej, <namn>!`, med mellanslag efter kommatecknet
 
 ##### addition
 
-Skriv `addition/addition.py` som läser in två heltal (ett per rad) och skriver ut summan.
+Skriv `lecture0/addition/addition.py` som läser in två heltal (ett per rad) och skriver ut summan.
 
 ```
 Första talet: 2
@@ -161,7 +177,7 @@ Fundera: vad händer om du glömmer `int()`? Prova!
 
 Einsteins formel E = mc² säger hur mycket energi (E, i joule) som finns i en massa (m, i kilogram). c är ljusets hastighet, ungefär 300000000 meter per sekund.
 
-Skriv `einstein/einstein.py` som läser in en massa i kilogram (ett heltal) och skriver ut energin i joule som ett heltal.
+Skriv `lecture0/einstein/einstein.py` som läser in en massa i kilogram (ett heltal) och skriver ut energin i joule som ett heltal.
 
 ```
 Massa (kg): 1
@@ -174,7 +190,7 @@ Tips: `**` betyder "upphöjt till". Vad blir `3 ** 2`? Fundera: vad händer om d
 
 *Efter CS50P:s [Making Faces](https://cs50.harvard.edu/python/psets/0/faces/).*
 
-Skriv `faces/faces.py` som läser in en rad text och skriver ut den med `:)` ersatt av 🙂 och `:(` ersatt av 🙁. Allt annat ska vara som förut.
+Skriv `lecture0/faces/faces.py` som läser in en rad text och skriver ut den med `:)` ersatt av 🙂 och `:(` ersatt av 🙁. Allt annat ska vara som förut.
 
 ```
 Text: Hej :) Hej då :(
@@ -208,7 +224,7 @@ Gren: `lecture1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/w
 
 ##### even
 
-Skriv `even/even.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
+Skriv `lecture1/even/even.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
 
 ```
 Skriv ett tal: 7
@@ -219,7 +235,7 @@ Tips: `%` ger resten vid division. Vad blir `12 % 2`? Och `7 % 2`? Fundera: är 
 
 ##### largest
 
-Skriv `largest/largest.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
+Skriv `lecture1/largest/largest.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
 
 ```
 Första talet: 3
@@ -231,7 +247,7 @@ Använd `if`, `elif` och `else`. Funktionen `max()` är inte tillåten den här 
 
 ##### yes_no
 
-Skriv `yes_no/yes_no.py` som frågar `Gillar du Python?` och svarar:
+Skriv `lecture1/yes_no/yes_no.py` som frågar `Gillar du Python?` och svarar:
 
 | Svar | Utskrift |
 |---|---|
@@ -245,7 +261,7 @@ Tips: `.lower()`, `.strip()` och `or`.
 
 ##### grade
 
-Skriv `grade/grade.py` som läser in en poäng (0–100) och skriver ut betyget:
+Skriv `lecture1/grade/grade.py` som läser in en poäng (0–100) och skriver ut betyget:
 
 | Poäng | 90–100 | 80–89 | 70–79 | 60–69 | 50–59 | 0–49 |
 |---|---|---|---|---|---|---|
@@ -280,7 +296,7 @@ Gren: `lecture2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/
 
 ##### robber
 
-Skriv `robber/robber.py` med en **funktion** `robber(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
+Skriv `lecture2/robber/robber.py` med en **funktion** `robber(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
 
 ```python
 robber("hej")   # "hohejoj"
@@ -336,7 +352,7 @@ Gren: `lecture3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/wee
 
 ##### age
 
-Skriv `age/age.py` som frågar efter din ålder och skriver hur gammal du är om 10 år.
+Skriv `lecture3/age/age.py` som frågar efter din ålder och skriver hur gammal du är om 10 år.
 
 ```
 Ålder: femton
@@ -350,7 +366,7 @@ Tips: `while True`, `try`/`except ValueError` och `break`.
 
 ##### divide
 
-Skriv `divide/divide.py` som läser in två heltal, en täljare och en nämnare (ett per rad), och skriver ut kvoten med två decimaler.
+Skriv `lecture3/divide/divide.py` som läser in två heltal, en täljare och en nämnare (ett per rad), och skriver ut kvoten med två decimaler.
 
 ```
 Täljare: 10
@@ -382,11 +398,11 @@ Gren: `lecture4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/week
 
 #### Uppgifter
 
-Kör programmen i terminalen (**Terminal → New Terminal**), t.ex. `python greet.py Ada`. Stå i rätt mapp: `cd greet`.
+Kör programmen i terminalen (**Terminal → New Terminal**), t.ex. `python greet.py Ada`. Stå i rätt mapp: `cd lecture4/greet`.
 
 ##### greet
 
-Skriv `greet/greet.py` som hälsar på varje namn som skrivs efter programnamnet, ett per rad.
+Skriv `lecture4/greet/greet.py` som hälsar på varje namn som skrivs efter programnamnet, ett per rad.
 
 ```
 > python greet.py Ada Bo
@@ -398,7 +414,7 @@ Skrivs inget namn ska programmet avslutas med `sys.exit("Användning: python gre
 
 ##### dice
 
-Skriv `dice/dice.py` med en **funktion** `roll(count)` som returnerar en lista med `count` slumpade tärningskast (heltal 1–6). Programmet frågar hur många tärningar, skriver ut kasten och summan.
+Skriv `lecture4/dice/dice.py` med en **funktion** `roll(count)` som returnerar en lista med `count` slumpade tärningskast (heltal 1–6). Programmet frågar hur många tärningar, skriver ut kasten och summan.
 
 ```
 Antal tärningar: 3
@@ -410,7 +426,7 @@ Lägg frågan under `if __name__ == "__main__":` så att testerna kan använda d
 
 ##### stats
 
-Skriv `stats/stats.py` som läser in tal (ett per rad, decimaltal tillåtna) tills användaren skriver en tom rad. Skriv sedan ut medelvärdet och medianen med två decimaler.
+Skriv `lecture4/stats/stats.py` som läser in tal (ett per rad, decimaltal tillåtna) tills användaren skriver en tom rad. Skriv sedan ut medelvärdet och medianen med två decimaler.
 
 ```
 Tal: 1
@@ -463,14 +479,14 @@ Gren: `lecture5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/wee
 
 ##### vowels
 
-Skriv `vowels/vowels.py` med en **funktion** `count_vowels(text)` som returnerar hur många vokaler (`a e i o u y å ä ö`, stora och små) texten har.
+Skriv `lecture5/vowels/vowels.py` med en **funktion** `count_vowels(text)` som returnerar hur många vokaler (`a e i o u y å ä ö`, stora och små) texten har.
 
 ```python
 count_vowels("Python")   # 2
 count_vowels("ÅÄÖ")      # 3
 ```
 
-Skriv också `vowels/test_vowels.py` med **egna tester** för pytest:
+Skriv också `lecture5/vowels/test_vowels.py` med **egna tester** för pytest:
 
 ```python
 from vowels import count_vowels
@@ -480,7 +496,7 @@ def test_lowercase():
     assert count_vowels("hej") == 1
 ```
 
-Kör dina tester i terminalen: `cd vowels`, sedan `python -m pytest test_vowels.py`.
+Kör dina tester i terminalen: `cd lecture5/vowels`, sedan `python -m pytest test_vowels.py`.
 
 GitHub kontrollerar både din funktion **och dina tester**: testerna ska upptäcka felaktiga versioner av funktionen. Fundera på vad som kan gå fel. Stora bokstäver? `å`, `ä` och `ö`? `y`?
 
@@ -505,7 +521,7 @@ Gren: `lecture6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks
 
 ##### diary
 
-Skriv `diary/diary.py` som frågar efter dagens anteckning, lägger till den sist i filen `diary.txt` och sedan skriver ut alla anteckningar numrerade.
+Skriv `lecture6/diary/diary.py` som frågar efter dagens anteckning, lägger till den sist i filen `diary.txt` och sedan skriver ut alla anteckningar numrerade.
 
 ```
 Dagens anteckning: Andra dagen
@@ -517,9 +533,9 @@ Finns inte `diary.txt` ska den skapas. Kör programmet flera gånger. Öppna `di
 
 ##### students
 
-Skriv `students/students.py` som läser en CSV-fil med kolumnerna `name`, `class` och `score`, och skriver ut eleverna sorterade efter poäng, högst först. Filnamnet ges som kommandoradsargument.
+Skriv `lecture6/students/students.py` som läser en CSV-fil med kolumnerna `name`, `class` och `score`, och skriver ut eleverna sorterade efter poäng, högst först. Filnamnet ges som kommandoradsargument.
 
-Skapa `students/class.csv` att prova med:
+Skapa `lecture6/students/class.csv` att prova med:
 
 ```
 name,class,score
@@ -577,7 +593,7 @@ Gren: `lecture7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/p
 
 ##### postcode
 
-Skriv `postcode/postcode.py` som frågar efter ett postnummer och skriver `Giltigt` eller `Ogiltigt`.
+Skriv `lecture7/postcode/postcode.py` som frågar efter ett postnummer och skriver `Giltigt` eller `Ogiltigt`.
 
 Ett giltigt postnummer har fem siffror, eventuellt med ett mellanslag efter de tre första (`752 37` eller `75237`). Inget postnummer börjar med 0. Mellanslag runt hela svaret ska inte spela roll.
 
@@ -585,7 +601,7 @@ Tips: `re.fullmatch` och `.strip()`.
 
 ##### personal_number
 
-Skriv `personal_number/personal_number.py` med en **funktion** `is_valid(pnr)` som returnerar `True` om `pnr` är ett giltigt personnummer på formen `ÅÅMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
+Skriv `lecture7/personal_number/personal_number.py` med en **funktion** `is_valid(pnr)` som returnerar `True` om `pnr` är ett giltigt personnummer på formen `ÅÅMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
 
 Sista siffran är en **kontrollsiffra** enligt Luhn-algoritmen:
 
@@ -622,7 +638,7 @@ Gren: `lecture8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harva
 
 ##### account
 
-Skriv `account/account.py` med en **klass** `Account`:
+Skriv `lecture8/account/account.py` med en **klass** `Account`:
 
 - `Account("Ada")` skapar ett konto med attributen `owner` (`"Ada"`) och `balance` (`0`).
 - `deposit(amount)` ökar saldot.
@@ -658,7 +674,7 @@ Gren: `lecture9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/week
 
 ##### word_frequency
 
-Skriv `word_frequency/word_frequency.py` med en **funktion** `most_common(text, n)` som returnerar en lista med de `n` vanligaste orden i texten, som tupler `(word, count)`.
+Skriv `lecture9/word_frequency/word_frequency.py` med en **funktion** `most_common(text, n)` som returnerar en lista med de `n` vanligaste orden i texten, som tupler `(word, count)`.
 
 - Ord jämförs med små bokstäver: `Hej` och `hej` är samma ord.
 - Skiljetecken runt orden ignoreras: `ja,` och `ja!` räknas som `ja`.

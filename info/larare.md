@@ -14,7 +14,7 @@ sgytek/prog1-uppgifter (det här repot, publikt)
 sgytek/prog1-mall (publikt mallrepo, "template")
   Det eleverna kopierar en gång. Innehåller en README,
   .github/workflows/check50.yml (testerna) och
-  .github/instructions/uppgifter.instructions.md (Copilot som handledare i uppgiftsmapparna) och
+  .github/instructions/uppgifter.instructions.md (Copilot som handledare i föreläsningsmapparna) och
   notes/ (CS50P:s anteckningar som Markdown, så att Copilot kan söka i dem).
   Anteckningarna hämtas med verktyg/hamta_anteckningar.py.
 
@@ -131,8 +131,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
    ```bash
    python3 ~/prog1-uppgifter/ci/kor_tester.py ~/prog1-uppgifter /sökväg/till/min-losning
    ```
-5. Lägg till uppgiftsmappen i `applyTo` och i tabellen över föreläsningar i [`mall/.github/instructions/uppgifter.instructions.md`](../mall/.github/instructions/uppgifter.instructions.md) och pusha mallen, så att Copilot är handledare även i den nya mappen. Det gäller bara repon som skapas efteråt. Befintliga elever kan lägga till mappnamnet själva.
-6. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen, t.ex. `average/average.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
+5. Skriv uppgiftstexten under föreläsningens rubrik **Uppgifter** i [README](../README.md), som en `#####`-rubrik med uppgiftens namn. Ange sökvägen med föreläsningsmappen, t.ex. `lecture3/average/average.py`. Pusha. Den testas automatiskt i elevernas repon från nästa push.
 
 ## Lägga till en föreläsning
 
@@ -167,7 +166,7 @@ Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull r
 |---|---|
 | Eleven hittar inte `prog1` i GitHub Desktop, eller push nekas | Desktop är inloggat med fel GitHub-konto. **File → Options → Accounts**: logga ut och in med kontot som äger repot. |
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
-| Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna i en undermapp. Mapparna ska ligga direkt i repot och heta exakt som uppgifterna. |
+| Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna för djupt. Uppgiftsmappen ska ligga i en föreläsningsmapp, t.ex. `lecture0/hello`, och heta exakt som uppgiften. |
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |
 | Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
 | Eleven har ändrat eller tagit bort `check50.yml` | Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
