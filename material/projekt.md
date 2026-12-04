@@ -8,7 +8,7 @@ Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa o
 
 ## Var projektet ligger
 
-I mappen `projekt/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `projekt1`, `projekt2` och `projekt3`. Lämna in steget som en pull request med titeln `Projekt N`, precis som en föreläsning.
+I mappen `projekt/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `project1`, `project2` och `project3`. Lämna in steget som en pull request med titeln `Projekt N`, precis som en föreläsning.
 
 ```
 prog1/
@@ -111,7 +111,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 
 Öppna http://localhost:8000 i webbläsaren i Windows. Din app körs nu på din server.
 
-Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch projekt3` före `git pull`.
+Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch project3` före `git pull`.
 
 **Tänk på:** servern kör koden som finns på GitHub, inte den du har på datorn. Ser du inte din ändring? Har du pushat? Har du kört `git pull`?
 

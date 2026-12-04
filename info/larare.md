@@ -19,7 +19,7 @@ sgytek/prog1-mall (publikt mallrepo, "template")
   Anteckningarna hämtas med verktyg/hamta_anteckningar.py.
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
-  Elevens kod. En gren och en pull request per föreläsning (f0, f1 …) och per projektsteg (projekt1, projekt2, projekt3).
+  Elevens kod. En gren och en pull request per föreläsning (lecture0, lecture1 …) och per projektsteg (project1, project2, project3).
 ```
 
 **Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift i `tester/` här testas med check50. Resultatet syns som ✓ eller ✗ på commiten och i pull requesten, med en sammanfattning per uppgift.
@@ -52,7 +52,7 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
 - [ ] [Kom igång](../README.md#kom-igång): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
-- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `f0`, lös `hej`, commit och push i Desktop.
+- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `lecture0`, lös `hej`, commit och push i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Öppna en pull request och begär granskning av `mg-edu`.

@@ -19,11 +19,11 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 
 1. **Föreläsning med kod-längs**, från CS50P. Video eller anteckningar, eleven väljer.
 2. **Uppgifter** som eleven skriver själv. Copilot Chat får användas för frågor, kodförslagen ska vara avstängda. De testas automatiskt med check50 vid push.
-3. **Pull request** i grenen `fN` (N = föreläsningens nummer), med feedback från läraren.
+3. **Pull request** i grenen `lectureN` (N = föreläsningens nummer), med feedback från läraren.
 
 **Efter varje del:**
 
-1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `projekt/` i elevens repo, gren `projektN` och en egen pull request.
+1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `projekt/` i elevens repo, gren `projectN` och en egen pull request.
 2. **Skriftligt prov** i låst miljö (Trelson) på delens föreläsningar och begrepp.
 
 **Redovisning av projektet:** ett kort samtal vid datorn. Eleven visar programmet, förklarar en förberedd del rad för rad, följer en del läraren pekar ut med givna indata, motiverar sina val och gör en ändring på plats. Underlaget och bedömningen per betygsnivå står i [material/projekt.md](../material/projekt.md#redovisning).

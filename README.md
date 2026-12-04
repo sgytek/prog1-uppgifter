@@ -59,7 +59,7 @@ Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer 
 
 **1. Skapa en gren** i GitHub Desktop
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
-- **Current branch → New branch** → `fN` → **Create branch** → **Publish branch**.
+- **Current branch → New branch** → `lectureN` → **Create branch** → **Publish branch**.
 - En *gren* (branch) är en egen version av koden. Där kan du arbeta utan att ändra i `main`, huvudgrenen. *Fetch* och *Pull* hämtar det senaste från GitHub. *Publish* lägger upp den nya grenen där.
 
 **2. Gå igenom föreläsningen och koda med.** Video eller anteckningar, välj det som fungerar bäst för dig. Länkarna finns under varje föreläsning nedan.
@@ -74,13 +74,15 @@ Du lär dig programmera genom att göra det, inte genom att titta på någon ann
 - **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `hej`. Högerklicka sedan på mappen `hej` → **New File…** → `hej.py`.
 - **Eller i terminalen** (**Terminal → New Terminal**): `mkdir hej`, sedan `code hej/hej.py`.
 
- Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
+Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
+
+**Skriv koden på engelska.** Kursen är på svenska, men namn på variabler och funktioner, och kommentarer, skriver programmerare nästan alltid på engelska: `name`, `total`, `get_number()`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Undantag: namn som en uppgift kräver, till exempel mappen `summera` eller funktionen `rovarsprak()`, skriver du exakt som det står i uppgiften, annars hittar testerna dem inte.
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
 - Dela upp problem i delar, kör koden och verifiera att allt verkar rimligt. När du tror att din kod passerar testerna gör en commit i Github Desktop och en push för att se resultat.
 - Du kan göra hur många commits och pushes du vill för att korrigera fel i koden.
-- GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to fN** → **Push origin**.
+- GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to lectureN** → **Push origin**.
   - En *commit* sparar en ögonblicksbild av koden med en kort beskrivning. Du kan alltid gå tillbaka till den. *Push* skickar dina commits till GitHub.
 - **Repository → View on GitHub** → fliken **Actions**. Efter ungefär en minut: ✅ eller ❌.
   - *GitHub Actions* låter GitHub köra program åt dig när något händer i repot. Här kör det testerna varje gång du pushar. Programmerare använder samma teknik för att testa all ny kod automatiskt (*continuous integration*, CI). Tekniken används också för att lägga ut ny kod på en server eller webbplats så fort den är klar (*continuous deployment*, CD).
@@ -100,7 +102,7 @@ Du behöver inte vänta på feedback. Börja på nästa föreläsning med en ny 
 
 ## När en del är klar
 
-**Projekt.** Arbeta med ditt eget projekt, med hjälp av Copilot, enligt **Projekt** sist i delen. Du redovisar genom att förklara koden och dina val. Gör det i grenen `projektN` (N = delens nummer) och lämna in det som en pull request med titeln `Projekt N`, på samma sätt som en föreläsning. Se [Projektet](material/projekt.md).
+**Projekt.** Arbeta med ditt eget projekt, med hjälp av Copilot, enligt **Projekt** sist i delen. Du redovisar genom att förklara koden och dina val. Gör det i grenen `projectN` (N = delens nummer) och lämna in det som en pull request med titeln `Projekt N`, på samma sätt som en föreläsning. Se [Projektet](material/projekt.md).
 
 **Prov.** Varje del avslutas med ett skriftligt prov i en låst miljö. Läraren berättar när.
 
@@ -115,7 +117,7 @@ Variabler, villkor och loopar: det som allt annat bygger på. Ta den tid du beh�
 
 ### Föreläsning 0: Variabler och funktioner
 
-Gren: `f0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
+Gren: `lecture0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -157,7 +159,7 @@ Fundera: vad händer om du glömmer `int()`? Prova!
 
 ### Föreläsning 1: Villkor
 
-Gren: `f1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
+Gren: `lecture1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -229,7 +231,7 @@ Tänk extra på gränserna: vad ska exakt 50 ge?
 
 ### Föreläsning 2: Loopar
 
-Gren: `f2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
+Gren: `lecture2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -265,7 +267,7 @@ Tips: gå igenom texten tecken för tecken med en `for`-loop och bygg upp en ny 
 
 ### Projekt 1
 
-Gren: `projekt1` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project1` · Med Copilot · [Så gör du](material/projekt.md)
 
 **Helt fritt:** bygg vad du vill i Python, gärna något du är nyfiken på. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. Behöver du idéer: spel, generativ konst, diagram över din egen data, simuleringar och mycket mer finns i [Projekt 1: helt fritt](material/projekt.md#projekt-1-helt-fritt).
 
@@ -285,7 +287,7 @@ Program som tål felaktig inmatning, och kod som andra har skrivit. Här börjar
 
 ### Föreläsning 3: Felhantering
 
-Gren: `f3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
+Gren: `lecture3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -332,7 +334,7 @@ Programmet ska inte krascha i något av fallen. Tips: `f"{tal:.2f}"` ger två de
 
 ### Föreläsning 4: Bibliotek
 
-Gren: `f4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
+Gren: `lecture4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -393,7 +395,7 @@ Använd modulen `statistics`. Vad är skillnaden mellan medel och median? Varfö
 
 ### Projekt 2
 
-Gren: `projekt2` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project2` · Med Copilot · [Så gör du](material/projekt.md)
 
 Bygg vidare på ditt projekt, eller börja på ett nytt. **Försök knäcka ditt program:** skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `projekt/README.md` och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö.
 
@@ -411,7 +413,7 @@ Testa din egen kod och spara data i filer. Projektet blir en webbapp som körs p
 
 ### Föreläsning 5: Testa din kod
 
-Gren: `f5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
+Gren: `lecture5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -453,7 +455,7 @@ GitHub kontrollerar både din funktion **och dina tester**: testerna ska upptäc
 
 ### Föreläsning 6: Filer
 
-Gren: `f6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
+Gren: `lecture6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -509,7 +511,7 @@ Tips: `csv.DictReader`, och `sorted` med `key=` och `reverse=True`.
 
 ### Projekt 3
 
-Gren: `projekt3` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project3` · Med Copilot · [Så gör du](material/projekt.md)
 
 Gör projektet till en **webbapp**: ett API med FastAPI, med några tester, och en **webbsida** med Tailwind som använder API:et. Spara data i en fil så att den finns kvar. **Kör appen på din server** i WSL och testa tillgängligheten med Lighthouse.
 
@@ -527,7 +529,7 @@ För dig som vill och hinner, när grunden sitter. Det är meriterande för de h
 
 ### Föreläsning 7: Reguljära uttryck
 
-Gren: `f7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
+Gren: `lecture7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -570,7 +572,7 @@ Lägg frågan under `if __name__ == "__main__":`.
 
 ### Föreläsning 8: Objektorienterad programmering
 
-Gren: `f8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
+Gren: `lecture8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -607,7 +609,7 @@ konto.ta_ut(1000)     # ValueError
 
 ### Föreläsning 9: Mer Python
 
-Gren: `f9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
+Gren: `lecture9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
