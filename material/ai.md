@@ -28,8 +28,10 @@ Allt fler programmerare arbetar med AI. Den skriver mycket av koden, men männis
 Ditt repo har instruktioner till Copilot i `.github/copilot-instructions.md`, en kopia av kursens instruktioner i `kurs/README.md` och anteckningarna till föreläsningarna i `notes/`. Därför kan Copilot hela kursen. Ändra inte filerna.
 
 - **Lärare:** "Lär mig föreläsning 1, ett steg i taget." Copilot går igenom anteckningarna med dig, visar föreläsningens kodexempel och låter dig skriva dem själv i `scratch.py` och köra dem. Den länkar till video och anteckningar.
-- **Handledare:** i uppgifterna ger Copilot förklaringar, frågor och ledtrådar, aldrig färdig kod eller rättade versioner av din kod. Fråga "Hur kan jag börja?" så hjälper den dig att förstå uppgiften och dela upp den i steg.
+- **Handledare:** i uppgifterna ger Copilot förklaringar, frågor, ledtrådar och kodexempel i ett annat sammanhang, men aldrig lösningen eller rättade versioner av din kod. Fråga "Hur kan jag börja?" så hjälper den dig att förstå uppgiften och dela upp den i steg.
 - **Kursguide:** allt praktiskt får du **exakta** svar på: vilken uppgift som är nästa, vad en uppgift går ut på (texten visas i chatten, med länk till originalet), om dina mappar och filer heter rätt och ligger rätt, och hur du skapar en gren, gör en pull request eller mergar. I agentläget kan den också skapa mappen och den tomma filen till en uppgift, eller flytta en fil som ligger fel. Koden skriver du själv.
+
+**Copilot berättar vad den gör.** När Copilot gör något åt dig i agentläget säger den exakt vilka filer och mappar den skapade, ändrade eller flyttade, vilka kommandon den körde och vad du ska göra sedan. Förstår du inte något: fråga.
 
 Använder du vanliga chatten (*Ask*) i stället för agentläget: skriv `#codebase` i frågan så att Copilot söker i repot.
 
