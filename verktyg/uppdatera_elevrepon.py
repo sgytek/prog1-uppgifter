@@ -18,8 +18,12 @@ Elevens egna filer (uppgifter, projekt, README) rörs aldrig.
 Kursfilen kurs/README.md byggs från README.md här (se bygg_kursfil.py), så
 ändrade uppgiftstexter når eleverna nästa gång skriptet körs.
 
+Väntar redan äldre uppdateringar som eleven inte har mergat stängs de, med
+en kommentar, och deras grenar tas bort: den nya innehåller allt. Finns redan
+en öppen uppdatering med exakt samma innehåll skapas ingen ny.
+
 Skriptet städar också: grenar som det har skapat tidigare (mall-…) och vars
-pull request redan är mergad tas bort från GitHub. Elevens egna grenar rörs inte.
+pull request är mergad eller stängd tas bort från GitHub. Elevens egna grenar rörs inte.
 """
 
 import argparse
@@ -82,19 +86,33 @@ def kopiera_mallens_filer(mall_dir, elev_dir):
 
 
 def stada(repo, skicka):
-    """Tar bort skriptets egna grenar (mall-…) vars pull request redan är mergad."""
+    """Tar bort skriptets egna grenar (mall-…) som inte har en öppen pull request längre."""
     grenar = kor("gh", "api", "--paginate", f"repos/{repo}/branches", "--jq", ".[].name").splitlines()
+    oppna = {g for _, g in oppna_uppdateringar(repo)}
     borttagna = []
     for gren in (g for g in grenar if g.startswith("mall-")):
-        mergad = kor("gh", "pr", "list", "--repo", repo, "--head", gren, "--state", "merged",
-                     "--json", "number", "--jq", "length")
-        if mergad != "0":
+        if gren not in oppna:
             if skicka:
                 kor("gh", "api", "-X", "DELETE", f"repos/{repo}/git/refs/heads/{gren}")
             borttagna.append(gren)
     if not borttagna:
         return ""
-    return ("tog bort " if skicka else "skulle ta bort ") + "mergade grenar: " + ", ".join(borttagna)
+    return ("tog bort " if skicka else "skulle ta bort ") + "gamla grenar: " + ", ".join(borttagna)
+
+
+def oppna_uppdateringar(repo):
+    """Skriptets egna pull requests (gren mall-…) som eleven inte har mergat än, äldst först."""
+    rader = kor("gh", "pr", "list", "--repo", repo, "--state", "open", "--limit", "100",
+                "--json", "number,headRefName", "--jq",
+                '.[] | select(.headRefName | startswith("mall-")) | "\\(.number) \\(.headRefName)"')
+    return sorted((int(nr), gren) for nr, gren in (rad.split() for rad in rader.splitlines() if rad))
+
+
+def stang(repo, oppna, ersatt_av):
+    """Stänger äldre uppdateringar och tar bort deras grenar. Den nya innehåller allt."""
+    for nr, _ in oppna:
+        kor("gh", "pr", "close", str(nr), "--repo", repo, "--delete-branch", "--comment",
+            f"Ersatt av en nyare uppdatering: {ersatt_av}. Den innehåller allt härifrån.")
 
 
 def uppdatera(repo, mall_dir, gren, skicka, tmp):
@@ -102,14 +120,33 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
     kor("gh", "repo", "clone", repo, str(elev_dir), "--", "--quiet", "--depth", "1")
     standardgren = kor("git", "branch", "--show-current", cwd=elev_dir)
     kopiera_mallens_filer(mall_dir, elev_dir)
-    andringar = kor("git", "status", "--porcelain", "--", *MALLENS_FILER, *STARTFILER, *RADFILER, cwd=elev_dir)
+    # Jämför via indexet (git add, sedan diff --cached). git status kan visa en fil som
+    # ändrad när bara radsluten skiljer (CRLF på Windows) fast innehållet är detsamma.
+    kor("git", "add", "--", *MALLENS_FILER, *STARTFILER, *RADFILER, cwd=elev_dir)
+    andringar = kor("git", "diff", "--cached", "--name-status", "--", *MALLENS_FILER, *STARTFILER, *RADFILER,
+                    cwd=elev_dir)
     if not andringar:
         return "redan uppdaterat"
+
+    # Väntar redan en uppdatering med exakt samma innehåll: skapa ingen ny.
+    oppna = oppna_uppdateringar(repo)
+    if oppna:
+        senaste_nr, senaste_gren = oppna[-1]
+        kor("git", "fetch", "--quiet", "--depth", "1", "origin", senaste_gren, cwd=elev_dir)
+        lika = subprocess.run(["git", "diff", "--cached", "--quiet", "FETCH_HEAD", "--",
+                               *MALLENS_FILER, *STARTFILER, *RADFILER], cwd=elev_dir).returncode == 0
+        if lika:
+            aldre = oppna[:-1]
+            if aldre and skicka:
+                stang(repo, aldre, f"#{senaste_nr}")
+            stangt = f", {'stängde' if skicka else 'skulle stänga'} äldre: " + ", ".join(f"#{n}" for n, _ in aldre) if aldre else ""
+            return f"väntar redan på merge: #{senaste_nr}{stangt}"
+
     if not skicka:
-        return "skulle få en pull request:\n      " + andringar.replace("\n", "\n      ")
+        ersatter = (", ersätter och stänger: " + ", ".join(f"#{n}" for n, _ in oppna)) if oppna else ""
+        return "skulle få en pull request" + ersatter + ":\n      " + andringar.replace("\n", "\n      ")
 
     kor("git", "switch", "--quiet", "-c", gren, cwd=elev_dir)
-    kor("git", "add", "--", *MALLENS_FILER, *STARTFILER, *RADFILER, cwd=elev_dir)
     kor("git", "commit", "--quiet", "-m", "Uppdatering från läraren", cwd=elev_dir)
     kor("git", "push", "--quiet", "-u", "origin", gren, cwd=elev_dir)
     url = kor("gh", "pr", "create", "--repo", repo, "--base", standardgren, "--head", gren,
@@ -126,6 +163,9 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
                   "Klicka sedan **Push origin**. Då får grenen också uppdateringen.\n\n"
                   "Nya grenar du skapar från `main` får uppdateringen automatiskt."),
               cwd=elev_dir)
+    if oppna:
+        stang(repo, oppna, url)
+        return f"pull request: {url} (stängde äldre: {', '.join(f'#{n}' for n, _ in oppna)})"
     return f"pull request: {url}"
 
 
