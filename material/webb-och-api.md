@@ -58,9 +58,13 @@ print(data["name"])
 
 **FastAPI** är ett bibliotek för att bygga webb-API:er i Python. **uvicorn** är programmet som kör servern.
 
-```bash
-pip install fastapi uvicorn
+Skriv dem i `project/requirements.txt`, ett per rad, och installera på din dator i terminalen i VS Code:
+
 ```
+py -m pip install -r project/requirements.txt
+```
+
+På servern installeras de från samma fil, se [Projektet](projekt.md#din-server-wsl).
 
 `main.py`:
 

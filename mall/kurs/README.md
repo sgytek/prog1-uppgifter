@@ -185,7 +185,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-
 Mapp: `lecture0/` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 0", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -270,7 +270,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-1-villkor
 Mapp: `lecture1/` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 1", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -352,7 +352,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-2-loopar
 Mapp: `lecture2/` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 2", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -414,7 +414,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-3-felhantering
 Mapp: `lecture3/` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 3", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -467,7 +467,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-4-bibliotek
 Mapp: `lecture4/` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 4", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -556,13 +556,13 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-5-testa-din-kod
 Mapp: `lecture5/` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 5", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
 - **Enhetstest** (unit test): ett litet program som kontrollerar att en funktion ger rätt svar.
 - **`assert`:** säger "det här måste vara sant". Är det inte sant misslyckas testet.
-- **pytest:** ett verktyg som hittar och kör alla dina tester. Installera med `pip install pytest`.
+- **pytest:** ett verktyg som hittar och kör alla dina tester. Installera med `py -m pip install pytest` i terminalen i VS Code.
 - **CI** (continuous integration): testerna körs automatiskt vid varje push. Det är precis vad GitHub Actions gör med dina uppgifter.
 - **Klient, server och HTTP:** i projektet blir ditt program en server. [Mer: Webben och API:er](https://github.com/sgytek/prog1-uppgifter/blob/main/material/webb-och-api.md)
 
@@ -602,7 +602,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-6-filer
 Mapp: `lecture6/` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 6", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -684,7 +684,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-7-reguljära-utt
 Mapp: `lecture7/` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 7", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -733,7 +733,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-8-objektorienter
 Mapp: `lecture8/` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 8", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
@@ -774,7 +774,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-9-mer-python
 Mapp: `lecture9/` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Be AIn i chatten "Lär mig föreläsning 9", titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 ##### Begrepp
 
