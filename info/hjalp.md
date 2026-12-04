@@ -24,6 +24,7 @@
 | Ingen knapp **Create Pull Request** | Gå till ditt repo på GitHub → **Pull requests → New pull request**, välj din gren i rutan **compare**. |
 | Kan inte välja läraren som reviewer | Läraren har inte accepterat inbjudan än. Påminn läraren. |
 | Du har fått en pull request **Uppdatering från läraren** | Merga den på GitHub. I GitHub Desktop: **Fetch** och **Pull** på `main`. Arbetar du i en gren: välj den och klicka **Branch → Update from main**, sedan **Push origin**. |
+| En gren `origin/mall-…` syns i GitHub Desktop | Den kommer från lärarens uppdatering. Ignorera den. Den försvinner efter **Fetch origin** när läraren har städat bort den. |
 | Fel i något du redan lämnat in | Välj samma gren under **Current branch**, rätta, commit och push. Din pull request uppdateras av sig själv. |
 
 ## Terminalen, pytest och WSL

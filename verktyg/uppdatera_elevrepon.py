@@ -14,6 +14,9 @@ collaborator, alltså alla elever vars inbjudan du har accepterat. Kräver att
 gh är inloggat med lärarkontot.
 
 Elevens egna filer (uppgifter, projekt, README) rörs aldrig.
+
+Skriptet städar också: grenar som det har skapat tidigare (mall-…) och vars
+pull request redan är mergad tas bort från GitHub. Elevens egna grenar rörs inte.
 """
 
 import argparse
@@ -56,6 +59,22 @@ def kopiera_mallens_filer(mall_dir, elev_dir):
         elif kalla.exists():
             mal.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(kalla, mal)
+
+
+def stada(repo, skicka):
+    """Tar bort skriptets egna grenar (mall-…) vars pull request redan är mergad."""
+    grenar = kor("gh", "api", "--paginate", f"repos/{repo}/branches", "--jq", ".[].name").splitlines()
+    borttagna = []
+    for gren in (g for g in grenar if g.startswith("mall-")):
+        mergad = kor("gh", "pr", "list", "--repo", repo, "--head", gren, "--state", "merged",
+                     "--json", "number", "--jq", "length")
+        if mergad != "0":
+            if skicka:
+                kor("gh", "api", "-X", "DELETE", f"repos/{repo}/git/refs/heads/{gren}")
+            borttagna.append(gren)
+    if not borttagna:
+        return ""
+    return ("tog bort " if skicka else "skulle ta bort ") + "mergade grenar: " + ", ".join(borttagna)
 
 
 def uppdatera(repo, mall_dir, gren, skicka, tmp):
@@ -111,6 +130,9 @@ def main():
         for repo in repon:
             try:
                 print(f"  {repo}: {uppdatera(repo, mall_dir, gren, args.skicka, tmp)}")
+                stadning = stada(repo, args.skicka)
+                if stadning:
+                    print(f"      {stadning}")
             except RuntimeError as e:
                 fel += 1
                 print(f"  {repo}: FEL\n      {e}")
