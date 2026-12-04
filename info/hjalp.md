@@ -22,7 +22,6 @@
 | Du ser inte dina filer i VS Code | Öppna rätt mapp: i GitHub Desktop, **Repository → Open in Visual Studio Code**. |
 | Fel gren | Uppgifterna gör du i `main`, projektet i `projectN`. Byt under **Current branch**. Ändringar du inte har committat kan Desktop flytta med eller spara undan. Välj det som verkar rimligt, eller fråga. |
 | Ingen knapp **Create Pull Request** | Gå till ditt repo på GitHub → **Pull requests → New pull request**, välj din gren i rutan **compare**. |
-| Kan inte välja läraren som reviewer | Läraren har inte accepterat inbjudan än. Påminn läraren. |
 | Du har fått en pull request **Uppdatering från läraren** | Merga den på GitHub. I GitHub Desktop: **Fetch** och **Pull** på `main`. Arbetar du i en projektgren: välj den och klicka **Branch → Update from main**, sedan **Push origin**. |
 | En gren `origin/mall-…` syns i GitHub Desktop | Den kommer från lärarens uppdatering. Ignorera den. Den försvinner efter **Fetch origin** när läraren har städat bort den. |
 | Fel i något du redan lämnat in | En uppgift: rätta i `main`, commit och push. Länken du lämnat in visar alltid din senaste version. Ett projekt: välj projektgrenen under **Current branch**, rätta, commit och push. Din pull request uppdateras av sig själv. |

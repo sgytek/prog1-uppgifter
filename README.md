@@ -121,16 +121,15 @@ Projektet gör du i en egen **gren** och lämnar in som en **pull request**, så
 
 **1. Skapa en gren** i GitHub Desktop
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
-- **Current branch → New branch** → `projectN` → **Create branch** → **Publish branch**.
-- En *gren* (branch) är en egen version av hela repot. Där kan du arbeta utan att ändra i `main`, huvudgrenen. *Publish* lägger upp den nya grenen på GitHub.
+- **Current branch → New branch** → `projectN` → **Create branch**.
+- En *gren* (branch) är en egen version av hela repot. Där kan du arbeta utan att ändra i `main`, huvudgrenen.
 
-**2. Arbeta i mappen `project/`.** Commit och push som vanligt. Nu står det **Commit to projectN**.
+**2. Arbeta i mappen `project/`.** Commit och push som vanligt. Nu står det **Commit to projectN**, och första gången heter push-knappen **Publish branch**: den lägger upp grenen på GitHub.
 - Vill du göra en uppgift samtidigt: byt till `main` under **Current branch**, och tillbaka till `projectN` när du ska jobba med projektet. Committa innan du byter.
 
 **3. Lämna in**
-- GitHub Desktop: **Create Pull Request**. Titel: `Projekt N` → **Create pull request**.
+- GitHub Desktop: **Create Pull Request** → **Create pull request** i webbläsaren.
   - En *pull request* är en begäran om att föra in din grens ändringar i `main`. Där kan läraren läsa koden, kommentera enskilda rader och godkänna. Programmerare granskar varandras kod på samma sätt i arbetslivet.
-- **Reviewers** → `mg-edu`.
 - Lämna in länken till din pull request i Classroom.
 
 **4. Feedback.** Du får ett mejl när läraren har svarat.

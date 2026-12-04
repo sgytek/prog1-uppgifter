@@ -56,7 +56,7 @@ Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat 
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
 - [ ] Kopiera länken till mappen `lecture0` på GitHub och kontrollera att `mg-edu` kan öppna den.
-- [ ] [Projektsteg](../README.md#så-gör-du-ett-projektsteg): skapa grenen `project1`, lägg något i `project/`, öppna en pull request och begär granskning av `mg-edu`.
+- [ ] [Projektsteg](../README.md#så-gör-du-ett-projektsteg): skapa grenen `project1`, lägg något i `project/`, öppna en pull request och kontrollera att `mg-edu` blir granskare automatiskt.
 - [ ] Som `mg-edu`: granska, kommentera och godkänn (se Rättning nedan). Merga som testkontot.
 
 ### 3. Google Classroom
@@ -112,7 +112,7 @@ Vill du kommentera en enskild rad går det också: öppna filen, klicka på radn
 
 ### Projekt
 
-**Alla pull requests som väntar på dig:** [github.com/pulls/review-requested](https://github.com/pulls/review-requested). Spara den som bokmärke.
+**Alla pull requests som väntar på dig:** [github.com/pulls/review-requested](https://github.com/pulls/review-requested). Spara den som bokmärke. Du blir granskare automatiskt genom filen `.github/CODEOWNERS` i mallen, så eleverna behöver inte välja dig. Det kräver GitHub Pro, som verifierade elever har via GitHub Education. Saknas en pull request i listan: kontrollera att eleven är verifierad och att du har accepterat inbjudan.
 
 För varje pull request:
 
@@ -180,7 +180,7 @@ Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull r
 | Eleven hittar inte `prog1` i GitHub Desktop, eller push nekas | Desktop är inloggat med fel GitHub-konto. **File → Options → Accounts**: logga ut och in med kontot som äger repot. |
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
 | Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna för djupt. Uppgiftsmappen ska ligga i en föreläsningsmapp, t.ex. `lecture0/hello`, och heta exakt som uppgiften. |
-| Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |
+| Du blir inte granskare automatiskt | Du har inte accepterat elevens inbjudan, eleven saknar GitHub Pro (inte verifierad i GitHub Education), eller repot saknar `.github/CODEOWNERS` (kör uppdateringsskriptet). |
 | Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns i elevens commit-historik (**History** för filen på GitHub). Be eleven återställa filen. |
 | Eleven har ändrat eller tagit bort `check50.yml` | Inga körningar under **Actions**. Syns i filens historik på GitHub. Be eleven återställa filen. |
 | Du vill ändra själva workflow-filen | Ändra hellre `ci/kor_tester.py`, eftersom den hämtas från det här repot vid varje körning. Ändringar i `mall/` gäller bara repon som skapas efteråt, om du inte skickar ut dem (se ovan). |
