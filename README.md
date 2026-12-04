@@ -1,6 +1,6 @@
 # Programmering 1: Python
 
-**[Så jobbar du](#så-jobbar-du-i-kursen)** · **[Kom igång](#kom-igång)** · **[Så gör du en föreläsning](#så-gör-du-en-föreläsning)** · **[Del 1](#del-1-grunderna)** · **[Del 2](#del-2-felhantering-och-bibliotek)** · **[Del 3](#del-3-testning-filer-och-webbappen)** · **[Överkurs](#överkurs)** · **[Material](#material)** · **[Hjälp](info/hjalp.md)**
+**[Så jobbar du](#så-jobbar-du-i-kursen)** · **[Kom igång](#kom-igång)** · **[Så gör du en föreläsning](#så-gör-du-en-föreläsning)** · **[Projektsteg](#så-gör-du-ett-projektsteg)** · **[Del 1](#del-1-grunderna)** · **[Del 2](#del-2-felhantering-och-bibliotek)** · **[Del 3](#del-3-testning-filer-och-webbappen)** · **[Överkurs](#överkurs)** · **[Material](#material)** · **[Hjälp](info/hjalp.md)**
 
 Spara den här sidan som bokmärke. Här finns allt du behöver i kursen.
 
@@ -57,10 +57,11 @@ Görs en gång, före Del 1.
 
 Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer (0, 1, 2 …).
 
-**1. Skapa en gren** i GitHub Desktop
+Uppgifterna gör du direkt i huvudgrenen `main`. Du behöver inte skapa någon gren.
+
+**1. Hämta det senaste** i GitHub Desktop
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
-- **Current branch → New branch** → `lectureN` → **Create branch** → **Publish branch**.
-- En *gren* (branch) är en egen version av koden. Där kan du arbeta utan att ändra i `main`, huvudgrenen. *Fetch* och *Pull* hämtar det senaste från GitHub. *Publish* lägger upp den nya grenen där.
+- *Fetch* och *Pull* hämtar det senaste från GitHub, till exempel om du har jobbat på en annan dator eller om läraren har skickat en uppdatering.
 
 **2. Gå igenom föreläsningen och koda med.** Video eller anteckningar, välj det som fungerar bäst för dig. Länkarna finns under varje föreläsning nedan.
 - **Pausa** varje gång det kommer kod.
@@ -96,31 +97,50 @@ Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hi
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
-- Dela upp problem i delar, kör koden och verifiera att allt verkar rimligt. När du tror att din kod passerar testerna gör en commit i Github Desktop och en push för att se resultat.
+- Dela upp problem i delar, kör koden och verifiera att allt verkar rimligt. När du tror att din kod passerar testerna gör en commit i GitHub Desktop och en push för att se resultat.
 - Du kan göra hur många commits och pushes du vill för att korrigera fel i koden.
-- GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to lectureN** → **Push origin**.
+- GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to main** → **Push origin**.
   - En *commit* sparar en ögonblicksbild av koden med en kort beskrivning. Du kan alltid gå tillbaka till den. *Push* skickar dina commits till GitHub.
 - **Repository → View on GitHub** → fliken **Actions**. Efter ungefär en minut: ✅ eller ❌.
   - *GitHub Actions* låter GitHub köra program åt dig när något händer i repot. Här kör det testerna varje gång du pushar. Programmerare använder samma teknik för att testa all ny kod automatiskt (*continuous integration*, CI). Tekniken används också för att lägga ut ny kod på en server eller webbplats så fort den är klar (*continuous deployment*, CD).
 - ❌? Klicka på körningen och läs vad som är fel. Rätta och gör om.
 
-**5. Lämna in** när alla tester för uppgifter kopplade till föreläsningen är ✅ (eller när du har kört fast)
-- GitHub Desktop: **Create Pull Request**. Titel: `Föreläsning N` → **Create pull request**.
+**5. Lämna in** när alla tester för föreläsningens uppgifter är ✅ (eller när du har kört fast)
+- **Repository → View on GitHub** → klicka på mappen `lectureN` → kopiera adressen i webbläsaren.
+- Lämna in länken i Classroom.
+
+**6. Feedback** får du i Classroom. Ska du rätta något: rätta, commit och push igen. Länken visar alltid din senaste version, så du behöver inte lämna in en ny.
+
+Du behöver inte vänta på feedback. Börja på nästa föreläsning medan du väntar.
+
+## Så gör du ett projektsteg
+
+Varje del avslutas med ett steg i ditt eget projekt, enligt **Projekt** sist i delen. Där får Copilot skriva kod, och du redovisar genom att förklara koden och dina val. Se [Projektet](material/projekt.md).
+
+Projektet gör du i en egen **gren** och lämnar in som en **pull request**, så som programmerare arbetar. Byt `N` mot delens nummer (1, 2 eller 3).
+
+**1. Skapa en gren** i GitHub Desktop
+- **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
+- **Current branch → New branch** → `projectN` → **Create branch** → **Publish branch**.
+- En *gren* (branch) är en egen version av hela repot. Där kan du arbeta utan att ändra i `main`, huvudgrenen. *Publish* lägger upp den nya grenen på GitHub.
+
+**2. Arbeta i mappen `project/`.** Commit och push som vanligt. Nu står det **Commit to projectN**.
+- Vill du göra en uppgift samtidigt: byt till `main` under **Current branch**, och tillbaka till `projectN` när du ska jobba med projektet. Committa innan du byter.
+
+**3. Lämna in**
+- GitHub Desktop: **Create Pull Request**. Titel: `Projekt N` → **Create pull request**.
   - En *pull request* är en begäran om att föra in din grens ändringar i `main`. Där kan läraren läsa koden, kommentera enskilda rader och godkänna. Programmerare granskar varandras kod på samma sätt i arbetslivet.
 - **Reviewers** → `mg-edu`.
 - Lämna in länken till din pull request i Classroom.
 
-**6. Feedback.** Du får ett mejl när läraren har svarat.
+**4. Feedback.** Du får ett mejl när läraren har svarat.
 - **Changes requested:** rätta i samma gren, commit och push igen.
-- **Approved:** **Merge pull request → Confirm merge**. Klart! *Merge* för in grenens ändringar i `main`.
+- **Approved:** **Merge pull request → Confirm merge**. *Merge* för in grenens ändringar i `main`.
+- Byt sedan tillbaka till `main` i GitHub Desktop och klicka **Fetch origin** och **Pull origin**.
 
-Du behöver inte vänta på feedback. Börja på nästa föreläsning med en ny gren från `main` medan du väntar.
+## Prov
 
-## När en del är klar
-
-**Projekt.** Arbeta med ditt eget projekt, med hjälp av Copilot, enligt **Projekt** sist i delen. Du redovisar genom att förklara koden och dina val. Gör det i grenen `projectN` (N = delens nummer) och lämna in det som en pull request med titeln `Projekt N`, på samma sätt som en föreläsning. Se [Projektet](material/projekt.md).
-
-**Prov.** Varje del avslutas med ett skriftligt prov i en låst miljö. Läraren berättar när.
+Varje del avslutas med ett skriftligt prov i en låst miljö. Läraren berättar när.
 
 
 ---
@@ -133,7 +153,7 @@ Variabler, villkor och loopar: det som allt annat bygger på. Ta den tid du beh�
 
 ### Föreläsning 0: Variabler och funktioner
 
-Gren: `lecture0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
+Mapp: `lecture0/` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -208,7 +228,7 @@ Anropa `main()` sist i filen. Tips: strängar har metoden `.replace()`. Emojiern
 
 ### Föreläsning 1: Villkor
 
-Gren: `lecture1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
+Mapp: `lecture1/` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -280,7 +300,7 @@ Tänk extra på gränserna: vad ska exakt 50 ge?
 
 ### Föreläsning 2: Loopar
 
-Gren: `lecture2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
+Mapp: `lecture2/` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -316,7 +336,7 @@ Tips: gå igenom texten tecken för tecken med en `for`-loop och bygg upp en ny 
 
 ### Projekt 1
 
-Gren: `project1` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project1` · Med Copilot · [Så gör du](#så-gör-du-ett-projektsteg) · [Om projektet](material/projekt.md)
 
 **Helt fritt:** bygg vad du vill i Python, gärna något du är nyfiken på. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. Behöver du idéer: spel, generativ konst, diagram över din egen data, simuleringar och mycket mer finns i [Projekt 1: helt fritt](material/projekt.md#projekt-1-helt-fritt).
 
@@ -336,7 +356,7 @@ Program som tål felaktig inmatning, och kod som andra har skrivit. Här börjar
 
 ### Föreläsning 3: Felhantering
 
-Gren: `lecture3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
+Mapp: `lecture3/` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -383,7 +403,7 @@ Programmet ska inte krascha i något av fallen. Tips: `f"{number:.2f}"` ger två
 
 ### Föreläsning 4: Bibliotek
 
-Gren: `lecture4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
+Mapp: `lecture4/` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -444,7 +464,7 @@ Använd modulen `statistics`. Vad är skillnaden mellan medel och median? Varfö
 
 ### Projekt 2
 
-Gren: `project2` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project2` · Med Copilot · [Så gör du](#så-gör-du-ett-projektsteg) · [Om projektet](material/projekt.md)
 
 Bygg vidare på ditt projekt, eller börja på ett nytt. **Försök knäcka ditt program:** skriv konstiga saker, tomma svar, bokstäver där det ska vara tal. Lista det som kraschar i `project/README.md` och laga det. Använd ett bibliotek du inte använt förut. Kör projektet i **WSL** med en virtuell miljö.
 
@@ -462,7 +482,7 @@ Testa din egen kod och spara data i filer. Projektet blir en webbapp som körs p
 
 ### Föreläsning 5: Testa din kod
 
-Gren: `lecture5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
+Mapp: `lecture5/` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -504,7 +524,7 @@ GitHub kontrollerar både din funktion **och dina tester**: testerna ska upptäc
 
 ### Föreläsning 6: Filer
 
-Gren: `lecture6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
+Mapp: `lecture6/` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -560,7 +580,7 @@ Tips: `csv.DictReader`, och `sorted` med `key=` och `reverse=True`.
 
 ### Projekt 3
 
-Gren: `project3` · Med Copilot · [Så gör du](material/projekt.md)
+Gren: `project3` · Med Copilot · [Så gör du](#så-gör-du-ett-projektsteg) · [Om projektet](material/projekt.md)
 
 Gör projektet till en **webbapp**: ett API med FastAPI, med några tester, och en **webbsida** med Tailwind som använder API:et. Spara data i en fil så att den finns kvar. **Kör appen på din server** i WSL och testa tillgängligheten med Lighthouse.
 
@@ -578,7 +598,7 @@ För dig som vill och hinner, när grunden sitter. Det är meriterande för de h
 
 ### Föreläsning 7: Reguljära uttryck
 
-Gren: `lecture7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
+Mapp: `lecture7/` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -621,7 +641,7 @@ Lägg frågan under `if __name__ == "__main__":`.
 
 ### Föreläsning 8: Objektorienterad programmering
 
-Gren: `lecture8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
+Mapp: `lecture8/` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -658,7 +678,7 @@ account.withdraw(1000)  # ValueError
 
 ### Föreläsning 9: Mer Python
 
-Gren: `lecture9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
+Mapp: `lecture9/` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
 
 > [!IMPORTANT]
 > **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
@@ -690,7 +710,7 @@ Tips: en dictionary för att räkna, `string.punctuation`, och `sorted` med en `
 
 ### Projekt
 
-Med Copilot · [Så gör du](material/projekt.md)
+Med Copilot · [Så gör du](#så-gör-du-ett-projektsteg) · [Om projektet](material/projekt.md)
 
 Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget som du vill lära dig. Fortsätt i grenen för ditt senaste projektsteg, eller gör en ny.
 

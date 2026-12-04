@@ -18,8 +18,8 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 **Varje föreläsning:**
 
 1. **Föreläsning med kod-längs**, från CS50P. Video eller anteckningar, eleven väljer.
-2. **Uppgifter** som eleven skriver själv. Copilot Chat får användas för frågor, kodförslagen ska vara avstängda. De testas automatiskt med check50 vid push.
-3. **Pull request** i grenen `lectureN` (N = föreläsningens nummer), med feedback från läraren.
+2. **Uppgifter** som eleven skriver själv, i mappen `lectureN/` direkt i `main`. Copilot Chat får användas för frågor, kodförslagen ska vara avstängda. De testas automatiskt med check50 vid push.
+3. **Inlämning** av länken till mappen `lectureN/` i Classroom, med feedback där. Inga grenar för uppgifterna: det håller det enkelt, och grenar och pull requests övas i projekten.
 
 **Efter varje del:**
 

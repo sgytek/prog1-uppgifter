@@ -19,10 +19,10 @@ sgytek/prog1-mall (publikt mallrepo, "template")
   Anteckningarna hämtas med verktyg/hamta_anteckningar.py.
 
 ELEV/prog1 (ett privat repo per elev, du är collaborator)
-  Elevens kod. En gren och en pull request per föreläsning (lecture0, lecture1 …) och per projektsteg (project1, project2, project3).
+  Elevens kod. Uppgifterna görs direkt i main, i en mapp per föreläsning (lecture0/hello/hello.py …). Varje projektsteg görs i en egen gren (project1, project2, project3) med en pull request.
 ```
 
-**Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift i `tester/` här testas med check50. Resultatet syns som ✓ eller ✗ på commiten och i pull requesten, med en sammanfattning per uppgift.
+**Så här körs testerna:** när en elev pushar startar GitHub Actions i elevens repo. Den hämtar elevens kod och den **senaste** versionen av det här repot, och kör `ci/kor_tester.py`. Varje mapp i elevens repo med samma namn som en uppgift i `tester/` här, i en föreläsningsmapp (`lecture0/hello`) eller direkt i repot, testas med check50. Resultatet syns som ✓ eller ✗ på commiten (och i pull requesten för projekt), med en sammanfattning per uppgift.
 
 Du kan alltså lägga till och ändra uppgifter och tester här när som helst. Eleverna behöver aldrig ändra något i sina repon. Byt bara inte namn på uppgifter som eleverna redan har börjat på.
 
@@ -52,16 +52,17 @@ Kontrollera att [github.com/sgytek/prog1-mall](https://github.com/sgytek/prog1-m
 Gör detta **innan eleverna börjar**. Logga in med ett test-konto i en separat webbläsarprofil och följ elevinstruktionerna:
 
 - [ ] [Kom igång](../README.md#kom-igång): skapa repo från mallen, bjud in `mg-edu`, klona i GitHub Desktop. Har du flera konton i Desktop: välj testkontot i **Account** i klonrutan.
-- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): skapa och publicera grenen `lecture0`, lös `hello`, commit och push i Desktop.
+- [ ] [Föreläsning 0](../README.md#föreläsning-0-variabler-och-funktioner) enligt [Så gör du en föreläsning](../README.md#så-gör-du-en-föreläsning): lös `lecture0/hello`, commit och push till `main` i Desktop.
 - [ ] Fliken **Actions** i testrepot visar en körning med grön bock. Klicka på den och kontrollera sammanfattningen. Den första körningen visar också att versionerna av `actions/checkout` och `actions/setup-python` i workflow-filen fungerar.
 - [ ] Lägg in ett fel i koden och pusha. Körningen ska bli röd och visa vad som är fel.
-- [ ] Öppna en pull request och begär granskning av `mg-edu`.
+- [ ] Kopiera länken till mappen `lecture0` på GitHub och kontrollera att `mg-edu` kan öppna den.
+- [ ] [Projektsteg](../README.md#så-gör-du-ett-projektsteg): skapa grenen `project1`, lägg något i `project/`, öppna en pull request och begär granskning av `mg-edu`.
 - [ ] Som `mg-edu`: granska, kommentera och godkänn (se Rättning nedan). Merga som testkontot.
 
 ### 3. Google Classroom
 
 - **Välkomstinlägg "Kom igång":** klistra in texten nedan.
-- **En uppgift per föreläsning och en per projektsteg,** till exempel "Föreläsning 0" och "Projekt 1". Skriv: "Gör föreläsning 0: https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-funktioner. Lämna in länken till din pull request." Länken går direkt till rätt ställe i README. Gruppera gärna uppgifterna i Classroom under ett ämne per del (Del 1, Del 2, Del 3, Överkurs).
+- **En uppgift per föreläsning och en per projektsteg,** till exempel "Föreläsning 0" och "Projekt 1". Skriv: "Gör föreläsning 0: https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-funktioner. Lämna in länken till din mapp lecture0 på GitHub." För projekten: "Lämna in länken till din pull request." Länken går direkt till rätt ställe i README. Gruppera gärna uppgifterna i Classroom under ett ämne per del (Del 1, Del 2, Del 3, Överkurs).
 
   | Classroom-uppgift | Länk (efter `https://github.com/sgytek/prog1-uppgifter`) |
   |---|---|
@@ -98,6 +99,18 @@ Spara den sidan som bokmärke.
 - **Vanliga problem första lektionen:** fel GitHub-konto i GitHub Desktop, kod skriven utanför mappen `prog1`, och fel mappnamn. Lösningarna finns i [Hjälp](hjalp.md).
 
 ## Rättning och feedback
+
+### Föreläsningar
+
+Eleven lämnar in länken till sin föreläsningsmapp, till exempel `github.com/elev/prog1/tree/main/lecture0`, i Classroom.
+
+1. **Testerna:** överst i mappen syns senaste commiten med ✓ eller ✗. Klicka på symbolen och sedan **Details** för att se vilka tester som gick igenom.
+2. **Koden:** klicka dig in i uppgiftsmapparna och läs filerna.
+3. **Feedback:** skriv en privat kommentar i Classroom och sätt betyg eller markera som klar. Ska eleven rätta något, säg det i kommentaren. Länken visar alltid elevens senaste version, så du ser rättelsen när eleven har pushat.
+
+Vill du kommentera en enskild rad går det också: öppna filen, klicka på radnumret och välj **Copy permalink**, och klistra in länken i Classroom-kommentaren.
+
+### Projekt
 
 **Alla pull requests som väntar på dig:** [github.com/pulls/review-requested](https://github.com/pulls/review-requested). Spara den som bokmärke.
 
@@ -154,7 +167,7 @@ Ett elevrepo är en kopia av mallen från när det skapades. Ändrar du mallen (
    python3 verktyg/uppdatera_elevrepon.py --skicka
    ```
 
-Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `notes/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera grenen hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
+Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `notes/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera en projektgren hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
 
 Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull request redan är mergad, så att de inte blir liggande i elevernas GitHub Desktop.
 
@@ -168,6 +181,6 @@ Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull r
 | Ingen körning under **Actions** i elevens repo | Elevens repo: **Settings → Actions → General → Allow all actions**. Kontrollera också att filen `.github/workflows/check50.yml` finns, alltså att repot skapades från mallen. |
 | Körningen säger "Hittade inga uppgiftsmappar" | Eleven har fel mappnamn eller har lagt mapparna för djupt. Uppgiftsmappen ska ligga i en föreläsningsmapp, t.ex. `lecture0/hello`, och heta exakt som uppgiften. |
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |
-| Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
-| Eleven har ändrat eller tagit bort `check50.yml` | Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
+| Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns i elevens commit-historik (**History** för filen på GitHub). Be eleven återställa filen. |
+| Eleven har ändrat eller tagit bort `check50.yml` | Inga körningar under **Actions**. Syns i filens historik på GitHub. Be eleven återställa filen. |
 | Du vill ändra själva workflow-filen | Ändra hellre `ci/kor_tester.py`, eftersom den hämtas från det här repot vid varje körning. Ändringar i `mall/` gäller bara repon som skapas efteråt, om du inte skickar ut dem (se ovan). |

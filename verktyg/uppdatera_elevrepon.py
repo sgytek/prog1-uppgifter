@@ -106,7 +106,7 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
                   "1. Klicka **Merge pull request → Confirm merge** här nedanför.\n"
                   "2. I GitHub Desktop: välj `main` under **Current branch**, "
                   "klicka **Fetch origin** och sedan **Pull origin**.\n"
-                  "3. Arbetar du i en gren just nu, till exempel `lecture3`? Välj den under "
+                  "3. Arbetar du i en projektgren just nu, till exempel `project2`? Välj den under "
                   "**Current branch** och klicka på menyn **Branch → Update from main**. "
                   "Klicka sedan **Push origin**. Då får grenen också uppdateringen.\n\n"
                   "Nya grenar du skapar från `main` får uppdateringen automatiskt."),
