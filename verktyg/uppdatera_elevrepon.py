@@ -32,6 +32,8 @@ MALL = "sgytek/prog1-mall"
 REPONAMN = "prog1"
 # Sökvägar i mallen som läraren äger och som skrivs över i elevernas repon.
 MALLENS_FILER = [".github", "anteckningar"]
+# Startfiler som bara läggs till om eleven inte redan har dem. Eleven skriver i dem.
+STARTFILER = ["scratch.py"]
 
 
 def kor(*kommando, cwd=None, fanga=True):
@@ -51,6 +53,9 @@ def elevrepon():
 
 
 def kopiera_mallens_filer(mall_dir, elev_dir):
+    for sokvag in STARTFILER:
+        if (mall_dir / sokvag).exists() and not (elev_dir / sokvag).exists():
+            shutil.copy2(mall_dir / sokvag, elev_dir / sokvag)
     for sokvag in MALLENS_FILER:
         kalla, mal = mall_dir / sokvag, elev_dir / sokvag
         if kalla.is_dir():
@@ -82,14 +87,14 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
     kor("gh", "repo", "clone", repo, str(elev_dir), "--", "--quiet", "--depth", "1")
     standardgren = kor("git", "branch", "--show-current", cwd=elev_dir)
     kopiera_mallens_filer(mall_dir, elev_dir)
-    andringar = kor("git", "status", "--porcelain", "--", *MALLENS_FILER, cwd=elev_dir)
+    andringar = kor("git", "status", "--porcelain", "--", *MALLENS_FILER, *STARTFILER, cwd=elev_dir)
     if not andringar:
         return "redan uppdaterat"
     if not skicka:
         return "skulle få en pull request:\n      " + andringar.replace("\n", "\n      ")
 
     kor("git", "switch", "--quiet", "-c", gren, cwd=elev_dir)
-    kor("git", "add", "--", *MALLENS_FILER, cwd=elev_dir)
+    kor("git", "add", "--", *MALLENS_FILER, *STARTFILER, cwd=elev_dir)
     kor("git", "commit", "--quiet", "-m", "Uppdatering från läraren", cwd=elev_dir)
     kor("git", "push", "--quiet", "-u", "origin", gren, cwd=elev_dir)
     url = kor("gh", "pr", "create", "--repo", repo, "--base", standardgren, "--head", gren,
@@ -120,7 +125,7 @@ def main():
         sys.exit("Hittade inga elevrepon. Har du accepterat elevernas inbjudningar?")
     gren = "mall-" + datetime.datetime.now().strftime("%Y%m%d-%H%M")
     print(("Skickar till" if args.skicka else "Provkörning (lägg till --skicka för att skicka),")
-          + f" {len(repon)} repon. Filer från mallen: {', '.join(MALLENS_FILER)}\n")
+          + f" {len(repon)} repon. Filer från mallen: {', '.join(MALLENS_FILER + STARTFILER)}\n")
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)

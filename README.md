@@ -64,7 +64,7 @@ Alla föreläsningar görs på samma sätt. Byt `N` mot föreläsningens nummer 
 
 **2. Gå igenom föreläsningen och koda med.** Video eller anteckningar, välj det som fungerar bäst för dig. Länkarna finns under varje föreläsning nedan.
 - **Pausa** varje gång det kommer kod.
-- **Skriv samma kod själv** i VS Code, i en mapp eller fil för föreläsningen eller använd en fil som anteckningsblock (`scratch.py` eller `forelasningN`). Skriv koden själv och kör den.
+- **Skriv samma kod själv** i VS Code, i filen `scratch.py` i ditt repo (finns den inte: skapa den). Den är ditt anteckningsblock: skriv över koden eller fortsätt nedanför, som du vill. Den testas inte. Skriv koden själv, kopiera den inte.
 - **Kör koden!** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
 - **Ändra något** och kör igen. Vad händer?
 
@@ -118,7 +118,7 @@ Variabler, villkor och loopar: det som allt annat bygger på. Ta den tid du beh�
 Gren: `f0` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning0`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -160,7 +160,7 @@ Fundera: vad händer om du glömmer `int()`? Prova!
 Gren: `f1` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning1`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -232,7 +232,7 @@ Tänk extra på gränserna: vad ska exakt 50 ge?
 Gren: `f2` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning2`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -288,7 +288,7 @@ Program som tål felaktig inmatning, och kod som andra har skrivit. Här börjar
 Gren: `f3` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning3`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -335,7 +335,7 @@ Programmet ska inte krascha i något av fallen. Tips: `f"{tal:.2f}"` ger två de
 Gren: `f4` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning4`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -414,7 +414,7 @@ Testa din egen kod och spara data i filer. Projektet blir en webbapp som körs p
 Gren: `f5` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning5`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -456,7 +456,7 @@ GitHub kontrollerar både din funktion **och dina tester**: testerna ska upptäc
 Gren: `f6` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning6`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -530,7 +530,7 @@ För dig som vill och hinner, när grunden sitter. Det är meriterande för de h
 Gren: `f7` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning7`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -573,7 +573,7 @@ Lägg frågan under `if __name__ == "__main__":`.
 Gren: `f8` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning8`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
@@ -610,7 +610,7 @@ konto.ta_ut(1000)     # ValueError
 Gren: `f9` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
 
 > [!IMPORTANT]
-> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i mappen `forelasning9`, kör den och se att den fungerar.
+> **Koda med!** Titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
 
 #### Begrepp
 
