@@ -32,7 +32,7 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 
 | Del | CS50P | Föreläsning och uppgifter | Status |
 |---|---|---|---|
-| **1: Grunderna** | 0 | Variabler och funktioner: `hello`, `addition` | Klar |
+| **1: Grunderna** | 0 | Variabler och funktioner: `hello`, `addition`, `einstein`, `faces` (de två sista efter CS50P) | Klar |
 | | 1 | Villkor: `even`, `largest`, `yes_no`, `grade` | Klar |
 | | 2 | Loopar: `robber` | Klar, men bara en uppgift |
 | **2: Felhantering och bibliotek** | 3 | Felhantering: `age`, `divide` | Klar |

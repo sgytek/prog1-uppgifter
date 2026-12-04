@@ -155,6 +155,39 @@ Andra talet: 3
 
 Fundera: vad händer om du glömmer `int()`? Prova!
 
+##### einstein
+
+*Efter CS50P:s [Einstein](https://cs50.harvard.edu/python/psets/0/einstein/).*
+
+Einsteins formel E = mc² säger hur mycket energi (E, i joule) som finns i en massa (m, i kilogram). c är ljusets hastighet, ungefär 300000000 meter per sekund.
+
+Skriv `einstein/einstein.py` som läser in en massa i kilogram (ett heltal) och skriver ut energin i joule som ett heltal.
+
+```
+Massa (kg): 1
+90000000000000000
+```
+
+Tips: `**` betyder "upphöjt till". Vad blir `3 ** 2`? Fundera: vad händer om du använder `float()` i stället för `int()`?
+
+##### faces
+
+*Efter CS50P:s [Making Faces](https://cs50.harvard.edu/python/psets/0/faces/).*
+
+Skriv `faces/faces.py` som läser in en rad text och skriver ut den med `:)` ersatt av 🙂 och `:(` ersatt av 🙁. Allt annat ska vara som förut.
+
+```
+Text: Hej :) Hej då :(
+Hej 🙂 Hej då 🙁
+```
+
+Dela upp koden i två **funktioner**, som i föreläsningen:
+
+- `convert(text)` tar emot texten och **returnerar** den med ansiktena utbytta.
+- `main()` frågar efter texten, anropar `convert` och skriver ut resultatet.
+
+Anropa `main()` sist i filen. Tips: strängar har metoden `.replace()`. Emojierna kan du kopiera härifrån.
+
 ---
 
 ### Föreläsning 1: Villkor
@@ -649,4 +682,4 @@ Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg 
 
 [Hjälp och vanliga problem](info/hjalp.md) · [För lärare](info/larare.md) · [Kursplan](info/kursplan.md)
 
-Föreläsningar och Notes: [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard University), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Uppgifterna är egna.
+Föreläsningar och Notes: [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) (Harvard University), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Uppgifterna är egna, utom de som är märkta *Efter CS50P*: de är översatta och bearbetade från kursens problem sets under samma licens.

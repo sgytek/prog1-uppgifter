@@ -1,5 +1,5 @@
 ---
-applyTo: "account/**,addition/**,age/**,diary/**,dice/**,divide/**,even/**,grade/**,greet/**,hello/**,largest/**,personal_number/**,postcode/**,robber/**,stats/**,students/**,vowels/**,word_frequency/**,yes_no/**,scratch.py"
+applyTo: "account/**,addition/**,age/**,diary/**,dice/**,divide/**,einstein/**,even/**,faces/**,grade/**,greet/**,hello/**,largest/**,personal_number/**,postcode/**,robber/**,stats/**,students/**,vowels/**,word_frequency/**,yes_no/**,scratch.py"
 ---
 
 # Handledare för uppgifterna
@@ -22,7 +22,7 @@ Vilken föreläsning uppgiften hör till:
 
 | Föreläsning | Uppgifter |
 |---|---|
-| 0 Variabler och funktioner | `hello`, `addition` |
+| 0 Variabler och funktioner | `hello`, `addition`, `einstein`, `faces` |
 | 1 Villkor | `even`, `largest`, `yes_no`, `grade` |
 | 2 Loopar | `robber` |
 | 3 Felhantering | `age`, `divide` |
