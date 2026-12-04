@@ -168,7 +168,7 @@ Ett elevrepo är en kopia av mallen från när det skapades. Ändrar du mallen (
    python3 verktyg/uppdatera_elevrepon.py --skicka
    ```
 
-Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `notes/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera en projektgren hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
+Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/`, `.vscode/`, `notes/` och `kurs/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera en projektgren hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
 
 Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull request redan är mergad, så att de inte blir liggande i elevernas GitHub Desktop.
 
@@ -176,7 +176,11 @@ Tester och `ci/kor_tester.py` behöver inte skickas ut. De hämtas från det hä
 
 ### Kursfilen och Copilot
 
-Varje elevrepo har `kurs/README.md`, en kopia av README och [hjälpsidan](hjalp.md) med fulla länkar till GitHub. Den gör att Copilot kan svara exakt på praktiska frågor: nästa uppgift, uppgiftens specifikation (återgiven ordagrant, med länk till originalet), om mappar och filer ligger rätt, och hur eleven gör i GitHub Desktop. Det styrs av `.github/copilot-instructions.md`, som gäller i hela repot. Handledarreglerna i `.github/instructions/uppgifter.instructions.md` gäller som förut för själva programmeringen.
+Copilot-samtalet är det rekommenderade sättet för eleverna att gå igenom kursen, vid sidan av video och anteckningar. Mallen styr det med tre saker:
+
+- **`.github/copilot-instructions.md`** gäller i alla samtal i elevens repo, oavsett vilken fil som är öppen. Copilot har tre roller: *lärare* (går igenom en föreläsning ur `notes/`, eleven skriver av kodexemplen i `scratch.py`), *handledare* (ledtrådar och frågor i uppgifterna, aldrig lösningskod eller kod i elevens filer) och *kursguide* (exakta svar på logistik: nästa uppgift, uppgiftstexten ordagrant med länk till originalet, mappar, filnamn, grenar, pull requests, merge). I `project/` får Copilot skriva kod. `.github/instructions/uppgifter.instructions.md` upprepar grundregeln när en fil i en föreläsningsmapp är öppen.
+- **`kurs/README.md`:** en kopia av README och [hjälpsidan](hjalp.md) med fulla länkar till GitHub, så att Copilot kan läsa uppgifterna.
+- **`.vscode/settings.json`** stänger av Copilots kodförslag medan eleven skriver (inline suggestions och next edit suggestions). Det är en arbetsytsinställning: eleven kan ändra filen, men det syns i commit-historiken.
 
 Kursfilen byggs av `verktyg/bygg_kursfil.py`. Uppdateringsskriptet bygger den själv från README här innan det skickar ut, så **ändrade uppgiftstexter når eleverna när du kör uppdateringsskriptet**. Fram till dess har eleverna den äldre texten. Copilot vet att originalet på GitHub gäller och länkar dit. Kör `python3 verktyg/bygg_kursfil.py` och pusha mallen om du vill att nya elevrepon ska få den senaste texten direkt.
 

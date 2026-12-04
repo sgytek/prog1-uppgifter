@@ -8,7 +8,7 @@ Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa o
 
 ## Var projektet ligger
 
-I mappen `project/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `project1`, `project2` och `project3`. Lämna in steget som en pull request med titeln `Projekt N`. Steg för steg: [Så gör du ett projektsteg](../README.md#så-gör-du-ett-projektsteg).
+I mappen `project/` i ditt repo `prog1`, bredvid uppgifterna. Varje projektsteg görs i en egen gren från `main`: `project1`, `project2` och `project3`. Lämna in steget som en pull request. Steg för steg: [Så gör du ett projektsteg](../README.md#så-gör-du-ett-projektsteg).
 
 ```
 prog1/

@@ -1,6 +1,6 @@
 # Programmering 1: Python
 
-**[Så jobbar du](#så-jobbar-du-i-kursen)** · **[Kom igång](#kom-igång)** · **[Så gör du en föreläsning](#så-gör-du-en-föreläsning)** · **[Projektsteg](#så-gör-du-ett-projektsteg)** · **[Del 1](#del-1-grunderna)** · **[Del 2](#del-2-felhantering-och-bibliotek)** · **[Del 3](#del-3-testning-filer-och-webbappen)** · **[Överkurs](#överkurs)** · **[Material](#material)** · **[Hjälp](info/hjalp.md)**
+**[Så jobbar du](#så-jobbar-du-i-kursen)** · **[Prata med AIn](#så-pratar-du-med-ain)** · **[Kom igång](#kom-igång)** · **[Så gör du en föreläsning](#så-gör-du-en-föreläsning)** · **[Projektsteg](#så-gör-du-ett-projektsteg)** · **[Del 1](#del-1-grunderna)** · **[Del 2](#del-2-felhantering-och-bibliotek)** · **[Del 3](#del-3-testning-filer-och-webbappen)** · **[Överkurs](#överkurs)** · **[Material](#material)** · **[Hjälp](info/hjalp.md)**
 
 Spara den här sidan som bokmärke. Här finns allt du behöver i kursen.
 
@@ -18,10 +18,28 @@ Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar*
 | *[Överkurs](#överkurs)* | [7 Reguljära uttryck](#föreläsning-7-reguljära-uttryck) · [8 Objektorienterad programmering](#föreläsning-8-objektorienterad-programmering) · [9 Mer Python](#föreläsning-9-mer-python) | Valfritt |
 
 - **Jobba i din egen takt.** Att verkligen förstå är viktigare än att hinna långt. Det du lär dig i Del 1 bygger du på resten av kursen. Kör du fast: fråga hellre än att hoppa över.
-- **Välj hur du lär dig bäst.** Varje föreläsning finns som video och som text (anteckningarna). Gillar du att läsa går anteckningarna ofta snabbare. Lär du dig bäst av att se och höra, ta videon. Det viktiga är att du **följer med aktivt**: skriv koden själv, kör den och ändra i den. Du kan även fråga AIn i VS Code när du är inne i ditt repo hur mycket du vill. Den är inställd för att hjälpa dig förstå, inte lösa uppgiften åt dig. Den kan också svara på allt praktiskt: "Vad är min nästa uppgift?", "Visa uppgiften faces", "Ligger mina filer rätt?"
+- **Välj hur du lär dig bäst.** Varje föreläsning kan du gå igenom på tre sätt. Det viktiga är att du **följer med aktivt**: skriv koden själv, kör den och ändra i den.
+  - **Samtal med AI (rekommenderas):** öppna Copilot Chat i VS Code i ditt repo och prata med den. Den kan hela kursen: föreläsningarna, uppgifterna och hur du arbetar. Den förklarar, ställer frågor och visar dig vägen, men skriver aldrig koden åt dig. För de flesta är det enklaste sättet. [Så pratar du med AIn](#så-pratar-du-med-ain)
+  - **Video:** lär du dig bäst av att se och höra.
+  - **Anteckningar:** gillar du att läsa går det ofta snabbare.
 - **Del 1–3 är kursen.** Sikta på att hinna dem i lugn och jämn takt.
 - **Överkursen** är för dig som vill och hinner. Den är meriterande för de högre betygen, men först när grunden sitter.
-- **AI:** vi använder GitHub Copilot. Till föreläsningar och uppgifter får du **fråga** Copilot om allt, men du **skriver all kod själv**. I [projektet](material/projekt.md) får Copilot skriva kod, och där redovisar du genom att förklara koden och dina val. [Mer om AI i kursen](material/ai.md)
+- **AI:** vi använder GitHub Copilot. Till föreläsningar och uppgifter **pratar** du med Copilot i chatten om allt, men du **skriver all kod själv**. Kodförslagen medan du skriver är avstängda i ditt repo. I [projektet](material/projekt.md) får Copilot skriva kod, och där redovisar du genom att förklara koden och dina val. [Mer om AI i kursen](material/ai.md)
+
+### Så pratar du med AIn
+
+Öppna chatten i VS Code (**Ctrl + Alt + I**, eller chattikonen högst upp) när ditt repo är öppet. Skriv som du skulle fråga en lärare. Till exempel:
+
+| Du vill | Fråga |
+|---|---|
+| Veta var du är | "Vad är min nästa uppgift?" |
+| Gå igenom en föreläsning | "Lär mig föreläsning 1, ett steg i taget." |
+| Förstå en uppgift | "Visa uppgiften `faces`." · "Vad menas med att funktionen ska returnera?" |
+| Komma igång | "Hur kan jag börja lösa den här uppgiften?" |
+| Komma vidare | "Jag har kört fast, ge mig en ledtråd." · "Vad betyder det här felet?" (klistra in det) |
+| Fixa det praktiska | "Ligger mina filer rätt?" · "Hur skapar jag grenen för projekt 1?" · "Hur mergar jag min pull request?" |
+
+Om **programmeringen** får du förklaringar, frågor och ledtrådar, aldrig färdig kod: det är du som ska lära dig. Om det **praktiska** (mappar, filnamn, grenar, commit, push, pull request, merge) får du exakta svar, steg för steg. [Mer om AI i kursen](material/ai.md)
 
 ### Material
 
@@ -63,8 +81,8 @@ Uppgifterna gör du direkt i huvudgrenen `main`. Du behöver inte skapa någon g
 - **Current branch** → `main` → **Fetch origin** (och **Pull origin** om den visas).
 - *Fetch* och *Pull* hämtar det senaste från GitHub, till exempel om du har jobbat på en annan dator eller om läraren har skickat en uppdatering.
 
-**2. Gå igenom föreläsningen och koda med.** Video eller anteckningar, välj det som fungerar bäst för dig. Länkarna finns under varje föreläsning nedan.
-- **Pausa** varje gång det kommer kod.
+**2. Gå igenom föreläsningen och koda med.** Samtal med AI (rekommenderas), video eller anteckningar: välj det som fungerar bäst för dig. Skriv till exempel "Lär mig föreläsning 0" i chatten. Länkarna till video och anteckningar finns under varje föreläsning nedan.
+- **Pausa** varje gång det kommer kod. Med AIn: skriv koden den pratar om själv innan du går vidare.
 - **Skriv samma kod själv** i VS Code, i filen `scratch.py` i ditt repo (finns den inte: skapa den). Den är ditt anteckningsblock: skriv över koden eller fortsätt nedanför, som du vill. Den testas inte. Skriv koden själv, kopiera den inte.
 - **Kör koden!** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
 - **Ändra något** och kör igen. Vad händer?
