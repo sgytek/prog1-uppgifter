@@ -138,6 +138,27 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
 
 README är uppdelad i tre delar (`## Del 1: Grunderna` …) och Överkurs. Varje föreläsning är en `###`-rubrik med gren, video och anteckningar, följd av `#### Begrepp` och `#### Uppgifter`. Kopiera en befintlig föreläsning som mall. Varje del slutar med `### Projekt N` och `### Prov`. Uppdatera tabellen under **Så jobbar du i kursen** om du lägger till eller flyttar en föreläsning.
 
+## Uppdatera mallen och elevernas repon
+
+Ett elevrepo är en kopia av mallen från när det skapades. Ändrar du mallen (instruktionen till Copilot, anteckningarna eller workflow-filen) kommer ändringen inte till eleverna av sig själv.
+
+1. **Ändra i `mall/` här och pusha mallen**, eller ändra direkt i [sgytek/prog1-mall](https://github.com/sgytek/prog1-mall) på GitHub. Håll de två lika. Ändrar du på GitHub: kopiera tillbaka till `mall/`.
+2. **Provkör** och se vilka elevrepon som skulle få en ändring:
+   ```bash
+   python3 verktyg/uppdatera_elevrepon.py
+   ```
+3. **Skicka**, till alla eller till ett repo först:
+   ```bash
+   python3 verktyg/uppdatera_elevrepon.py --skicka MGArts/prog1
+   ```
+   ```bash
+   python3 verktyg/uppdatera_elevrepon.py --skicka
+   ```
+
+Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/` och `anteckningar/`) till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Grenar som eleven redan arbetar i får den inte förrän de skapas på nytt från `main`.
+
+Ändringar i uppgiftstexter, tester och `ci/kor_tester.py` behöver inte skickas ut. De hämtas från det här repot vid varje testkörning.
+
 ## Felsökning
 
 | Problem | Lösning |
@@ -148,4 +169,4 @@ README är uppdelad i tre delar (`## Del 1: Grunderna` …) och Överkurs. Varje
 | Du kan inte väljas som reviewer | Du har inte accepterat elevens inbjudan än. |
 | Eleven har ändrat eller tagit bort `uppgifter.instructions.md` | Copilot slutar vara handledare och kan skriva lösningar. Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
 | Eleven har ändrat eller tagit bort `check50.yml` | Syns under **Files changed** i pull requesten. Be eleven återställa filen. |
-| Du vill ändra själva workflow-filen | Ändra hellre `ci/kor_tester.py`, eftersom den hämtas från det här repot vid varje körning. Ändringar i `mall/` gäller bara repon som skapas efteråt. |
+| Du vill ändra själva workflow-filen | Ändra hellre `ci/kor_tester.py`, eftersom den hämtas från det här repot vid varje körning. Ändringar i `mall/` gäller bara repon som skapas efteråt, om du inte skickar ut dem (se ovan). |
