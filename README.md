@@ -78,6 +78,7 @@ Du lär dig programmera med händerna, inte genom att titta på någon annan. L�
 `<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
+- Kör programmet och se att output verkar rimlig, nä du tror att du kan klara testerna gör en commit i Github Desktop och en push för att se resultat.
 - GitHub Desktop: skriv vad du gjort i **Summary** → **Commit to fN** → **Push origin**.
   - En *commit* sparar en ögonblicksbild av koden med en kort beskrivning. Du kan alltid gå tillbaka till den. *Push* skickar dina commits till GitHub.
 - **Repository → View on GitHub** → fliken **Actions**. Efter ungefär en minut: ✅ eller ❌.
