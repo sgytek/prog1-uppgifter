@@ -44,6 +44,13 @@ Var är jag, och hur gör jag?
 - "Ligger mina filer rätt?"
 - "Hur skapar jag grenen för projekt 1?" · "Hur mergar jag min pull request?"
 
+Bygga vidare på en uppgift (valfritt, i till exempel `einstein_v2.py`):
+
+- "Hur kan jag göra mitt program snyggare? Finns det något paket som passar?"
+- "Hur installerar jag `rich`, och hur skriver man ut en tabell med det?"
+
+I en utbyggnad är Copilot mer konkret: den föreslår idéer och paket och visar hur de används. Koden skriver du fortfarande själv.
+
 Lära och förstå:
 
 - "Lär mig föreläsning 2, ett steg i taget."

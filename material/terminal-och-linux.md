@@ -54,6 +54,25 @@ pip install requests
 
 **På din Windows-dator** skriver du i stället `py -m pip install requests` i terminalen i VS Code. `-m` betyder "kör modulen": `py` startar Python, som kör sin egen `pip`. Då hamnar biblioteket i samma Python som kör dina program. Ett fristående `pip`-kommando kan höra till en annan Python, eller saknas.
 
+## Hitta paket
+
+Det finns hundratusentals Python-paket på **[PyPI](https://pypi.org)** (*Python Package Index*), där pip hämtar dem.
+
+1. **Sök** på [pypi.org](https://pypi.org), till exempel på `ascii art` eller `colors`. Eller fråga Copilot vilka paket som passar det du vill göra.
+2. **Läs paketets sida:** vad det gör, exempel på hur det används, och länken till dokumentationen.
+3. **Kolla att det går att lita på:** uppdateras det (datum för senaste version)? Används det av många (länken till GitHub, antal stjärnor)? Ett paket kör kod på din dator, så installera bara sådant du litar på. Stava rätt: det finns falska paket med nästan samma namn som kända paket.
+4. **Installera** i terminalen i VS Code: `py -m pip install pyfiglet`
+5. **Prova** i `scratch.py` med exemplen från paketets sida.
+
+Några som är roliga att börja med: `pyfiglet` (stora rubriker), `rich` (färger och tabeller), `cowsay`, `emoji`.
+
+| Kommando (Windows) | Gör |
+|---|---|
+| `py -m pip install paket` | installerar |
+| `py -m pip show paket` | visar version och om det är installerat |
+| `py -m pip list` | listar alla installerade paket |
+| `py -m pip uninstall paket` | avinstallerar |
+
 ## Virtuell miljö
 
 Olika projekt behöver olika bibliotek och versioner. En **virtuell miljö** (venv) är en egen mapp med bibliotek för ett enda projekt, så att projekten inte krockar. I kursen använder du en venv på **servern i WSL**, där ditt projekt körs. På din Windows-dator behövs ingen.
