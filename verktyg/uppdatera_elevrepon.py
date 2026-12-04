@@ -39,6 +39,8 @@ REPONAMN = "prog1"
 MALLENS_FILER = [".github", ".vscode", "notes", "kurs"]
 # Startfiler som bara läggs till om eleven inte redan har dem. Eleven skriver i dem.
 STARTFILER = ["scratch.py"]
+# Filer där mallens rader läggs till om de saknas. Elevens egna rader behålls.
+RADFILER = [".gitignore"]
 
 
 def kor(*kommando, cwd=None, fanga=True):
@@ -61,6 +63,14 @@ def kopiera_mallens_filer(mall_dir, elev_dir):
     for sokvag in STARTFILER:
         if (mall_dir / sokvag).exists() and not (elev_dir / sokvag).exists():
             shutil.copy2(mall_dir / sokvag, elev_dir / sokvag)
+    for sokvag in RADFILER:
+        kalla, mal = mall_dir / sokvag, elev_dir / sokvag
+        if not kalla.exists():
+            continue
+        befintliga = mal.read_text(encoding="utf-8").splitlines() if mal.exists() else []
+        saknas = [r for r in kalla.read_text(encoding="utf-8").splitlines() if r.strip() and r not in befintliga]
+        if saknas:
+            mal.write_text("\n".join(befintliga + saknas) + "\n", encoding="utf-8", newline="\n")
     for sokvag in MALLENS_FILER:
         kalla, mal = mall_dir / sokvag, elev_dir / sokvag
         if kalla.is_dir():
@@ -92,14 +102,14 @@ def uppdatera(repo, mall_dir, gren, skicka, tmp):
     kor("gh", "repo", "clone", repo, str(elev_dir), "--", "--quiet", "--depth", "1")
     standardgren = kor("git", "branch", "--show-current", cwd=elev_dir)
     kopiera_mallens_filer(mall_dir, elev_dir)
-    andringar = kor("git", "status", "--porcelain", "--", *MALLENS_FILER, *STARTFILER, cwd=elev_dir)
+    andringar = kor("git", "status", "--porcelain", "--", *MALLENS_FILER, *STARTFILER, *RADFILER, cwd=elev_dir)
     if not andringar:
         return "redan uppdaterat"
     if not skicka:
         return "skulle få en pull request:\n      " + andringar.replace("\n", "\n      ")
 
     kor("git", "switch", "--quiet", "-c", gren, cwd=elev_dir)
-    kor("git", "add", "--", *MALLENS_FILER, *STARTFILER, cwd=elev_dir)
+    kor("git", "add", "--", *MALLENS_FILER, *STARTFILER, *RADFILER, cwd=elev_dir)
     kor("git", "commit", "--quiet", "-m", "Uppdatering från läraren", cwd=elev_dir)
     kor("git", "push", "--quiet", "-u", "origin", gren, cwd=elev_dir)
     url = kor("gh", "pr", "create", "--repo", repo, "--base", standardgren, "--head", gren,
@@ -130,7 +140,7 @@ def main():
         sys.exit("Hittade inga elevrepon. Har du accepterat elevernas inbjudningar?")
     gren = "mall-" + datetime.datetime.now().strftime("%Y%m%d-%H%M")
     print(("Skickar till" if args.skicka else "Provkörning (lägg till --skicka för att skicka),")
-          + f" {len(repon)} repon. Filer från mallen: {', '.join(MALLENS_FILER + STARTFILER)}\n")
+          + f" {len(repon)} repon. Filer från mallen: {', '.join(MALLENS_FILER + STARTFILER + RADFILER)}\n")
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)

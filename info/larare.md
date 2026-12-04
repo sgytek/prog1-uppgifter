@@ -178,7 +178,7 @@ Ett elevrepo är en kopia av mallen från när det skapades. Ändrar du mallen (
    python3 verktyg/uppdatera_elevrepon.py --skicka
    ```
 
-Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/`, `.vscode/`, `notes/` och `kurs/`), plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera en projektgren hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
+Skriptet hittar själv alla repon som heter `prog1` där du är collaborator. Det kopierar bara mallens egna filer (`.github/`, `.vscode/`, `notes/` och `kurs/`), lägger till rader som saknas i elevens `.gitignore`, plus `scratch.py` om eleven inte redan har den, till en ny gren och öppnar en pull request med titeln **Uppdatering från läraren**. Elevens uppgifter, projekt och README rörs inte. Eleven mergar pull requesten, och nya grenar från `main` får sedan uppdateringen. Pull requesten säger också åt eleven att uppdatera en projektgren hen arbetar i just nu: **Branch → Update from main** i GitHub Desktop, och sedan **Push origin**. Det blir inga konflikter, eftersom uppdateringen bara rör mallens filer.
 
 Vid varje körning tar skriptet också bort sina gamla `mall-`grenar vars pull request redan är mergad, så att de inte blir liggande i elevernas GitHub Desktop.
 

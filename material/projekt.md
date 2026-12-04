@@ -64,6 +64,16 @@ Bygg vidare på ditt projekt, eller börja på ett nytt om det passar bättre.
 | **Del 3: Testning, filer och webbappen** | Gör projektet till en **webbapp**: ett API med FastAPI, med några tester, och en webbsida med Tailwind. Spara data i en fil så att den finns kvar. **Kör appen på din server** (nedan) och testa tillgängligheten med Lighthouse. | [Webben och API:er](webb-och-api.md), [Programmering och samhället](samhalle-och-etik.md) |
 | *Överkurs* | Valfritt: validera inmatning med regex, organisera koden i klasser, eller lägg till något eget du vill lära dig. | |
 
+## Bibliotek i projektet
+
+Använder projektet bibliotek som inte följer med Python, till exempel `fastapi`: skriv dem i `project/requirements.txt`, ett per rad. Installera dem på din dator i terminalen i VS Code:
+
+```
+py -m pip install -r project/requirements.txt
+```
+
+Servern installerar från samma fil (se nedan). Lägger du till ett bibliotek: skriv in det i filen, installera igen, commit och push.
+
 ## Din server: WSL
 
 Riktiga webbappar körs på en server, oftast en Linux-dator. Vi låtsas att WSL är den servern. Du utvecklar i Windows, pushar till GitHub, och servern hämtar koden därifrån. Precis så går det till i riktiga företag, fast med en dator i ett datacenter.

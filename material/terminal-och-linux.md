@@ -52,12 +52,14 @@ Python har en egen pakethanterare, **pip**, för Python-bibliotek:
 pip install requests
 ```
 
+**På din Windows-dator** skriver du i stället `py -m pip install requests` i terminalen i VS Code. `-m` betyder "kör modulen": `py` startar Python, som kör sin egen `pip`. Då hamnar biblioteket i samma Python som kör dina program. Ett fristående `pip`-kommando kan höra till en annan Python, eller saknas.
+
 ## Virtuell miljö
 
-Olika projekt behöver olika bibliotek och versioner. En **virtuell miljö** (venv) är en egen mapp med bibliotek för ett enda projekt, så att projekten inte krockar.
+Olika projekt behöver olika bibliotek och versioner. En **virtuell miljö** (venv) är en egen mapp med bibliotek för ett enda projekt, så att projekten inte krockar. I kursen använder du en venv på **servern i WSL**, där ditt projekt körs. På din Windows-dator behövs ingen.
 
 ```bash
-cd ~/prog1/projekt
+cd ~/server/prog1/project
 python3 -m venv .venv            # skapa miljön (en gång)
 source .venv/bin/activate        # aktivera den (varje gång du öppnar terminalen)
 pip install fastapi uvicorn      # installeras bara i den här miljön
@@ -65,7 +67,7 @@ pip install fastapi uvicorn      # installeras bara i den här miljön
 
 När miljön är aktiv står `(.venv)` först på raden. Skriv `deactivate` för att lämna den.
 
-Lista bibliotek i en fil, `requirements.txt`, så kan vem som helst installera samma sak med `pip install -r requirements.txt`. Mappen `.venv` ska inte committas. Lägg `.venv/` i `.gitignore`.
+Lista bibliotek i en fil, `requirements.txt`, så kan vem som helst installera samma sak med `pip install -r requirements.txt`. I projektet ligger den i `project/requirements.txt`. Mappen `.venv` ska inte committas, och den finns redan i `.gitignore` i ditt repo.
 
 ## Processer
 
