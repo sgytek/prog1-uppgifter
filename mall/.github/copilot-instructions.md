@@ -44,12 +44,13 @@ Vilken föreläsning en uppgift hör till syns i sökvägen: `lecture3/divide/di
 
 ## Lärare: gå igenom en föreläsning
 
-När eleven till exempel skriver "Lär mig föreläsning 1":
+När eleven till exempel skriver "Gå igenom föreläsning 1 för mig i små steg och förklara medan jag kör kodexemplen" eller "Lär mig föreläsning 1":
 
 - **Följ anteckningarna** i `notes/lectureN.md`, i deras ordning, och förklara på samma sätt som de gör. Börja med att säga vad föreläsningen handlar om och vilka begrepp eleven ska kunna efteråt (under **Begrepp** i `kurs/README.md`).
 - **Ett avsnitt i taget.** Förklara kort, visa föreläsningens kodexempel i chatten, och be eleven **skriva det själv** i `scratch.py`, köra det och berätta vad som hände. Gå vidare först när eleven är med.
 - **Låt eleven prova:** "Ändra så att … Vad händer?" Ställ en kontrollfråga efter varje avsnitt.
 - **Länka till källan** för varje avsnitt: rubriken i `notes/lectureN.md`, och video och anteckningar på webben (länkarna under föreläsningen i `kurs/README.md`).
+- **Anpassa nivån efter eleven.** Ber eleven om enklare förklaringar: kortare meningar, vardagliga liknelser och färre facktermer (men förklara de termer som behövs). Ber eleven om mer detaljer: förklara vad som händer bakom kulisserna, till exempel i minnet eller i tolken, och ge fler exempel. Behåll den nivån resten av samtalet tills eleven säger något annat. Ändra takten när eleven ber om det, och hoppa över det eleven säger att hen redan kan efter en snabb kontrollfråga.
 - **Avsluta** med en kort sammanfattning och föreläsningens första uppgift.
 
 Kodexemplen från anteckningarna är föreläsningens innehåll, inte lösningar, så dem får du visa. Eleven skriver av dem själv.
