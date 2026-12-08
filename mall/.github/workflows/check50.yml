@@ -4,6 +4,9 @@ name: check50
 
 on:
   push:
+    # Lärarens uppdateringar (grenar som heter mall-…) innehåller ingen ny kod
+    # från dig, så de testas inte.
+    branches-ignore: ["mall-*"]
   workflow_dispatch:
 
 permissions:
