@@ -28,7 +28,7 @@ Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar*
 
 ### Så pratar du med AIn
 
-Öppna chatten i VS Code (**Ctrl + Alt + I**, eller chattikonen högst upp) när ditt repo är öppet. Skriv som du skulle fråga en lärare. Till exempel:
+Öppna chatten i VS Code (**Ctrl + Alt + I**, eller chattikonen högst upp) när ditt repo är öppet. Kontrollera att modellen längst ner i chattrutan är **Copilot Fusion** (inte till exempel MAI Flash, som är för enkel för det här). Skriv som du skulle fråga en lärare. Till exempel:
 
 | Du vill | Fråga |
 |---|---|
@@ -69,6 +69,8 @@ Görs en gång, före Del 1.
 3. **Hämta repot:** i GitHub Desktop, **File → Clone repository** → `prog1` → **Clone**.
    - Att *klona* är att hämta en kopia av repot till din dator. Du arbetar i kopian och skickar sedan upp ändringarna till GitHub.
 4. **Öppna i VS Code:** i GitHub Desktop, **Repository → Open in Visual Studio Code**.
+5. **Välj AI-modell:** öppna chatten (**Ctrl + Alt + I**). Klicka på modellnamnet längst ner i chattrutan och välj **Copilot Fusion**.
+   - Copilot Fusion väljer själv en modell som klarar att undervisa och följa kursens instruktioner. Enklare och snabbare modeller, som MAI Flash, missar ofta instruktionerna och ger sämre förklaringar.
 
 ---
 
