@@ -40,7 +40,7 @@ Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar*
 | Du vill | Fråga |
 |---|---|
 | Veta var du är | "Vad är min nästa uppgift?" |
-| Gå igenom en föreläsning | "Gå igenom föreläsning 1 för mig i små steg och förklara medan jag kör kodexemplen." |
+| Gå igenom en föreläsning | "Föreläsning 1" · "Fortsätt" (AIn ser i `scratch.py` var du var) |
 | Anpassa förklaringen | "Förklara enklare." · "Ge mig mer detaljer." · "Ta det långsammare." · "Det här kan jag, gå vidare." |
 | Förstå en uppgift | "Visa uppgiften `faces`." · "Vad menas med att funktionen ska returnera?" |
 | Komma igång | "Hur kan jag börja lösa den här uppgiften?" |
@@ -91,9 +91,7 @@ Uppgifterna gör du direkt i huvudgrenen `main`. Du behöver inte skapa någon g
 
 **2. Gå igenom föreläsningen och koda med.** Samtal med AI (rekommenderas), video eller anteckningar: välj det som fungerar bäst för dig. Länkarna till video och anteckningar finns under varje föreläsning nedan.
 
-Med AI: öppna chatten (**Ctrl + Alt + I**) och skriv:
-
-> Gå igenom föreläsning N för mig i små steg och förklara medan jag kör kodexemplen.
+Med AI: öppna chatten (**Ctrl + Alt + I**) och skriv **"Föreläsning N"**. Nästa gång räcker det med **"Fortsätt"**. AIn går igenom föreläsningen i små steg och visar kodexemplen, som du skriver och kör i `scratch.py`. **Låt det senaste exemplet ligga kvar i `scratch.py`.** Det är så AIn vet var du är i föreläsningen när du kommer tillbaka.
 
 AIn anpassar sig efter dig. Säg till om du vill ha det på ett annat sätt, när som helst:
 - **"Förklara enklare"** eller **"Ge ett vardagligt exempel"** om det går för fort eller blir för krångligt.
@@ -101,7 +99,7 @@ AIn anpassar sig efter dig. Säg till om du vill ha det på ett annat sätt, nä
 - **"Ta det långsammare"** eller **"Det här kan jag, gå vidare"** för att ändra takten.
 
 - **Pausa** varje gång det kommer kod. Med AIn: skriv koden den pratar om själv innan du går vidare.
-- **Skriv samma kod själv** i VS Code, i filen `scratch.py` i ditt repo (finns den inte: skapa den). Den är ditt anteckningsblock: skriv över koden eller fortsätt nedanför, som du vill. Den testas inte. Skriv koden själv, kopiera den inte.
+- **Skriv samma kod själv** i VS Code, i filen `scratch.py` i ditt repo (finns den inte: skapa den). Den är ditt anteckningsblock: skriv över koden eller fortsätt nedanför, som du vill, men låt det senaste exemplet ligga kvar. Den testas inte. Skriv koden själv, kopiera den inte.
 - **Kör koden!** och se att den fungerar. Gör den inte det? Leta efter skillnaden.
 - **Ändra något** och kör igen. Vad händer?
 
@@ -196,7 +194,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-
 Mapp: `lecture0/` · 🎬 [Video: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/0/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 0 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 0"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -281,7 +279,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-1-villkor
 Mapp: `lecture1/` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/weeks/1/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/1/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 1 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 1"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -363,7 +361,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-2-loopar
 Mapp: `lecture2/` · 🎬 [Video: Loops](https://cs50.harvard.edu/python/weeks/2/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/2/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 2 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 2"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -425,7 +423,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-3-felhantering
 Mapp: `lecture3/` · 🎬 [Video: Exceptions](https://cs50.harvard.edu/python/weeks/3/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/3/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 3 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 3"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -478,7 +476,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-4-bibliotek
 Mapp: `lecture4/` · 🎬 [Video: Libraries](https://cs50.harvard.edu/python/weeks/4/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/4/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 4 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 4"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -567,7 +565,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-5-testa-din-kod
 Mapp: `lecture5/` · 🎬 [Video: Unit Tests](https://cs50.harvard.edu/python/weeks/5/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/5/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 5 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 5"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -613,7 +611,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-6-filer
 Mapp: `lecture6/` · 🎬 [Video: File I/O](https://cs50.harvard.edu/python/weeks/6/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/6/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 6 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 6"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -695,7 +693,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-7-reguljära-utt
 Mapp: `lecture7/` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/python/weeks/7/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/7/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 7 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 7"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -744,7 +742,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-8-objektorienter
 Mapp: `lecture8/` · 🎬 [Video: Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/8/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 8 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 8"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 
@@ -785,7 +783,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#föreläsning-9-mer-python
 Mapp: `lecture9/` · 🎬 [Video: Et Cetera](https://cs50.harvard.edu/python/weeks/9/) · 📄 [Anteckningar](https://cs50.harvard.edu/python/notes/9/)
 
 > [!IMPORTANT]
-> **Koda med!** Skriv i AI-chatten *"Gå igenom föreläsning 9 för mig i små steg och förklara medan jag kör kodexemplen"*, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar.
+> **Koda med!** Skriv *"Föreläsning 9"* i AI-chatten, titta på videon eller läs anteckningarna. Pausa vid varje kodexempel, skriv koden själv i `scratch.py`, kör den och se att den fungerar. Låt det senaste exemplet ligga kvar, så vet AIn var du är när du skriver *"Fortsätt"*.
 
 ##### Begrepp
 

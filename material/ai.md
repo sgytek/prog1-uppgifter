@@ -27,7 +27,7 @@ Allt fler programmerare arbetar med AI. Den skriver mycket av koden, men männis
 
 Ditt repo har instruktioner till Copilot i `.github/copilot-instructions.md`, en kopia av kursens instruktioner i `kurs/README.md` och anteckningarna till föreläsningarna i `notes/`. Därför kan Copilot hela kursen. Ändra inte filerna.
 
-- **Lärare:** "Gå igenom föreläsning 1 för mig i små steg och förklara medan jag kör kodexemplen." Copilot går igenom anteckningarna med dig, visar föreläsningens kodexempel och låter dig skriva dem själv i `scratch.py` och köra dem. Den länkar till video och anteckningar. Be om **enklare förklaringar** eller **mer detaljer** när du vill, så håller den den nivån.
+- **Lärare:** "Föreläsning 1", och nästa gång bara "Fortsätt". Copilot går igenom anteckningarna med dig, visar föreläsningens kodexempel och låter dig skriva dem själv i `scratch.py` och köra dem. Den länkar till video och anteckningar. Låt det senaste exemplet ligga kvar i `scratch.py`, så ser Copilot var du är när du fortsätter. Be om **enklare förklaringar** eller **mer detaljer** när du vill, så håller den den nivån.
 - **Handledare:** i uppgifterna ger Copilot förklaringar, frågor, ledtrådar och kodexempel i ett annat sammanhang, men aldrig lösningen eller rättade versioner av din kod. Fråga "Hur kan jag börja?" så hjälper den dig att förstå uppgiften och dela upp den i steg.
 - **Kursguide:** allt praktiskt får du **exakta** svar på: vilken uppgift som är nästa, vad en uppgift går ut på (texten visas i chatten, med länk till originalet), om dina mappar och filer heter rätt och ligger rätt, och hur du skapar en gren, gör en pull request eller mergar. I agentläget kan den också skapa mappen och den tomma filen till en uppgift, eller flytta en fil som ligger fel. Koden skriver du själv.
 
@@ -53,7 +53,7 @@ I en utbyggnad är Copilot mer konkret: den föreslår idéer och paket och visa
 
 Lära och förstå:
 
-- "Gå igenom föreläsning 2 för mig i små steg och förklara medan jag kör kodexemplen."
+- "Föreläsning 2" · "Fortsätt"
 - "Förklara enklare." · "Ge mig mer detaljer om vad som händer i datorn."
 - "Hur kan jag börja lösa den här uppgiften?"
 - "Vad betyder det här felmeddelandet?" (klistra in det)
