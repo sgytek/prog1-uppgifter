@@ -1,37 +1,52 @@
+import os
+import sys
+from pathlib import Path
+
 import check50
 
-# Frågar efter en rad text, lägger till den sist i filen diary.txt (en rad per
-# anteckning) och skriver sedan ut alla anteckningar numrerade: "1. <text>".
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from _terminal import Run  # noqa: E402
+
+# Asks for a line of text, appends it to the file diary.txt (one line per entry)
+# and then prints all entries numbered: "1. <text>".
+
+
+def read_diary():
+    with open("diary.txt", encoding="utf-8") as f:
+        return f.read()
 
 
 @check50.check()
-def finns():
+def exists():
     """diary.py finns"""
     check50.exists("diary.py")
 
 
-@check50.check(finns)
-def skapar_fil():
-    """första anteckningen skapar diary.txt"""
-    import os
+@check50.check(exists)
+def creates_file():
+    """första anteckningen, First day, skapar diary.txt och skrivs ut som "1. First day\""""
     if os.path.exists("diary.txt"):
         os.remove("diary.txt")
-    check50.run("python3 diary.py").stdin("Första dagen", prompt=False) \
-        .stdout("1. Första dagen", regex=False).exit(0)
-    check50.exists("diary.txt")
-    with open("diary.txt", encoding="utf-8") as f:
-        innehall = f.read()
-    if innehall.strip() != "Första dagen":
-        raise check50.Mismatch("Första dagen\n", innehall)
+    Run("python3 diary.py", ["First day"]) \
+        .expect_output("1. First day", "1. First day", regex=False).expect_exit(0)
+    if not os.path.exists("diary.txt"):
+        raise check50.Failure("programmet skapade inte filen diary.txt",
+                              help='Öppna filen med open("diary.txt", "a"), så skapas den om den inte finns.')
+    content = read_diary()
+    if content.strip() != "First day":
+        raise check50.Mismatch("First day\n", content,
+                               help="Så här ska diary.txt se ut efter den första anteckningen.")
 
 
-@check50.check(skapar_fil)
-def lagger_till():
-    """andra anteckningen läggs till sist och båda skrivs ut"""
-    check50.run("python3 diary.py").stdin("Andra dagen", prompt=False) \
-        .stdout("1. Första dagen", regex=False) \
-        .stdout("2. Andra dagen", regex=False).exit(0)
-    with open("diary.txt", encoding="utf-8") as f:
-        rader = f.read().splitlines()
-    if rader != ["Första dagen", "Andra dagen"]:
-        raise check50.Mismatch("Första dagen\nAndra dagen\n", "\n".join(rader) + "\n")
+@check50.check(creates_file)
+def appends():
+    """andra anteckningen, Second day, läggs till sist och båda skrivs ut numrerade"""
+    expected = "1. First day\n2. Second day"
+    Run("python3 diary.py", ["Second day"]) \
+        .expect_output(expected, expected, regex=False,
+                       help='Öppnar du filen med "w" skrivs den över. Med "a" läggs texten till sist.') \
+        .expect_exit(0)
+    lines = read_diary().splitlines()
+    if lines != ["First day", "Second day"]:
+        raise check50.Mismatch("First day\nSecond day\n", "\n".join(lines) + "\n",
+                               help="Så här ska diary.txt se ut efter två anteckningar, en per rad.")

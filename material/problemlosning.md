@@ -13,27 +13,27 @@ Bra programmerare tänker ut algoritmen *innan* de skriver kod.
 **Pseudokod** är en algoritm skriven med vanliga ord, nästan som kod men utan att bry sig om exakt syntax. Exempel för uppgiften `largest`:
 
 ```
-läs in tal a
-läs in tal b
-om a är större än b
-    skriv a
-annars om b är större än a
-    skriv b
-annars
-    skriv "Lika"
+read number a
+read number b
+if a is greater than b
+    print a
+otherwise, if b is greater than a
+    print b
+otherwise
+    print "Equal"
 ```
 
 Nu är det lätt att skriva Python:
 
 ```python
-a = int(input("Första talet: "))
-b = int(input("Andra talet: "))
+a = int(input("First number: "))
+b = int(input("Second number: "))
 if a > b:
     print(a)
 elif b > a:
     print(b)
 else:
-    print("Lika")
+    print("Equal")
 ```
 
 **Tips:** skriv pseudokoden som kommentarer i filen först, och fyll sedan i koden under varje kommentar.
@@ -44,13 +44,13 @@ Ett **flödesschema** visar samma sak som en bild. Rutor är steg, romber är fr
 
 ```mermaid
 flowchart TD
-    A([Start]) --> B[/Läs in a och b/]
+    A([Start]) --> B[/Read a and b/]
     B --> C{a > b?}
-    C -- ja --> D[/Skriv a/]
-    C -- nej --> E{b > a?}
-    E -- ja --> F[/Skriv b/]
-    E -- nej --> G[/Skriv Lika/]
-    D --> H([Slut])
+    C -- yes --> D[/Print a/]
+    C -- no --> E{b > a?}
+    E -- yes --> F[/Print b/]
+    E -- no --> G[/Print Equal/]
+    D --> H([End])
     F --> H
     G --> H
 ```

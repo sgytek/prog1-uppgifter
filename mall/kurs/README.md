@@ -127,13 +127,13 @@ prog1/
 - **I VS Code:** högerklicka i fillistan till vänster → **New Folder…** → `lecture0` (bara första gången i en föreläsning). Högerklicka på `lecture0` → **New Folder…** → `hello`. Högerklicka sedan på `hello` → **New File…** → `hello.py`.
 - **Eller i terminalen** (**Terminal → New Terminal**): `mkdir -p lecture0/hello`, sedan `code lecture0/hello/hello.py`. `-p` skapar båda mapparna på en gång.
 
-Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py programnamn.py`.
+Namnen på mappar och filer måste stämma exakt, med små bokstäver, annars hittar testerna inte din kod. Kör programmet med ▶ uppe till höger i VS Code. Eller i terminalen `py hello.py`.
 
 > [!TIP]
 > **Valfritt: vill du göra mer?** Uppgiftens fil ska skriva ut exakt det uppgiften visar, inget mer. Vill du bygga ut programmet (en rubrik, färger, fler frågor): kopiera filen till till exempel `einstein_v2.py` i samma mapp och bygg vidare där. Den testas inte, men läraren ser den. Fråga AIn om idéer och användbara paket. [Så hittar och installerar du paket](https://github.com/sgytek/prog1-uppgifter/blob/main/material/terminal-och-linux.md#hitta-paket)
 
-**Skriv koden på engelska.** Kursen är på svenska, men koden skriver programmerare nästan alltid på engelska: namn på mappar, filer, variabler och funktioner, och kommentarer. Till exempel `name`, `total`, `get_number()`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Därför heter uppgifterna också `hello`, `robber()` och så vidare. Det som programmet skriver ut till användaren är däremot på svenska. Namn som en uppgift kräver skriver du exakt som det står, annars hittar testerna dem inte.
-`<namn>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
+**Skriv koden på engelska.** Kursen är på svenska, men koden skriver programmerare nästan alltid på engelska: namn på mappar, filer, variabler och funktioner, kommentarer, och det programmet frågar och skriver ut. Till exempel `name`, `total`, `get_number()` och `print("Hello, Ada!")`. Det gör din kod lätt att läsa för alla, och det är så koden ser ut i föreläsningarna. Därför är uppgifterna också på engelska: de heter `hello`, `robber()` och så vidare, och programmen skriver ut till exempel `Hello, Ada!`. Namn och utskrifter som en uppgift kräver skriver du exakt som det står, annars hittar testerna dem inte.
+`<name>` i en uppgift betyder: här ska det stå något som ändras, till exempel det användaren skrev in. Skriv inte ut `<` och `>`.
 
 **4. Spara och testa**, varje gång något fungerar
 - Dela upp problem i delar, kör koden och verifiera att allt verkar rimligt. När du tror att din kod passerar testerna gör en commit i GitHub Desktop och en push för att se resultat.
@@ -215,11 +215,11 @@ Webben: https://github.com/sgytek/prog1-uppgifter#hello
 Skriv `lecture0/hello/hello.py` som frågar efter ett namn och hälsar.
 
 ```
-Vad heter du? Ada
-Hej, Ada!
+What's your name? Ada
+Hello, Ada!
 ```
 
-Programmet ska skriva ut exakt `Hej, <namn>!`, med mellanslag efter kommatecknet och utropstecken sist. Frågan får se ut hur du vill.
+Programmet ska skriva ut exakt `Hello, <name>!`, med mellanslag efter kommatecknet och utropstecken sist. Frågan får se ut hur du vill.
 
 ###### addition
 
@@ -228,8 +228,8 @@ Webben: https://github.com/sgytek/prog1-uppgifter#addition
 Skriv `lecture0/addition/addition.py` som läser in två heltal (ett per rad) och skriver ut summan.
 
 ```
-Första talet: 2
-Andra talet: 3
+First number: 2
+Second number: 3
 5
 ```
 
@@ -246,7 +246,7 @@ Einsteins formel E = mc² säger hur mycket energi (E, i joule) som finns i en m
 Skriv `lecture0/einstein/einstein.py` som läser in en massa i kilogram (ett heltal) och skriver ut energin i joule som ett heltal.
 
 ```
-Massa (kg): 1
+Mass (kg): 1
 90000000000000000
 ```
 
@@ -261,8 +261,8 @@ Webben: https://github.com/sgytek/prog1-uppgifter#faces
 Skriv `lecture0/faces/faces.py` som läser in en rad text och skriver ut den med `:)` ersatt av 🙂 och `:(` ersatt av 🙁. Allt annat ska vara som förut.
 
 ```
-Text: Hej :) Hej då :(
-Hej 🙂 Hej då 🙁
+Text: Hello :) Goodbye :(
+Hello 🙂 Goodbye 🙁
 ```
 
 Dela upp koden i två **funktioner**, som i föreläsningen:
@@ -296,11 +296,11 @@ Mapp: `lecture1/` · 🎬 [Video: Conditionals](https://cs50.harvard.edu/python/
 
 Webben: https://github.com/sgytek/prog1-uppgifter#even
 
-Skriv `lecture1/even/even.py` som läser in ett heltal och skriver ut `jämnt` eller `udda`.
+Skriv `lecture1/even/even.py` som läser in ett heltal och skriver ut `even` (jämnt) eller `odd` (udda).
 
 ```
-Skriv ett tal: 7
-udda
+Number: 7
+odd
 ```
 
 Tips: `%` ger resten vid division. Vad blir `12 % 2`? Och `7 % 2`? Fundera: är 0 jämnt?
@@ -309,11 +309,11 @@ Tips: `%` ger resten vid division. Vad blir `12 % 2`? Och `7 % 2`? Fundera: är 
 
 Webben: https://github.com/sgytek/prog1-uppgifter#largest
 
-Skriv `lecture1/largest/largest.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Lika`.
+Skriv `lecture1/largest/largest.py` som läser in två heltal (ett per rad) och skriver ut det största. Är de lika ska programmet skriva `Equal`.
 
 ```
-Första talet: 3
-Andra talet: 8
+First number: 3
+Second number: 8
 8
 ```
 
@@ -323,15 +323,15 @@ Använd `if`, `elif` och `else`. Funktionen `max()` är inte tillåten den här 
 
 Webben: https://github.com/sgytek/prog1-uppgifter#yes_no
 
-Skriv `lecture1/yes_no/yes_no.py` som frågar `Gillar du Python?` och svarar:
+Skriv `lecture1/yes_no/yes_no.py` som frågar `Do you like Python?` och svarar:
 
 | Svar | Utskrift |
 |---|---|
-| `ja` eller `j` | `Vad kul!` |
-| `nej` eller `n` | `Synd!` |
-| allt annat | `Svara ja eller nej` |
+| `yes` eller `y` | `Great!` |
+| `no` eller `n` | `Too bad!` |
+| allt annat | `Answer yes or no` |
 
-Stora/små bokstäver och mellanslag runt svaret ska inte spela roll: `JA` och `  ja  ` räknas också som ja.
+Stora/små bokstäver och mellanslag runt svaret ska inte spela roll: `YES` och `  yes  ` räknas också som yes.
 
 Tips: `.lower()`, `.strip()` och `or`.
 
@@ -345,10 +345,10 @@ Skriv `lecture1/grade/grade.py` som läser in en poäng (0–100) och skriver ut
 |---|---|---|---|---|---|---|
 | **Betyg** | A | B | C | D | E | F |
 
-Under 0 eller över 100: skriv `Ogiltig poäng`.
+Under 0 eller över 100: skriv `Invalid score`.
 
 ```
-Poäng: 83
+Score: 83
 B
 ```
 
@@ -381,15 +381,15 @@ Webben: https://github.com/sgytek/prog1-uppgifter#robber
 Skriv `lecture2/robber/robber.py` med en **funktion** `robber(text)` som returnerar texten på rövarspråket: varje konsonant dubbleras med ett `o` emellan (`h` → `hoh`). Vokaler (`a e i o u y å ä ö`), mellanslag och andra tecken lämnas som de är. Versaler behålls (`B` → `BoB`).
 
 ```python
-robber("hej")   # "hohejoj"
-robber("Bo")    # "BoBo"
+robber("hello")   # "hohelollolo"
+robber("Bo")      # "BoBo"
 ```
 
 Programmet ska också fråga efter en text, men lägg den delen under `if __name__ == "__main__":` så att testerna kan använda din funktion.
 
 ```
-Text: hej på dig
-hohejoj popå dodigog
+Text: hello there
+hohelollolo tothoherore
 ```
 
 Tips: gå igenom texten tecken för tecken med en `for`-loop och bygg upp en ny sträng.
@@ -443,12 +443,12 @@ Webben: https://github.com/sgytek/prog1-uppgifter#age
 Skriv `lecture3/age/age.py` som frågar efter din ålder och skriver hur gammal du är om 10 år.
 
 ```
-Ålder: femton
-Ålder: 15
-Om 10 år är du 25 år.
+Age: fifteen
+Age: 15
+In 10 years you will be 25 years old.
 ```
 
-Skriver användaren något som inte är ett heltal, eller ett negativt tal, ska programmet fråga igen. Sista raden ska vara exakt `Om 10 år är du <ålder> år.`
+Skriver användaren något som inte är ett heltal, eller ett negativt tal, ska programmet fråga igen. Sista raden ska vara exakt `In 10 years you will be <age> years old.`
 
 Tips: `while True`, `try`/`except ValueError` och `break`.
 
@@ -459,13 +459,13 @@ Webben: https://github.com/sgytek/prog1-uppgifter#divide
 Skriv `lecture3/divide/divide.py` som läser in två heltal, en täljare och en nämnare (ett per rad), och skriver ut kvoten med två decimaler.
 
 ```
-Täljare: 10
-Nämnare: 3
+Numerator: 10
+Denominator: 3
 3.33
 ```
 
-- Är nämnaren 0: skriv `Det går inte att dela med noll`.
-- Är något av talen inte ett heltal: skriv `Det där är inget heltal`.
+- Är nämnaren 0: skriv `Cannot divide by zero`.
+- Är något av talen inte ett heltal: skriv `That is not an integer`.
 
 Programmet ska inte krascha i något av fallen. Tips: `f"{number:.2f}"` ger två decimaler. Vilka undantag kan uppstå? Prova att framkalla dem först.
 
@@ -500,11 +500,11 @@ Skriv `lecture4/greet/greet.py` som hälsar på varje namn som skrivs efter prog
 
 ```
 > python greet.py Ada Bo
-Hej, Ada!
-Hej, Bo!
+Hello, Ada!
+Hello, Bo!
 ```
 
-Skrivs inget namn ska programmet avslutas med `sys.exit("Användning: python greet.py NAMN ...")`.
+Skrivs inget namn ska programmet avslutas med `sys.exit("Usage: python greet.py NAME ...")`.
 
 ###### dice
 
@@ -513,9 +513,9 @@ Webben: https://github.com/sgytek/prog1-uppgifter#dice
 Skriv `lecture4/dice/dice.py` med en **funktion** `roll(count)` som returnerar en lista med `count` slumpade tärningskast (heltal 1–6). Programmet frågar hur många tärningar, skriver ut kasten och summan.
 
 ```
-Antal tärningar: 3
+Number of dice: 3
 4 1 6
-Summa: 11
+Sum: 11
 ```
 
 Lägg frågan under `if __name__ == "__main__":` så att testerna kan använda din funktion. Tips: `random.randint`.
@@ -527,12 +527,12 @@ Webben: https://github.com/sgytek/prog1-uppgifter#stats
 Skriv `lecture4/stats/stats.py` som läser in tal (ett per rad, decimaltal tillåtna) tills användaren skriver en tom rad. Skriv sedan ut medelvärdet och medianen med två decimaler.
 
 ```
-Tal: 1
-Tal: 2
-Tal: 3
-Tal: 10
-Tal:
-Medel: 4.00
+Number: 1
+Number: 2
+Number: 3
+Number: 10
+Number:
+Mean: 4.00
 Median: 2.50
 ```
 
@@ -597,7 +597,7 @@ from vowels import count_vowels
 
 
 def test_lowercase():
-    assert count_vowels("hej") == 1
+    assert count_vowels("hello") == 2
 ```
 
 Kör dina tester i terminalen: `cd lecture5/vowels`, sedan `python -m pytest test_vowels.py`.
@@ -632,9 +632,9 @@ Webben: https://github.com/sgytek/prog1-uppgifter#diary
 Skriv `lecture6/diary/diary.py` som frågar efter dagens anteckning, lägger till den sist i filen `diary.txt` och sedan skriver ut alla anteckningar numrerade.
 
 ```
-Dagens anteckning: Andra dagen
-1. Första dagen
-2. Andra dagen
+Today's entry: Second day
+1. First day
+2. Second day
 ```
 
 Finns inte `diary.txt` ska den skapas. Kör programmet flera gånger. Öppna `diary.txt` och titta.
@@ -661,8 +661,8 @@ Cy (TE1A): 88
 Bo (TE1B): 72
 ```
 
-- Inget filnamn: `sys.exit("Användning: python students.py FIL")`.
-- Filen finns inte: `sys.exit("Filen finns inte")`.
+- Inget filnamn: `sys.exit("Usage: python students.py FILE")`.
+- Filen finns inte: `sys.exit("File not found")`.
 
 Tips: `csv.DictReader`, och `sorted` med `key=` och `reverse=True`.
 
@@ -709,7 +709,7 @@ Mapp: `lecture7/` · 🎬 [Video: Regular Expressions](https://cs50.harvard.edu/
 
 Webben: https://github.com/sgytek/prog1-uppgifter#postcode
 
-Skriv `lecture7/postcode/postcode.py` som frågar efter ett postnummer och skriver `Giltigt` eller `Ogiltigt`.
+Skriv `lecture7/postcode/postcode.py` som frågar efter ett postnummer och skriver `Valid` eller `Invalid`.
 
 Ett giltigt postnummer har fem siffror, eventuellt med ett mellanslag efter de tre första (`752 37` eller `75237`). Inget postnummer börjar med 0. Mellanslag runt hela svaret ska inte spela roll.
 
@@ -719,7 +719,7 @@ Tips: `re.fullmatch` och `.strip()`.
 
 Webben: https://github.com/sgytek/prog1-uppgifter#personal_number
 
-Skriv `lecture7/personal_number/personal_number.py` med en **funktion** `is_valid(pnr)` som returnerar `True` om `pnr` är ett giltigt personnummer på formen `ÅÅMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
+Skriv `lecture7/personal_number/personal_number.py` med en **funktion** `is_valid(number)` som returnerar `True` om `number` är ett giltigt personnummer på formen `YYMMDD-XXXX`, annars `False`. Den som fyllt 100 har `+` i stället för `-`.
 
 Sista siffran är en **kontrollsiffra** enligt Luhn-algoritmen:
 
@@ -802,12 +802,12 @@ Webben: https://github.com/sgytek/prog1-uppgifter#word_frequency
 
 Skriv `lecture9/word_frequency/word_frequency.py` med en **funktion** `most_common(text, n)` som returnerar en lista med de `n` vanligaste orden i texten, som tupler `(word, count)`.
 
-- Ord jämförs med små bokstäver: `Hej` och `hej` är samma ord.
-- Skiljetecken runt orden ignoreras: `ja,` och `ja!` räknas som `ja`.
+- Ord jämförs med små bokstäver: `Hello` och `hello` är samma ord.
+- Skiljetecken runt orden ignoreras: `yes,` och `yes!` räknas som `yes`.
 - Vid lika antal kommer orden i bokstavsordning.
 
 ```python
-most_common("Ja, ja! Nej? ja.", 2)   # [("ja", 3), ("nej", 1)]
+most_common("Yes, yes! No? yes.", 2)   # [("yes", 3), ("no", 1)]
 ```
 
 Tips: en dictionary för att räkna, `string.punctuation`, och `sorted` med en `lambda` som sorterar på två saker.
@@ -843,7 +843,8 @@ Föreläsningar och Notes: [CS50's Introduction to Programming with Python](http
 | Var ser du vad som är fel? | På GitHub: **Actions** → klicka på din senaste körning. Mer detaljer: **tester** → **Kör testerna**. |
 | Ingen ny körning under Actions | Har du klickat **Push origin** i GitHub Desktop? |
 | Fungerar på din dator men rött på GitHub | Har du sparat filen (Ctrl + S), gjort commit och push? Heter mappen och filen exakt som uppgiften, och ligger mappen i föreläsningsmappen, till exempel `prog1/lecture0/hello/hello.py`? |
-| Allt ser rätt ut men testet är rött | Jämför noga med det testet väntade sig: stavning, stora/små bokstäver, mellanslag, skiljetecken. |
+| Hur läser jag ett rött test? | **testet skrev in** är det testet skrev när programmet frågade. **väntade sig** är det programmet skulle skriva ut. **så här blev det** visar hela körningen, precis som den hade sett ut i terminalen. |
+| Allt ser rätt ut men testet är rött | Jämför noga **väntade sig** med **så här blev det**: stavning, stora/små bokstäver, mellanslag, skiljetecken. Läs tipset sist, om det finns. |
 | En uppgift du inte är klar med är röd | Alla uppgifter i repot testas. Det är okej medan du jobbar. |
 
 ### GitHub Desktop

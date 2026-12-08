@@ -42,16 +42,16 @@ Ditt program körs aldrig ensamt. Det körs i en **exekveringsmiljö**, alltså 
 - **Operativsystemet** (OS) delar ut processorns tid, minnet och filerna mellan alla program som körs.
 - **Hårdvaran** gör själva jobbet. Processorn räknar, minnet (RAM) håller det programmet arbetar med just nu, och disken sparar filer.
 
-Ditt program frågar tolken, tolken frågar operativsystemet, och operativsystemet styr hårdvaran. När du skriver `print("Hej")` hamnar texten till slut som pixlar på skärmen via alla lagren.
+Ditt program frågar tolken, tolken frågar operativsystemet, och operativsystemet styr hårdvaran. När du skriver `print("Hello")` hamnar texten till slut som pixlar på skärmen via alla lagren.
 
-**Samma program, olika miljöer.** När du pushar körs dina tester på en Linux-dator hos GitHub, inte på din dator. Det är en annan exekveringsmiljö. Därför kan något fungera hos dig men inte där, till exempel om filen heter `Hej.py` (Windows bryr sig inte om stora bokstäver, Linux gör det).
+**Samma program, olika miljöer.** När du pushar körs dina tester på en Linux-dator hos GitHub, inte på din dator. Det är en annan exekveringsmiljö. Därför kan något fungera hos dig men inte där, till exempel om filen heter `Hello.py` (Windows bryr sig inte om stora bokstäver, Linux gör det).
 
 ```python
 import platform
 import sys
 
-print("Operativsystem:", platform.system())
-print("Python-version:", sys.version)
+print("Operating system:", platform.system())
+print("Python version:", sys.version)
 print("Processor:", platform.machine())
 ```
 
@@ -66,8 +66,8 @@ En variabel är ett namn på en plats i minnet. När programmet slutar försvinn
 All data i datorn lagras som **bitar**, ettor och nollor. Åtta bitar är en **byte**.
 
 ```python
-print(bin(5))       # 0b101: talet 5 binärt
-print(ord("A"))     # 65: bokstaven A lagras som talet 65
+print(bin(5))       # 0b101: the number 5 in binary
+print(ord("A"))     # 65: the letter A is stored as the number 65
 print(chr(229))     # å
 ```
 

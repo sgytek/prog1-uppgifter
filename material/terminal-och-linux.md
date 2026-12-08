@@ -79,9 +79,9 @@ Olika projekt behöver olika bibliotek och versioner. En **virtuell miljö** (ve
 
 ```bash
 cd ~/server/prog1/project
-python3 -m venv .venv            # skapa miljön (en gång)
-source .venv/bin/activate        # aktivera den (varje gång du öppnar terminalen)
-pip install fastapi uvicorn      # installeras bara i den här miljön
+python3 -m venv .venv            # create the environment (once)
+source .venv/bin/activate        # activate it (every time you open the terminal)
+pip install fastapi uvicorn      # installed only in this environment
 ```
 
 När miljön är aktiv står `(.venv)` först på raden. Skriv `deactivate` för att lämna den.
@@ -93,8 +93,8 @@ Lista bibliotek i en fil, `requirements.txt`, så kan vem som helst installera s
 Ett program som körs är en **process**. Operativsystemet håller reda på alla processer och delar ut processortid mellan dem.
 
 ```bash
-ps aux        # lista alla processer
-top           # live-lista, avsluta med q
+ps aux        # list all processes
+top           # live list, quit with q
 ```
 
 En server är bara en process som körs hela tiden och väntar på förfrågningar. Se [Webben och API:er](webb-och-api.md).

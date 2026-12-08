@@ -1,30 +1,41 @@
+import sys
+from pathlib import Path
+
 import check50
 
-# Hälsar på varje namn som ges som kommandoradsargument, ett per rad: "Hej, <namn>!".
-# Utan argument: avslutar med sys.exit och ett meddelande som börjar med "Användning".
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from _terminal import Run  # noqa: E402
+
+# Greets every name given as a command-line argument, one per line: "Hello, <name>!".
+# Without arguments: exits with sys.exit and a message that starts with "Usage".
 
 
 @check50.check()
-def finns():
+def exists():
     """greet.py finns"""
     check50.exists("greet.py")
 
 
-@check50.check(finns)
-def ett_namn():
-    """python greet.py Ada ger "Hej, Ada!\""""
-    check50.run("python3 greet.py Ada").stdout("Hej, Ada!", regex=False).exit(0)
+@check50.check(exists)
+def one_name():
+    """python greet.py Ada ger "Hello, Ada!\""""
+    Run("python3 greet.py Ada") \
+        .expect_output("Hello, Ada!", "Hello, Ada!", regex=False, swedish="Hej, Ada!").expect_exit(0)
 
 
-@check50.check(finns)
-def flera_namn():
-    """python greet.py Ada Bo Cy hälsar på alla tre"""
-    check50.run("python3 greet.py Ada Bo Cy") \
-        .stdout("Hej, Ada!", regex=False).stdout("Hej, Bo!", regex=False) \
-        .stdout("Hej, Cy!", regex=False).exit(0)
+@check50.check(exists)
+def several_names():
+    """python greet.py Ada Bo Cy hälsar på alla tre, en per rad"""
+    expected = "Hello, Ada!\nHello, Bo!\nHello, Cy!"
+    swedish = "Hej, Ada!\nHej, Bo!\nHej, Cy!"
+    Run("python3 greet.py Ada Bo Cy") \
+        .expect_output(expected, expected, regex=False, swedish=swedish).expect_exit(0)
 
 
-@check50.check(finns)
-def inga_argument():
-    """utan namn: avslutas med felkod 1 och ett meddelande som börjar med "Användning\""""
-    check50.run("python3 greet.py").stdout("Användning", regex=False).exit(1)
+@check50.check(exists)
+def no_arguments():
+    """python greet.py utan namn avslutas med sys.exit och ett meddelande som börjar med "Usage\""""
+    Run("python3 greet.py") \
+        .expect_output("Usage", 'Usage: python greet.py NAME ...', regex=False, swedish="Användning",
+                       help='Avsluta med sys.exit("Usage: python greet.py NAME ...")') \
+        .expect_exit(1)

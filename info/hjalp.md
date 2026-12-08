@@ -11,7 +11,8 @@
 | Var ser du vad som är fel? | På GitHub: **Actions** → klicka på din senaste körning. Mer detaljer: **tester** → **Kör testerna**. |
 | Ingen ny körning under Actions | Har du klickat **Push origin** i GitHub Desktop? |
 | Fungerar på din dator men rött på GitHub | Har du sparat filen (Ctrl + S), gjort commit och push? Heter mappen och filen exakt som uppgiften, och ligger mappen i föreläsningsmappen, till exempel `prog1/lecture0/hello/hello.py`? |
-| Allt ser rätt ut men testet är rött | Jämför noga med det testet väntade sig: stavning, stora/små bokstäver, mellanslag, skiljetecken. |
+| Hur läser jag ett rött test? | **testet skrev in** är det testet skrev när programmet frågade. **väntade sig** är det programmet skulle skriva ut. **så här blev det** visar hela körningen, precis som den hade sett ut i terminalen. |
+| Allt ser rätt ut men testet är rött | Jämför noga **väntade sig** med **så här blev det**: stavning, stora/små bokstäver, mellanslag, skiljetecken. Läs tipset sist, om det finns. |
 | En uppgift du inte är klar med är röd | Alla uppgifter i repot testas. Det är okej medan du jobbar. |
 
 ## GitHub Desktop

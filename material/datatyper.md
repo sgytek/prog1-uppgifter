@@ -6,7 +6,7 @@ Varje värde i Python har en **datatyp**. Typen bestämmer vad värdet är och v
 
 | Typ | Namn | Exempel |
 |---|---|---|
-| `str` | sträng (text) | `"Hej"`, `"42"` |
+| `str` | sträng (text) | `"Hello"`, `"42"` |
 | `int` | heltal | `42`, `-7`, `0` |
 | `float` | flyttal (decimaltal) | `3.14`, `-0.5` |
 | `bool` | sanningsvärde | `True`, `False` |
@@ -22,20 +22,20 @@ print(type(4.2))    # <class 'float'>
 ## Typen avgör vad som händer
 
 ```python
-print("4" + "2")    # 42  (strängar sätts ihop)
-print(4 + 2)        # 6   (tal adderas)
+print("4" + "2")    # 42  (strings are joined)
+print(4 + 2)        # 6   (numbers are added)
 print("4" * 3)      # 444
 ```
 
 `input()` ger **alltid** en sträng, även om användaren skriver en siffra. Därför behövs **typomvandling**:
 
 ```python
-number = input("Tal: ")      # "5", en sträng
-number = int(number)         # 5, ett heltal
+number = input("Number: ")   # "5", a string
+number = int(number)         # 5, an integer
 print(number + 1)            # 6
 ```
 
-`int("fem")` går inte, och ger ett `ValueError`. Det lär du dig hantera i föreläsning 3.
+`int("five")` går inte, och ger ett `ValueError`. Det lär du dig hantera i föreläsning 3.
 
 ## Flyttal är inte exakta
 
@@ -50,7 +50,7 @@ Så här hanterar man det:
 
 ```python
 print(round(0.1 + 0.2, 2))   # 0.3
-print(f"{0.1 + 0.2:.2f}")    # 0.30 (två decimaler)
+print(f"{0.1 + 0.2:.2f}")    # 0.30 (two decimals)
 ```
 
 **Använd aldrig `float` för pengar** i riktiga program. Räkna i hela ören med `int`, eller använd modulen `decimal`.

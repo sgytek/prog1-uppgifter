@@ -1,42 +1,58 @@
+import sys
+from pathlib import Path
+
 import check50
 
-# Poäng 0-100 -> betyg. Gränser: A>=90, B>=80, C>=70, D>=60, E>=50, annars F.
-# Ogiltig indata (<0 eller >100) ska ge "Ogiltig poäng".
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from _terminal import Run  # noqa: E402
 
-def betyg(poang, svar):
-    check50.run("python3 grade.py").stdin(poang, prompt=False).stdout(rf"\b{svar}\b", svar + "\n").exit(0)
+# Score 0-100 -> grade. Limits: A>=90, B>=80, C>=70, D>=60, E>=50, otherwise F.
+# Invalid input (<0 or >100) should give "Invalid score".
+
+
+def check_grade(score, expected, help=None):
+    Run("python3 grade.py", [score]) \
+        .expect_output(rf"\b{expected}\b", expected, help=help,
+                       swedish="Ogiltig poäng" if expected == "Invalid score" else None).expect_exit(0)
+
 
 @check50.check()
-def finns():
+def exists():
     """grade.py finns"""
     check50.exists("grade.py")
 
-@check50.check(finns)
+
+@check50.check(exists)
 def a():
     """95 poäng ger A"""
-    betyg("95", "A")
+    check_grade("95", "A")
 
-@check50.check(finns)
+
+@check50.check(exists)
 def c():
     """75 poäng ger C"""
-    betyg("75", "C")
+    check_grade("75", "C")
 
-@check50.check(finns)
+
+@check50.check(exists)
 def f():
     """30 poäng ger F"""
-    betyg("30", "F")
+    check_grade("30", "F")
 
-@check50.check(finns)
-def grans():
+
+@check50.check(exists)
+def limit():
     """exakt 50 poäng ger E (gränsfall)"""
-    betyg("50", "E")
+    check_grade("50", "E", help="50 ska ge E. Kolla om du har skrivit > där det ska vara >=.")
 
-@check50.check(finns)
-def grans_under():
+
+@check50.check(exists)
+def below_limit():
     """49 poäng ger F (gränsfall)"""
-    betyg("49", "F")
+    check_grade("49", "F")
 
-@check50.check(finns)
-def ogiltig():
-    """105 poäng ger "Ogiltig poäng\""""
-    check50.run("python3 grade.py").stdin("105", prompt=False).stdout("Ogiltig poäng").exit(0)
+
+@check50.check(exists)
+def invalid():
+    """105 poäng ger "Invalid score\""""
+    check_grade("105", "Invalid score")

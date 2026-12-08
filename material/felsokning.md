@@ -8,8 +8,8 @@ Alla programmerare skriver fel hela tiden. Skillnaden är att erfarna programmer
 
 | Fel | När | Exempel |
 |---|---|---|
-| **Syntaxfel** | Python kan inte ens läsa koden. Programmet startar inte. | `print("Hej"` (parentes saknas) |
-| **Exekveringsfel** (runtime error) | Programmet startar men kraschar medan det körs. | `int("fem")`, dela med noll |
+| **Syntaxfel** | Python kan inte ens läsa koden. Programmet startar inte. | `print("Hello"` (parentes saknas) |
+| **Exekveringsfel** (runtime error) | Programmet startar men kraschar medan det körs. | `int("five")`, dela med noll |
 | **Logiskt fel** | Programmet körs utan fel, men gör fel sak. | `if score > 50` när det skulle vara `>=` |
 
 Logiska fel är svårast, eftersom datorn inte säger något. Det är dem testerna i GitHub Actions hittar.
@@ -20,7 +20,7 @@ När programmet kraschar skriver Python en **traceback**:
 
 ```
 Traceback (most recent call last):
-  File "dela.py", line 3, in <module>
+  File "divide.py", line 3, in <module>
     print(a / b)
           ~~^~~
 ZeroDivisionError: division by zero
@@ -39,7 +39,7 @@ Klistra gärna in felmeddelandet i Copilot Chat och fråga vad det betyder.
 Det enklaste verktyget: lägg till `print` och se vad variablerna faktiskt innehåller.
 
 ```python
-score = int(input("Poäng: "))
+score = int(input("Score: "))
 print("DEBUG score =", score, type(score))
 ```
 

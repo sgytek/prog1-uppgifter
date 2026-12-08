@@ -23,7 +23,8 @@ GRON, ROD, GUL, NOLL = "\033[32m", "\033[31m", "\033[33m", "\033[0m"
 
 
 OVERSATTNINGAR = [
-    (r"(.+) not found", r"hittade inte filen \1"),
+    (r"(.+) not found", r"hittade inte filen \1. Kolla att den heter exakt så, med små bokstäver, "
+                        r"och ligger i uppgiftens mapp."),
     (r"expected program to reject input, but it did not",
      "programmet godtog svaret, men det skulle ha frågat igen"),
     (r"expected exit code (\d+), not (\d+)", r"programmet skulle avslutas med kod \1, men avslutades med kod \2"),
@@ -44,7 +45,34 @@ def oversatt(text):
 def visa(varde):
     """Gör ett förväntat eller faktiskt värde läsbart: utan avslutande radbrytning, fler rader indragna."""
     text = str(varde).rstrip("\n")
-    return text.replace("\n", "\n             ") if text else "(ingenting)"
+    return text.replace("\n", "\n" + " " * 18) if text else "(ingenting)"
+
+
+def visa_indata(rad):
+    """En rad som testet skrev in, så att mellanslag och tomma rader syns."""
+    if rad == "":
+        return "(tom rad)"
+    return f'"{rad}"' if rad != rad.strip() else rad
+
+
+def beskriv_korning(orsak_data, orsak):
+    """Rader som visar en körning som i terminalen: kommandot, indata, vad som väntades och vad som hände.
+
+    Testerna lägger till command, input och run med hjälpen tester/_terminal.py.
+    """
+    rader = []
+    kommando = orsak_data.get("command", "")
+    indata = orsak_data.get("input") or []
+    if len(kommando.split()) > 2 or not indata:
+        rader.append("testet körde:     " + re.sub(r"^python3 ", "python ", kommando))
+    if indata:
+        rader.append("testet skrev in:  " + ", sedan ".join(visa_indata(r) for r in indata))
+    if orsak_data.get("expected") is not None:
+        rader.append("väntade sig:      " + visa(orsak_data["expected"]))
+    elif orsak:
+        rader.append(orsak)
+    rader.append("så här blev det:  " + visa(orsak_data["run"]))
+    return rader
 
 
 def kor_uppgift(uppgift_dir, elev_dir):
@@ -103,7 +131,6 @@ def main():
 
     sammanfattning = ["## Testresultat", ""]
     alla_ok = True
-    visade_jamforelse = False
 
     if not hittade:
         print("Hittade inga uppgiftsmappar att testa.")
@@ -137,12 +164,13 @@ def main():
                 orsak = oversatt(orsak_data.get("rationale") or "")
                 print(f"{ROD}:( {r['description']}{NOLL}")
                 sammanfattning.append(f"- ❌ {r['description']}")
-                if orsak_data.get("expected") is not None and orsak_data.get("actual") is not None:
+                if "run" in orsak_data:
+                    jamforelse = beskriv_korning(orsak_data, orsak)
+                elif orsak_data.get("expected") is not None and orsak_data.get("actual") is not None:
                     jamforelse = [
-                        "väntade sig: " + visa(orsak_data["expected"]),
-                        "fick:        " + visa(orsak_data["actual"]),
+                        "väntade sig:      " + visa(orsak_data["expected"]),
+                        "fick:             " + visa(orsak_data["actual"]),
                     ]
-                    visade_jamforelse = True
                 elif orsak:
                     jamforelse = [orsak]
                 else:
@@ -159,12 +187,6 @@ def main():
                 print("    kördes inte, eftersom ett tidigare test misslyckades")
                 sammanfattning.append(f"- ⏸️ {r['description']} (kördes inte)")
         sammanfattning.append("")
-
-    if visade_jamforelse:
-        tips = ("Det testet skrev in när ditt program frågade syns inte under \"fick\". "
-                "Därför kan frågan och svaret hamna på samma rad.")
-        print(f"\n{tips}")
-        sammanfattning += [f"*{tips}*", ""]
 
     print()
     print(f"{GRON}Alla tester gick igenom!{NOLL}" if alla_ok else f"{ROD}Något test gick inte igenom. Se ovan.{NOLL}")

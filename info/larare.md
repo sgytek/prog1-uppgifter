@@ -146,7 +146,7 @@ Tips: kontrollera också commit-historiken (fliken **Commits**). Många små com
    check50:
      checks: __init__.py
    ```
-3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser. Använd `.stdin("...", prompt=False)` så att elever inte underkänns för sin inmatningsprompt.
+3. Skriv testerna i `__init__.py` (se befintliga uppgifter som mall). Docstringen blir texten eleven ser: skriv den på svenska, med indata och förväntad utskrift, t.ex. `Ada ger "Hello, Ada!"`. Kod, namn och utskrifter är på engelska. Kör elevens program med `Run` från `tester/_terminal.py`, inte `check50.run`: `Run("python3 hello.py", ["Ada"]).expect_output(r"Hello, Ada!\s*$", "Hello, Ada!").expect_exit(0)`. Då visar ett rött test vad testet skrev in och hela körningen som i terminalen, och elever underkänns inte för sin inmatningsprompt. Ge gärna `help=` med en ledtråd till det vanligaste felet. Uppgifter från före 2026-12-08 godkänner också sina gamla svenska utskrifter (`swedish=` i `expect_output`, och `english_or_swedish` i `yes_no`, där även indata var på svenska), så att lösningar som redan var godkända fortsätter att gå igenom. Nya uppgifter behöver inget sådant.
 4. Testa mot en egen lösning innan du pushar:
    ```bash
    cd /sökväg/till/min-losning/average && check50 --dev ~/prog1-uppgifter/tester/average
