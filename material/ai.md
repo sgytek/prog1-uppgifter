@@ -78,6 +78,9 @@ Så arbetar du:
 5. **Välj.** Fråga efter flera sätt att lösa något, och välj ett. Säg nej till förslag du inte vill ha. Det är dina val som visar att du förstår.
 6. **Ändra själv.** Gör egna ändringar i koden. Det är bästa sättet att se om du förstått den.
 7. **Commit efter varje steg som fungerar.** Blir nästa steg fel kan du gå tillbaka.
+8. **Prova vilda idéer i en experimentgren.** Blir det bra mergar du in det, annars slänger du grenen. [Så gör du](projekt.md#prova-något-vilt-en-experimentgren)
+
+Fler tips om strategi och hur du styr AIn: [Projekt 1](projekt.md#strategi-önskelista-kärna-en-funktion-i-taget).
 
 ## Bra att veta
 

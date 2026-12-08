@@ -7,6 +7,16 @@
 
 ## Programmering 1: Python
 
+> [!NOTE]
+> **Arbetsgången, varje gång**
+> 1. **Föreläsning:** öppna `scratch.py` och skriv *"Föreläsning N"* i AI-chatten för att gå igenom föreläsningen. Du kan också titta på videon eller läsa anteckningarna. Fråga AIn om något är otydligt.
+> 2. **Uppgifter:** skapa mappar och filer för föreläsningens uppgifter. Gör det själv eller be AIn hjälpa dig.
+> 3. **Lös uppgifterna:** prata fritt med AIn, men **skriv all kod själv**.
+> 4. **Testa:** gör en **commit** och en **push**, och titta under **Actions** på GitHub. När alla tester för en uppgift är gröna ✅ tar du nästa.
+> 5. **Projekt:** när du klarat en hel del (alla dess föreläsningar) är det dags för ditt eget projekt. Där får AIn skriva kod. Sedan börjar du på nästa del.
+>
+> [Så gör du en föreläsning](https://github.com/sgytek/prog1-uppgifter#så-gör-du-en-föreläsning) · [Så gör du ett projektsteg](https://github.com/sgytek/prog1-uppgifter#så-gör-du-ett-projektsteg)
+
 **[Så jobbar du](https://github.com/sgytek/prog1-uppgifter#så-jobbar-du-i-kursen)** · **[Prata med AIn](https://github.com/sgytek/prog1-uppgifter#så-pratar-du-med-ain)** · **[Kom igång](https://github.com/sgytek/prog1-uppgifter#kom-igång)** · **[Så gör du en föreläsning](https://github.com/sgytek/prog1-uppgifter#så-gör-du-en-föreläsning)** · **[Projektsteg](https://github.com/sgytek/prog1-uppgifter#så-gör-du-ett-projektsteg)** · **[Del 1](https://github.com/sgytek/prog1-uppgifter#del-1-grunderna)** · **[Del 2](https://github.com/sgytek/prog1-uppgifter#del-2-felhantering-och-bibliotek)** · **[Del 3](https://github.com/sgytek/prog1-uppgifter#del-3-testning-filer-och-webbappen)** · **[Överkurs](https://github.com/sgytek/prog1-uppgifter#överkurs)** · **[Material](https://github.com/sgytek/prog1-uppgifter#material)** · **[Hjälp](https://github.com/sgytek/prog1-uppgifter/blob/main/info/hjalp.md)**
 
 Spara den här sidan som bokmärke. Här finns allt du behöver i kursen.
@@ -19,7 +29,7 @@ Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar*
 
 | Del | Föreläsningar | Projekt |
 |---|---|---|
-| **[Del 1: Grunderna](https://github.com/sgytek/prog1-uppgifter#del-1-grunderna)** | [0 Variabler och funktioner](https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-funktioner) · [1 Villkor](https://github.com/sgytek/prog1-uppgifter#föreläsning-1-villkor) · [2 Loopar](https://github.com/sgytek/prog1-uppgifter#föreläsning-2-loopar) | Ett terminalprogram om något du gillar |
+| **[Del 1: Grunderna](https://github.com/sgytek/prog1-uppgifter#del-1-grunderna)** | [0 Variabler och funktioner](https://github.com/sgytek/prog1-uppgifter#föreläsning-0-variabler-och-funktioner) · [1 Villkor](https://github.com/sgytek/prog1-uppgifter#föreläsning-1-villkor) · [2 Loopar](https://github.com/sgytek/prog1-uppgifter#föreläsning-2-loopar) | Din egen version av ett program du använder |
 | **[Del 2: Felhantering och bibliotek](https://github.com/sgytek/prog1-uppgifter#del-2-felhantering-och-bibliotek)** | [3 Felhantering](https://github.com/sgytek/prog1-uppgifter#föreläsning-3-felhantering) · [4 Bibliotek](https://github.com/sgytek/prog1-uppgifter#föreläsning-4-bibliotek) | Gör programmet robust, kör det i Linux |
 | **[Del 3: Testning, filer och webbappen](https://github.com/sgytek/prog1-uppgifter#del-3-testning-filer-och-webbappen)** | [5 Testa din kod](https://github.com/sgytek/prog1-uppgifter#föreläsning-5-testa-din-kod) · [6 Filer](https://github.com/sgytek/prog1-uppgifter#föreläsning-6-filer) | En webbapp på din egen server |
 | *[Överkurs](https://github.com/sgytek/prog1-uppgifter#överkurs)* | [7 Reguljära uttryck](https://github.com/sgytek/prog1-uppgifter#föreläsning-7-reguljära-uttryck) · [8 Objektorienterad programmering](https://github.com/sgytek/prog1-uppgifter#föreläsning-8-objektorienterad-programmering) · [9 Mer Python](https://github.com/sgytek/prog1-uppgifter#föreläsning-9-mer-python) | Valfritt |
@@ -402,7 +412,15 @@ Webben: https://github.com/sgytek/prog1-uppgifter#projekt-1
 
 Gren: `project1` · Med Copilot · [Så gör du](https://github.com/sgytek/prog1-uppgifter#så-gör-du-ett-projektsteg) · [Om projektet](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md)
 
-**Helt fritt:** bygg vad du vill i Python, gärna något du är nyfiken på. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. Behöver du idéer: spel, generativ konst, diagram över din egen data, simuleringar och mycket mer finns i [Projekt 1: helt fritt](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#projekt-1-helt-fritt).
+**Din egen version:** gör en egen version av ett program du själv använder, byggd precis efter din smak. Till exempel ett ritprogram med dina egna penslar, ett schackspel med inbyggd schackträning, eller ett program som förbereder filer för 3D-utskrift. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. [Fler idéer](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#idéer)
+
+Du kan börja från noll, eller **forka ett open source-program**: ta ett befintligt program med en licens som tillåter det, och gör det till ditt eget. Committa originalet först, så syns allt du själv gör. [Förslag på program och så gör du](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#utgå-från-ett-open-source-program)
+
+1. **Önskelista:** skriv i `project/README.md` allt du vill att programmet ska kunna. Dela upp den i **kärnan** (det minsta som går att köra), **måste ha** och **drömmar**.
+2. **Bygg kärnan först**, till exempel ett fönster där du kan rita med musen.
+3. **En funktion i taget:** det som andra funktioner bygger på först, annars det du vill ha mest. Kör, testa, commit, kryssa av.
+4. **Styr AIn:** be den läsa din önskelista, planera innan den skriver kod, och be om små steg. [Så får du bra resultat](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#styr-ain-till-bra-resultat)
+5. **Vill du prova något vilt:** gör det i en experimentgren. Blir det bra mergar du in det, annars slänger du grenen. [Så gör du](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#prova-något-vilt-en-experimentgren)
 
 Du redovisar genom att förklara en del av koden och dina val. [Så går redovisningen till](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#redovisning)
 
