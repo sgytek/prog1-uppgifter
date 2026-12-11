@@ -20,12 +20,15 @@ Spara den här sidan som bokmärke. Här finns allt du behöver i kursen.
 
 Kursen har **tre delar**. Varje del består av två eller tre **föreläsningar** med uppgifter, och avslutas med ett **projekt** och ett **prov**.
 
-| Del | Föreläsningar | Projekt |
-|---|---|---|
-| **[Del 1: Grunderna](#del-1-grunderna)** | [0 Variabler och funktioner](#föreläsning-0-variabler-och-funktioner) · [1 Villkor](#föreläsning-1-villkor) · [2 Loopar](#föreläsning-2-loopar) | Din egen version av ett program du använder |
-| **[Del 2: Felhantering och bibliotek](#del-2-felhantering-och-bibliotek)** | [3 Felhantering](#föreläsning-3-felhantering) · [4 Bibliotek](#föreläsning-4-bibliotek) | Gör programmet robust, kör det i Linux |
-| **[Del 3: Testning, filer och webbappen](#del-3-testning-filer-och-webbappen)** | [5 Testa din kod](#föreläsning-5-testa-din-kod) · [6 Filer](#föreläsning-6-filer) | En webbapp på din egen server |
-| *[Överkurs](#överkurs)* | [7 Reguljära uttryck](#föreläsning-7-reguljära-uttryck) · [8 Objektorienterad programmering](#föreläsning-8-objektorienterad-programmering) · [9 Mer Python](#föreläsning-9-mer-python) | Valfritt |
+| I tur och ordning | Innehåll |
+|---|---|
+| **[Del 1: Grunderna](#del-1-grunderna)** | Föreläsning [0 Variabler och funktioner](#föreläsning-0-variabler-och-funktioner) · [1 Villkor](#föreläsning-1-villkor) · [2 Loopar](#föreläsning-2-loopar) |
+| 🛠️ **[Projekt 1](#projekt-1)** + prov | Din egen version av ett program du använder |
+| **[Del 2: Felhantering och bibliotek](#del-2-felhantering-och-bibliotek)** | Föreläsning [3 Felhantering](#föreläsning-3-felhantering) · [4 Bibliotek](#föreläsning-4-bibliotek) |
+| 🛠️ **[Projekt 2](#projekt-2)** + prov | Gör programmet robust, kör det i Linux |
+| **[Del 3: Testning, filer och webbappen](#del-3-testning-filer-och-webbappen)** | Föreläsning [5 Testa din kod](#föreläsning-5-testa-din-kod) · [6 Filer](#föreläsning-6-filer) |
+| 🛠️ **[Projekt 3](#projekt-3)** + prov | En webbapp på din egen server |
+| *[Överkurs](#överkurs)* | Föreläsning [7 Reguljära uttryck](#föreläsning-7-reguljära-uttryck) · [8 Objektorienterad programmering](#föreläsning-8-objektorienterad-programmering) · [9 Mer Python](#föreläsning-9-mer-python), med valfritt projekt |
 
 - **Jobba i din egen takt.** Att verkligen förstå är viktigare än att hinna långt. Det du lär dig i Del 1 bygger du på resten av kursen. Kör du fast: fråga hellre än att hoppa över.
 - **Välj hur du lär dig bäst.** Varje föreläsning kan du gå igenom på tre sätt. Det viktiga är att du **följer med aktivt**: skriv koden själv, kör den och ändra i den.
