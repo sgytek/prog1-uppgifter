@@ -4,7 +4,7 @@
 
 Efter var och en av kursens tre delar arbetar du med ett **eget projekt**, med hjälp av GitHub Copilot. Här får Copilot skriva kod, så du kan bygga mer än du skulle hinna själv.
 
-Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa och förstå koden och förklara dina val**. Se [Redovisning](#redovisning). Läs också [Att programmera med AI](ai.md).
+Det som bedöms är inte hur avancerat programmet är, utan **att du kan läsa och förstå koden och förklara dina val**. Du behöver inte förstå all kod i projektet, men du ska kunna ge en **övergripande förklaring av programmets flöde** och en **ingående förklaring av en del av koden** som du väljer. Se [Redovisning](#redovisning). Läs också [Att programmera med AI](ai.md).
 
 ## Var projektet ligger
 
@@ -25,7 +25,7 @@ Projektet kommer med till nästa steg när din pull request har mergats och du g
 
 Gör en **egen version av ett program du själv använder**, byggd precis efter din smak. Vad saknar du i programmet i dag? Vad stör dig? Vad skulle du lägga till om det var ditt? Nu är det ditt.
 
-Det får gärna vara mer avancerat än det du har lärt dig hittills, så länge du kan förklara koden. Du blir inte klar med allt, och det ska du inte heller: poängen är att du väljer vad som är viktigast och bygger det först.
+Det får gärna vara mer avancerat än det du har lärt dig hittills, så länge du kan förklara programmets flöde och en del av koden noga. Du blir inte klar med allt, och det ska du inte heller: poängen är att du väljer vad som är viktigast och bygger det först.
 
 ### Idéer
 
@@ -63,7 +63,7 @@ Hittar du ett annat: sök på GitHub, till exempel `chess pygame` eller `paint t
 **Välj klokt**
 
 - **Licensen:** titta efter filen `LICENSE`. MIT och BSD: du får göra nästan vad du vill, men behåll licensfilen och upphovspersonens namn. GPL: du får ändra, men ditt program måste också vara GPL om du delar det. **Ingen licens: då är det inte open source**, och du får inte kopiera koden. Mer om licenser i [Programmering och samhället](samhalle-och-etik.md#upphovsrätt-och-licenser).
-- **Storleken:** börja hellre med ett litet program. Du ska kunna läsa och förstå koden, och redovisa den. Ett litet program som du gör till ditt eget är bättre än ett stort som du inte hittar i.
+- **Storleken:** börja hellre med ett litet program. Du ska kunna förklara hur programmet flyter i stora drag, och en del av koden noga. Ett litet program som du gör till ditt eget är bättre än ett stort som du inte hittar i.
 - **Att det fungerar:** ladda bara ner kod från program som många använder eller som du kan läsa igenom. Kod du kör kan göra vad som helst på din dator.
 
 **Så gör du**
@@ -201,31 +201,33 @@ Stoppa servern med **Ctrl + C**. Vill du köra en annan gren: `git switch projec
 
 ## Redovisning
 
-Varje projektsteg redovisas i ett kort samtal med läraren, vid datorn. Du behöver inte ha byggt något stort. Du ska visa att du **kan läsa kod, förstå den och göra medvetna val**. Det är just det programmerare gör mest när AI skriver mycket av koden.
+Varje projektsteg redovisas i ett kort samtal med läraren, vid datorn. Du behöver inte ha byggt något stort, och du behöver inte förstå all kod. Du ska kunna ge en **övergripande förklaring av programmets flöde** och en **ingående förklaring av en utvald del** av koden. Du ska visa att du **kan läsa kod, förstå den och göra medvetna val**. Det är just det programmerare gör mest när AI skriver mycket av koden.
 
 ### Förbered
 
 Skriv under rubriken **Mina val** i `project/README.md`:
 
 - **Vad programmet gör**, i några meningar.
+- **Programmets flöde**, i stora drag: vad händer när programmet startar, vilka delar finns och hur hänger de ihop? Rita gärna ett [flödesschema](problemlosning.md) över hela programmet.
 - **Din önskelista:** vad du byggde, i vilken ordning och varför. Vad blev kvar?
-- **En del av koden du kan förklara noga**, till exempel en funktion eller en loop. Rita gärna ett [flödesschema](problemlosning.md) över den.
+- **En utvald del av koden som du kan förklara ingående**, till exempel en funktion eller en loop.
 - **Minst två val du gjorde.** Vad bad du Copilot om? Vilka förslag tog du, ändrade eller sa nej till, och varför? Ett experiment du slängde räknas också.
 - **Vad som var svårt**, och vad du lärde dig.
 
 ### Under redovisningen
 
 1. **Visa programmet** när det körs, och berätta kort vilka funktioner från önskelistan du hann bygga.
-2. **Förklara den del du har valt**, rad för rad, med egna ord.
-3. **Läraren pekar på en annan del:** vad gör den? Vad händer om användaren skriver till exempel 0, ingenting eller en bokstav? Följ koden steg för steg.
-4. **Dina val:** varför löste du det så? Fanns det något annat sätt?
-5. **Ändra något på plats**, till exempel en text, en regel eller en gräns, och kör igen.
+2. **Förklara programmets flöde** i stora drag: från start, genom de olika delarna, till slut.
+3. **Förklara den del du har valt** ingående, rad för rad, med egna ord. Vad händer om användaren skriver till exempel 0, ingenting eller en bokstav? Följ koden steg för steg.
+4. **Läraren pekar på en annan del:** var i flödet hör den hemma, och vad gör den i stora drag? Den behöver du inte kunna rad för rad.
+5. **Dina val:** varför löste du det så? Fanns det något annat sätt?
+6. **Ändra något på plats**, till exempel en text, en regel eller en gräns, och kör igen.
 
 ### Vad läraren tittar efter
 
 | | Läsa och förstå koden | Val |
 |---|---|---|
-| **E** | Förklarar med egna ord vad en enklare del gör, och kan följa koden för ett givet exempel. | Kan berätta vad du bad om och vad du valde. |
+| **E** | Beskriver programmets flöde i stora drag. Förklarar med egna ord vad en enklare del gör, och kan följa koden för ett givet exempel. | Kan berätta vad du bad om och vad du valde. |
 | **C** | Förklarar hur delarna hänger ihop, och vad som händer i olika fall, även när något går fel. Gör en ändring på plats. | Motiverar dina val och vad du ändrade i Copilots förslag. |
 | **A** | Förklarar även svårare delar och ser brister i koden, till exempel fall som inte hanteras, otydliga namn eller problem för användaren. Gör ändringar självständigt. | Jämför olika lösningar och förklarar varför du valde som du gjorde. |
 

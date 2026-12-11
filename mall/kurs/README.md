@@ -412,7 +412,7 @@ Webben: https://github.com/sgytek/prog1-uppgifter#projekt-1
 
 Gren: `project1` · Med Copilot · [Så gör du](https://github.com/sgytek/prog1-uppgifter#så-gör-du-ett-projektsteg) · [Om projektet](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md)
 
-**Din egen version:** gör en egen version av ett program du själv använder, byggd precis efter din smak. Till exempel ett ritprogram med dina egna penslar, ett schackspel med inbyggd schackträning, eller ett program som förbereder filer för 3D-utskrift. Det får vara mer avancerat än det du lärt dig hittills, så länge du kan förklara koden. [Fler idéer](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#idéer)
+**Din egen version:** gör en egen version av ett program du själv använder, byggd precis efter din smak. Till exempel ett ritprogram med dina egna penslar, ett schackspel med inbyggd schackträning, eller ett program som förbereder filer för 3D-utskrift. Det får vara mer avancerat än det du lärt dig hittills. Du behöver inte förstå all kod, men du ska kunna förklara programmets flöde och en del av koden noga. [Fler idéer](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#idéer)
 
 Du kan börja från noll, eller **forka ett open source-program**: ta ett befintligt program med en licens som tillåter det, och gör det till ditt eget. Committa originalet först, så syns allt du själv gör. [Förslag på program och så gör du](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#utgå-från-ett-open-source-program)
 
@@ -422,7 +422,7 @@ Du kan börja från noll, eller **forka ett open source-program**: ta ett befint
 4. **Styr AIn:** be den läsa din önskelista, planera innan den skriver kod, och be om små steg. [Så får du bra resultat](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#styr-ain-till-bra-resultat)
 5. **Vill du prova något vilt:** gör det i en experimentgren. Blir det bra mergar du in det, annars slänger du grenen. [Så gör du](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#prova-något-vilt-en-experimentgren)
 
-Du redovisar genom att förklara en del av koden och dina val. [Så går redovisningen till](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#redovisning)
+Du redovisar genom att ge en övergripande förklaring av programmets flöde, en ingående förklaring av en utvald del av koden, och dina val. [Så går redovisningen till](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#redovisning)
 
 #### Prov
 

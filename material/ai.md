@@ -73,7 +73,7 @@ Så arbetar du:
 
 1. **Bestäm själv vad du vill bygga** innan du ber om kod. Skriv det kort i `project/README.md`.
 2. **Be om små steg.** "Lägg till att man kan välja svårighetsgrad" fungerar bättre än "gör hela spelet".
-3. **Läs koden Copilot skrev.** Förstår du inte en rad: fråga vad den gör, eller slå upp den. Kod du inte förstår kan du inte redovisa.
+3. **Läs koden Copilot skrev.** Förstår du inte en rad: fråga vad den gör, eller slå upp den. Du behöver inte förstå all kod, men du ska kunna förklara programmets flöde och en del av koden ingående.
 4. **Kör och testa** efter varje steg. Copilot har ofta fel, med full säkerhet.
 5. **Välj.** Fråga efter flera sätt att lösa något, och välj ett. Säg nej till förslag du inte vill ha. Det är dina val som visar att du förstår.
 6. **Ändra själv.** Gör egna ändringar i koden. Det är bästa sättet att se om du förstått den.

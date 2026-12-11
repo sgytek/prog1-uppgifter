@@ -26,7 +26,7 @@ Anteckningar om kursens upplägg och vad som återstår att bygga. Kursen följe
 1. **Projektsteg** med Copilot, scope enligt projekttrappan nedan. Mappen `project/` i elevens repo, gren `projectN` och en egen pull request.
 2. **Skriftligt prov** i låst miljö (Trelson) på delens föreläsningar och begrepp.
 
-**Redovisning av projektet:** ett kort samtal vid datorn. Eleven visar programmet, förklarar en förberedd del rad för rad, följer en del läraren pekar ut med givna indata, motiverar sina val och gör en ändring på plats. Underlaget och bedömningen per betygsnivå står i [material/projekt.md](../material/projekt.md#redovisning).
+**Redovisning av projektet:** ett kort samtal vid datorn. Eleven behöver inte förstå all kod. Eleven visar programmet, förklarar programmets flöde i stora drag, förklarar en förberedd del ingående rad för rad och följer den med givna indata, placerar en del läraren pekar ut i flödet, motiverar sina val och gör en ändring på plats. Underlaget och bedömningen per betygsnivå står i [material/projekt.md](../material/projekt.md#redovisning).
 
 ## Delar
 
